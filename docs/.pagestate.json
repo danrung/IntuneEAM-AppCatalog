@@ -1280,6 +1280,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-11-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "10.9.15.753",
+      "10.9.16.13",
+      1
+     ]
+    ]
    }
   ],
   "3dflow-srl-3df-zephyr-free": [
@@ -13057,6 +13070,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-11-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.6.5.0",
+      "3.6.6.1",
+      1
+     ]
+    ]
    }
   ],
   "diroots-lda-diroots-prosheets": [
@@ -15071,6 +15097,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-11-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "11.0.33.10",
+      "11.0.33.101",
+      1
+     ]
+    ]
    }
   ],
   "eclipse-foundation-eclipse-temurin-jdk-with-hotspot-17-lts": [
@@ -15362,6 +15401,19 @@
      [
       "11.0.32.101",
       "11.0.33.10",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-11-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "11.0.33.10",
+      "11.0.33.101",
       1
      ]
     ]
@@ -17997,6 +18049,19 @@
      [
       "11.35.0",
       "11.36.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-11-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "11.36.0",
+      "11.36.1",
       1
      ]
     ]
@@ -21808,6 +21873,19 @@
      [
       "26.3.5",
       "26.4.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-11-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "26.4.0",
+      "26.4.1",
       1
      ]
     ]
@@ -34092,6 +34170,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-11-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "0.83.1",
+      "0.84.0",
+      1
+     ]
+    ]
    }
   ],
   "networkmanager": [
@@ -41320,6 +41411,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-11-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "10.0.3335.0",
+      "10.0.3336.0",
+      1
+     ]
+    ]
    }
   ],
   "smath-llc-smath-studio": [
@@ -43906,6 +44010,19 @@
     ],
     "removed": 0,
     "versions": []
+   },
+   {
+    "added": 0,
+    "date": "2026-11-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.8.90.0",
+      "2.8.91.0",
+      1
+     ]
+    ]
    }
   ],
   "topaz-systems-inc-topaz-sigplusextlite": [
@@ -48391,7 +48508,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261128_072257_AppCatalog.json",
+ "history_through": "20261128_195257_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -48400,8 +48517,8 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "5b899bd1fa9a5f2f430d5dc40cb1fb3713dafa73",
-   "hash": "0c05d685118d8d0f622eed300b879fdd312b1fa4",
+   "exact": "0b8710de4389e48259d6a2125de8705de8733a03",
+   "hash": "6bc772ab96cf46524cf43e6765cb95aaac252769",
    "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
@@ -48430,9 +48547,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/3dconnexion-uk-3dxware-10.html": {
-   "exact": "c7de5e1a66455c98de1d2f3f1f76d8adbb328939",
-   "hash": "c7de5e1a66455c98de1d2f3f1f76d8adbb328939",
-   "lastmod": "2026-11-05"
+   "exact": "95ff57f9427a82fb29967c56a4e99ac7cb91b1d6",
+   "hash": "95ff57f9427a82fb29967c56a4e99ac7cb91b1d6",
+   "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/3dflow-srl-3df-zephyr-free.html": {
    "exact": "9a1738d7f89fc72bac76ab7127cb63d243a3dd46",
@@ -49455,9 +49572,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/digidna-sarl-imazing.html": {
-   "exact": "e3e30394f3b5a72b6f94b6e8f1a99198a5dc88f5",
-   "hash": "e3e30394f3b5a72b6f94b6e8f1a99198a5dc88f5",
-   "lastmod": "2026-11-05"
+   "exact": "5f3b307cdcd8f31dc93c0718ce5086b929bddb25",
+   "hash": "5f3b307cdcd8f31dc93c0718ce5086b929bddb25",
+   "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/diroots-lda-diroots-prosheets.html": {
    "exact": "bcb3b1cbe655df5029dfd5069adf8aa04994b794",
@@ -49540,9 +49657,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/eclipse-foundation-eclipse-temurin-jdk-with-hotspot-11-lts.html": {
-   "exact": "4a1ff2d13885275d814729467d182147d6c1efa6",
-   "hash": "4a1ff2d13885275d814729467d182147d6c1efa6",
-   "lastmod": "2026-11-09"
+   "exact": "8aa2e7c47492446ed21ff62c2651044423d56389",
+   "hash": "8aa2e7c47492446ed21ff62c2651044423d56389",
+   "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/eclipse-foundation-eclipse-temurin-jdk-with-hotspot-12.html": {
    "exact": "289ab428acac1a1217b465c287708a610c29e09d",
@@ -49600,9 +49717,9 @@
    "lastmod": "2026-11-06"
   },
   "https://eam.drung.dev/apps/eclipse-foundation-eclipse-temurin-jre-with-hotspot-11-lts.html": {
-   "exact": "d5fa693f7f10f1950614e7ee8a05eb38c2f4e047",
-   "hash": "d5fa693f7f10f1950614e7ee8a05eb38c2f4e047",
-   "lastmod": "2026-11-09"
+   "exact": "31f6873cce784034eb3facdc72cd42a897a7ee0c",
+   "hash": "31f6873cce784034eb3facdc72cd42a897a7ee0c",
+   "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/eclipse-foundation-eclipse-temurin-jre-with-hotspot-12.html": {
    "exact": "af057f4f2153bfb1d5272a12e5c7d7acd0988636",
@@ -49920,9 +50037,9 @@
    "lastmod": "2026-11-13"
   },
   "https://eam.drung.dev/apps/geek-software-gmbh-pdf24-creator.html": {
-   "exact": "b2100b82170a1b7c915380430c513bc35ecf28ea",
-   "hash": "b2100b82170a1b7c915380430c513bc35ecf28ea",
-   "lastmod": "2026-11-27"
+   "exact": "f76b034732416a9ec6c65015ec9438b05ae079c0",
+   "hash": "f76b034732416a9ec6c65015ec9438b05ae079c0",
+   "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/general-workings-inc-general-workings-streamlabs-obs.html": {
    "exact": "50587edec2134906c02ea67bc759638f8fc56ac2",
@@ -50215,9 +50332,9 @@
    "lastmod": "2026-11-24"
   },
   "https://eam.drung.dev/apps/interpromo-gmbh-4k-video-downloader-2.html": {
-   "exact": "2e2ba04ef7695ccffddb2a8c4debc875b20cff68",
-   "hash": "2e2ba04ef7695ccffddb2a8c4debc875b20cff68",
-   "lastmod": "2026-11-12"
+   "exact": "e133006458b6650f4648d730b1bd87ddb947248c",
+   "hash": "e133006458b6650f4648d730b1bd87ddb947248c",
+   "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/interpromo-gmbh-4k-video-downloader.html": {
    "exact": "dcc68b266c185f21447fdee796916fcb2c54f8de",
@@ -51345,9 +51462,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/netbird-gmbh-netbird.html": {
-   "exact": "b431fc21be1167ba140501aa95bcbd0f7dccc987",
-   "hash": "b431fc21be1167ba140501aa95bcbd0f7dccc987",
-   "lastmod": "2026-11-16"
+   "exact": "492f3f44c02357c3b44e443ae1afb529822fbd25",
+   "hash": "492f3f44c02357c3b44e443ae1afb529822fbd25",
+   "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/netsetman-gmbh-netsetman.html": {
    "exact": "538df62432c27b399b1c3f3f979b325f0d60c481",
@@ -51845,9 +51962,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "e48fe78353eacb7abb489cad5471a93f334c156c",
-   "hash": "307a6d9608b806a0c83d2711bc77eae38a314d93",
-   "lastmod": "2026-11-27"
+   "exact": "ad59186e2438e116701bf8a88ff3904de0471b7b",
+   "hash": "5736d31fc40037b372cfce32ca3d3cd47a5d449e",
+   "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -52170,9 +52287,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/smartsoft-ltd-smartftp-client.html": {
-   "exact": "1d82d71c678c2a8c50c01ef08304852acad64340",
-   "hash": "1d82d71c678c2a8c50c01ef08304852acad64340",
-   "lastmod": "2026-11-25"
+   "exact": "78d6f93b6b5e866b9dd8e9c0969d76435960305d",
+   "hash": "78d6f93b6b5e866b9dd8e9c0969d76435960305d",
+   "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/smath-llc-smath-studio.html": {
    "exact": "e5ef1a587312791d5812ba25eb63419db635139a",
@@ -52600,9 +52717,9 @@
    "lastmod": "2026-11-19"
   },
   "https://eam.drung.dev/apps/tightvnc.html": {
-   "exact": "18f958d98ddc5244ef3233b42690e9a88c98670e",
-   "hash": "18f958d98ddc5244ef3233b42690e9a88c98670e",
-   "lastmod": "2026-11-05"
+   "exact": "29f1c5d9970d1ae591e15e422aa8b2c360e7ef4d",
+   "hash": "29f1c5d9970d1ae591e15e422aa8b2c360e7ef4d",
+   "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/topaz-systems-inc-topaz-sigplusextlite.html": {
    "exact": "e6c20d6710daf26f2fad7bf99676194d923a1b98",

@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261128_072257_AppCatalog.json` (exported 2026-11-28 07:22:57)  
-> **vs:** `20261121_064425_AppCatalog.json` (exported 2026-11-21 06:44:25)  
+> **Comparing:** `20261128_195257_AppCatalog.json` (exported 2026-11-28 19:52:57)  
+> **vs:** `20261121_190137_AppCatalog.json` (exported 2026-11-21 19:01:37)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-11-28 07:23 UTC
+> **Generated:** 2026-11-28 19:53 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 2 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 191 |
+| 🔄 Updated | 198 |
 | 🧩 Repackaged | 3 |
 
-> 97 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 95 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (2 packages)
 
@@ -23,10 +23,11 @@
 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.20 | `9.20.0.58427` | x64 |
 | RStudio | Rstudio | RStudio 2026.11 | `2026.11.0.0` | x64 |
 
-## 🔄 Updated (191 packages)
+## 🔄 Updated (198 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
+| 3Dconnexion UK | 3DxWare 10 | 3DxWare 10 | `10.9.15.753` | `10.9.16.13` | Version |
 | Amazon | Amazon AWS VPN Client | AWS VPN Client | `6.2.2` | `6.3.1` | Version |
 | Amazon | AWS SAM command line interface | AWS SAM command line interface | `1.174.0` | `1.174.1` | Version |
 | Atlassian Inc | Atlassian Confluence | Atlassian Confluence 10.2 | `10.2.20` | `10.2.22` | Version |
@@ -39,7 +40,7 @@
 | Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.99.57` | `1.100.59` | Version |
 | Burnaware | BurnAware Free | BurnAware Free | `19.5` | `19.6` | Version |
 | Cloud Software Group, Inc. | XenCenter | XenCenter | `2026.6.0` | `2026.7.0` | Version |
-| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9810.22348` | `7.1.9825.30388` | Version |
+| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9820.32758` | `7.1.9825.30388` | Version |
 | Datadog | Datadog Agent | Datadog Agent | `7.85.5` | `7.86.0` | Version |
 | DBeaver Corp | DBeaver Community | DBeaver Community (x64) | `26.2.5` | `26.2.5.2` | Version |
 | DBeaver Corp | DBeaver Enterprise | DBeaver Enterprise (x64) | `26.2.0.1` | `26.2.0.3` | Version |
@@ -47,12 +48,15 @@
 | DBeaver Corp | DBeaver Ultimate | DBeaver Ultimate (x64) | `26.2.0.1` | `26.2.0.3` | Version |
 | Devolutions inc | Devolutions Launcher | Devolutions Launcher (MSI) | `2027.1.1.0` | `2026.3.19.0` | Version |
 | Devolutions inc | Devolutions Remote Desktop Manager | Remote Desktop Manager (x64) | `2027.1.1.0` | `2026.3.19.0` | Version |
+| DigiDNA SARL | iMazing | iMazing | `3.6.5.0` | `3.6.6.1` | Version |
 | DiRoots, LDA | DiRoots ProSheets | DiRoots ProSheets | `2.5.0` | `2.5.1` | Version |
+| Eclipse Foundation | Eclipse Temurin JDK with Hotspot 11 (LTS) | Eclipse Temurin JDK with Hotspot 11 (LTS) (x64) | `11.0.33.10` | `11.0.33.101` | Version |
+| Eclipse Foundation | Eclipse Temurin JRE with Hotspot 11 (LTS) | Eclipse Temurin JRE with Hotspot 11 (LTS) (x64) | `11.0.33.10` | `11.0.33.101` | Version |
 | ej-technologies GmbH | Install4j | Install4j (x64) | `13.1.3` | `13.2` | Version |
 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 8 | `8.19.25` | `8.19.26` | Version |
 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 9 | `9.5.6` | `9.5.7` | Version |
 | Evernote | Evernote | Evernote | `11.43.4` | `11.44.6` | Version |
-| geek Software GmbH | PDF24 Creator | PDF24 Creator | `11.35.0` | `11.36.0` | Version |
+| geek Software GmbH | PDF24 Creator | PDF24 Creator | `11.35.0` | `11.36.1` | Version |
 | Genesys | Genesys Cloud | Genesys Cloud (x64) | `2.57.942` | `2.57.944` | Version |
 | GitHub, Inc. | GitHub CLI | GitHub CLI (x64) | `2.105.0` | `2.106.0` | Version |
 | GN Audio AS | Jabra Direct | Jabra Direct | `8.4.30601` | `8.5.32302` | Version |
@@ -63,6 +67,7 @@
 | Inknoe | ClassPoint | ClassPoint (x64) | `2.11.22.0` | `2.11.26.0` | Version |
 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.933.1` | `5.4.937.0` | Version |
 | International GeoGebra Institute | GeoGebra 6 | GeoGebra 6 | `6.0.936.0` | `6.0.937.0` | Version |
+| InterPromo GMBH | 4K Video Downloader+ | 4K Video Downloader+ (x64) | `26.4.0` | `26.4.1` | Version |
 | JetBrains | DataGrip | DataGrip 2025.2 (x64) | `2025.2.6.1` | `2025.2.6.2` | Version |
 | JetBrains | DataGrip | DataGrip 2025.3 (x64) | `2025.3.6.1` | `2025.3.6.2` | Version |
 | JetBrains | DataGrip | DataGrip 2026.1 (x64) | `2026.1.4.1` | `2026.1.4.2` | Version |
@@ -198,6 +203,7 @@
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Ukrainian) (x64) | `115.44.0` | `115.46.0` | Version |
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Vietnamese) (x64) | `115.44.0` | `115.46.0` | Version |
 | Mythicsoft Ltd | Agent Ransack | Agent Ransack | `9.2.3568.1` | `9.2.3569.1` | Version |
+| NetBird GmbH | NetBird | NetBird | `0.83.1` | `0.84.0` | Version |
 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.1.1` | `2.1.3` | Version |
 | NGWIN | PicPick | PicPick | `7.6.2` | `7.7.0` | Version |
 | ocenaudio | ocenaudio | ocenaudio | `3.22.2` | `3.22.3` | Version |
@@ -206,11 +212,12 @@
 | PaperCut Software Pty Ltd | PaperCut NG | PaperCut NG 26.0 | `26.0.6.76874` | `26.0.7.77046` | Version |
 | Rocket.Chat Technologies Corp. | Rocket.Chat | Rocket.Chat (x64) | `4.19.3` | `4.19.4` | Version |
 | Sejda BV | Sejda PDF Desktop | Sejda PDF Desktop (x64) | `7.9.12` | `7.10.2` | Version |
-| SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3334.0` | `10.0.3335.0` | Version |
+| SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3334.0` | `10.0.3336.0` | Version |
 | SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.1` | `2.5.2` | Version |
 | Softland | Softland doPDF | doPDF | `11.9.532` | `11.9.534` | Version |
 | The VirtualGL Project | TurboVNC | TurboVNC (x64) | `3.3.1` | `3.3.2` | Version |
 | Thingamahoochie Software | WinMerge | WinMerge (x64) | `2.16.60` | `2.16.60.2` | Version |
+| TightVNC | TightVNC | TightVNC 2 (x64) | `2.8.90.0` | `2.8.91.0` | Version |
 | typora.io | Typora | Typora (x64) | `1.14.16` | `1.14.18` | Version |
 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1373` | `9.2.1409` | Version |
 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1373` | `9.2.1409` | Version |
