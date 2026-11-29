@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261129_065530_AppCatalog.json` (exported 2026-11-29 06:55:30)  
-> **vs:** `20261122_061444_AppCatalog.json` (exported 2026-11-22 06:14:44)  
+> **Comparing:** `20261129_201943_AppCatalog.json` (exported 2026-11-29 20:19:43)  
+> **vs:** `20261122_192348_AppCatalog.json` (exported 2026-11-22 19:23:48)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-11-29 06:56 UTC
+> **Generated:** 2026-11-29 20:20 UTC
 
 ## Summary
 
