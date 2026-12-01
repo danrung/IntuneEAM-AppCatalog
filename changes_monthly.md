@@ -1,19 +1,19 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261130_074310_AppCatalog.json` (exported 2026-11-30 07:43:10)  
-> **vs:** `20261031_050350_AppCatalog.json` (exported 2026-10-31 05:03:50)  
+> **Comparing:** `20261201_014055_AppCatalog.json` (exported 2026-12-01 01:40:55)  
+> **vs:** `20261031_170715_AppCatalog.json` (exported 2026-10-31 17:07:15)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-11-30 07:43 UTC
+> **Generated:** 2026-12-01 01:41 UTC
 
 ## Summary
 
 | Change | Count |
 |--------|------:|
-| ✅ Added | 8 |
+| ✅ Added | 9 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 388 |
+| 🔄 Updated | 390 |
 
-## ✅ Added (8 packages)
+## ✅ Added (9 packages)
 
 | Publisher | App | Branch | Version | Architecture |
 |-----------|-----|--------|---------|:------------:|
@@ -25,8 +25,9 @@
 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.20 | `9.20.0.58427` | x64 |
 | Obsidian | Obsidian | Obsidian (x86) (Device) | `1.15.0` | x86,x64 |
 | RStudio | Rstudio | RStudio 2026.11 | `2026.11.0.0` | x64 |
+| Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2025 | `2025.0.660` | x64 |
 
-## 🔄 Updated (388 packages)
+## 🔄 Updated (390 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -150,7 +151,7 @@
 | Ideamerit s.r.o. | Luna Modeler | Luna Modeler | `14.7.0` | `15.0.0` | Version |
 | Igor Pavlov | 7-Zip | 7-Zip (x64) (msi) | `26.05` | `26.06` | Version |
 | Iniciativas Informáticas y de Comunicación | Air Explorer | Air Explorer | `5.11.0.0` | `6.0.0.0` | Version |
-| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.14.0` | `2.11.26.0` | Version |
+| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.14.0` | `2.11.28.0` | Version |
 | Intermedia.net, Inc. | Intermedia Unite | Intermedia Unite (x64) | `2.33.58.0` | `2.34.121.0` | Version |
 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.933.1` | `5.4.937.0` | Version |
 | International GeoGebra Institute | GeoGebra 6 | GeoGebra 6 | `6.0.934.0` | `6.0.937.0` | Version |
@@ -199,7 +200,7 @@
 | Microsoft | Microsoft Azure CLI | Azure CLI (x64) | `2.91.0` | `2.93.0` | Version |
 | Microsoft | Microsoft Azure Connected Machine Agent | Azure Connected Machine Agent | `1.69.03579.3449` | `1.70.03595.3521` | Version |
 | Microsoft | Microsoft Azure PowerShell | Azure PowerShell (x64) | `16.4.0.41245` | `17.0.0.41393` | Version |
-| Microsoft | Microsoft Azure Storage Explorer | Azure Storage Explorer (x64) | `1.46.0` | `1.47.1` | Version |
+| Microsoft | Microsoft Azure Storage Explorer | Azure Storage Explorer (x64) | `1.47.0` | `1.47.1` | Version |
 | Microsoft | Microsoft Defender for Endpoint plug-in for WSL | Microsoft Defender for Endpoint plug-in for WSL | `2.26.921.1` | `2.26.1102.1` | Version |
 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `157.0.4341.24` | `159.0.4402.13` | Version |
 | Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `158.0.4357.0` | `160.0.4416.0` | Version |
@@ -334,8 +335,9 @@
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Vietnamese) (x64) | `115.44.0` | `115.46.0` | Version |
 | MuseScore | MuseScore Studio 4 | MuseScore Studio 4 | `4.7.6.261022093` | `4.7.7.261109195` | Version |
 | Mythicsoft Ltd | Agent Ransack | Agent Ransack | `9.2.3566.1` | `9.2.3569.1` | Version |
+| NEC Platforms, Ltd. | UNIVERGE BLUE CONNECT | UNIVERGE BLUE CONNECT | `2.32.143` | `2.34.121` | Version |
 | NetBird GmbH | NetBird | NetBird | `0.82.0` | `0.84.0` | Version |
-| NETworkManager | NETworkManager | NETworkManager | `2026.7.7.0` | `2026.11.15.0` | Version |
+| NETworkManager | NETworkManager | NETworkManager (x64) | `2026.7.7.0` | `2026.11.15.0` | Version, Branch |
 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `1.81.0` | `2.1.3` | Version |
 | Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.1.20261029` | `35.0.3.20261104` | Version |
 | NGWIN | PicPick | PicPick | `7.6.2` | `7.7.0` | Version |
@@ -345,7 +347,7 @@
 | Obsidian | Obsidian | Obsidian (x64) (Device) | `1.14.4` | `1.15.0` | Version |
 | ocenaudio | ocenaudio | ocenaudio | `3.22.1` | `3.22.3` | Version |
 | Oleg Shparber | Zeal | Zeal (x64) | `0.9.1` | `0.9.2` | Version |
-| openaudible.org | OpenAudible | OpenAudible | `5.1` | `5.3` | Version |
+| openaudible.org | OpenAudible | OpenAudible | `5.1.1` | `5.3` | Version |
 | OpenShot Studios | OpenShot Video Editor | OpenShot Video Editor (x64) | `4.0.1` | `4.1.1` | Version |
 | OpenVPN Technologies, Inc. | OpenVPN | OpenVPN (x64) | `2.7.802` | `2.7.902` | Version |
 | Oracle | Oracle Java Runtime Environment Version 8 | Java Runtime Environment Version 8 CPU (x64) | `8.0.5110.33` | `8.0.5130.04` | Version |
@@ -359,8 +361,9 @@
 | PDF-XChange Co Ltd | PDF-XChange PRO | PDF-XChange PRO 11 (x64) | `11.1.1.0` | `11.1.2.0` | Version |
 | PeaZip srl | PeaZip | PeaZip (x64) | `11.3.0` | `11.4.0` | Version |
 | PolderValley | SelfGuide Recorder | SelfGuide Recorder | `2.201.0.0` | `2.203.2.0` | Version |
-| Proton AG | Proton VPN | Proton VPN (x64) | `5.1.8` | `5.1.9` | Version |
+| Proton AG | Proton VPN | Proton VPN (x64) | `5.1.8` | `5.1.10` | Version |
 | PURSLANE | RustDesk | RustDesk | `1.5.0` | `1.5.3` | Version |
+| QGIS | QGIS LTR | QGIS LTR (x64) | `3.44.15` | `3.44.16` | Version |
 | QNAP | QNAP Qsync | QNAP Qsync | `5.1.10.0918` | `6.0.3.0703` | Version |
 | Rakuten Kobo Inc. | Kobo | Kobo | `4.38.23360` | `4.38.23483` | Version |
 | RingCentral | RingCentral App | RingCentral App (x64) | `26.3.3012.1855` | `26.4.1012.1904` | Version |
@@ -376,7 +379,7 @@
 | Siber Systems Inc | GoodSync Personal | GoodSync Personal | `12.11.12.2` | `12.11.14.4` | Version |
 | Siber Systems Inc | RoboForm | RoboForm | `9.9.4.6` | `10.0.4.4` | Version |
 | Skymatic GmbH | Cryptomator | Cryptomator | `1.19.6.6588` | `1.19.7.6591` | Version |
-| Slido | Slido | Slido | `1.23.1` | `1.23.3` | Version |
+| Slido | Slido | Slido | `1.23.2` | `1.23.3` | Version |
 | SmartBear Software | SoapUI | SoapUI (x64) | `5.10.0` | `5.10.1` | Version |
 | SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3334.0` | `10.0.3336.0` | Version |
 | Sober Lemur S.a.s. di Vacondio Andrea | PDFsam Basic | PDFsam Basic | `6.0.9` | `6.0.11` | Version |
@@ -390,21 +393,21 @@
 | TeamViewer GmbH | TeamViewer | TeamViewer (x64) (EXE) | `15.83.5.0` | `15.83.7.0` | Version |
 | TeamViewer GmbH | TeamViewer Host | TeamViewer Host (x64) (EXE) | `15.83.5.0` | `15.83.7.0` | Version |
 | TechSmith Corporation | Camtasia 2019 | Camtasia 2019 | `2019.0.11.17779` | `2019.0.11.17779` | App Name, Branch |
-| TextExpander, Inc. | TextExpander | TextExpander (x64) | `8.4.8` | `8.6.0` | Version |
+| TextExpander, Inc. | TextExpander | TextExpander (x64) | `8.4.8` | `8.6` | Version |
 | The Git Development Community | Git | Git (x64) | `2.56.0.4` | `2.56.1.1` | Version |
 | The VirtualGL Project | TurboVNC | TurboVNC (x64) | `3.3.1` | `3.3.2` | Version |
 | Thingamahoochie Software | WinMerge | WinMerge (x64) | `2.16.60` | `2.16.60.2` | Version |
 | Tidio | Tidio | Tidio | `5.7.0` | `5.11.0` | Version |
-| TightVNC | TightVNC | TightVNC 2 (x64) | `2.8.90.0` | `2.8.91.0` | Version |
-| TortoiseGit | TortoiseGit | TortoiseGit (x64) | `2.19.1.0` | `2.19.2.0` | Version |
+| TightVNC | TightVNC | TightVNC 2 (x64) | `2.8.90.0` | `2.8.91` | Version |
+| TortoiseGit | TortoiseGit | TortoiseGit (x64) | `2.19.1.0` | `2.19.3.0` | Version |
 | typora.io | Typora | Typora (x64) | `1.14.10` | `1.14.18` | Version |
 | Ultimaker | Ultimaker Cura | Cura (EXE) | `5.13.0` | `5.14.0` | Version |
 | Ultimaker | Ultimaker Cura | Cura (MSI) | `5.13.0` | `5.14.0` | Version |
 | UltraVNC | UltraVNC | UltraVNC (x64 MSI) | `1.8.3.1` | `1.8.3.2` | Version |
 | UltraVNC | UltraVNC | UltraVNC (x64) | `1.8.3.1` | `1.8.3.2` | Version |
 | VeraCrypt | VeraCrypt | VeraCrypt (x64) | `1.26.29` | `1.26.31` | Version |
-| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1252` | `9.2.1409` | Version |
-| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1252` | `9.2.1409` | Version |
+| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1252` | `9.2.1434` | Version |
+| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1252` | `9.2.1434` | Version |
 | Waterfox | Waterfox | Waterfox (x64) | `6.7.7` | `6.7.9` | Version |
 | Wazuh Inc. | Wazuh Agent | Wazuh Agent | `4.14.9` | `4.14.11` | Version |
 | Wildix Inc. | Wildix Collaboration | Wildix Collaboration (EXE) | `2.8.1.411` | `2.8.5.458` | Version |

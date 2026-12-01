@@ -21318,6 +21318,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-01",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.11.26.0",
+      "2.11.28.0",
+      1
+     ]
+    ]
    }
   ],
   "inmatrix-zoom-player": [
@@ -33943,6 +33956,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-01",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.32.143",
+      "2.34.121",
+      1
+     ]
+    ]
    }
   ],
   "neevia-technology-docuprinter-lt": [
@@ -34224,6 +34250,15 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-01",
+    "fields": [
+     "Branch"
+    ],
+    "removed": 0,
+    "versions": []
    }
   ],
   "new-relic-inc-new-relic-infrastructure-agent": [
@@ -38045,6 +38080,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-01",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "5.1.9",
+      "5.1.10",
+      1
+     ]
+    ]
    }
   ],
   "purslane-rustdesk": [
@@ -38297,6 +38345,21 @@
      [
       "3.44.13",
       "3.44.15",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-01",
+    "fields": [
+     "MSI upgrade code"
+    ],
+    "removed": 0,
+    "versions": [
+     [
+      "3.44.15",
+      "3.44.16",
       1
      ]
     ]
@@ -43498,6 +43561,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-01",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.6.0",
+      "8.6",
+      1
+     ]
+    ]
    }
   ],
   "tgrmn-software-bulk-rename-utility": [
@@ -44023,6 +44099,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-01",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.8.91.0",
+      "2.8.91",
+      1
+     ]
+    ]
    }
   ],
   "topaz-systems-inc-topaz-sigplusextlite": [
@@ -44076,6 +44165,19 @@
      [
       "2.19.1.0",
       "2.19.2.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-01",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.19.2.0",
+      "2.19.3.0",
       1
      ]
     ]
@@ -44160,6 +44262,20 @@
       1
      ]
     ]
+   },
+   {
+    "added": 1,
+    "branches_added": [
+     "Sketchup Pro 2025"
+    ],
+    "date": "2026-12-01",
+    "fields": [],
+    "removed": 0,
+    "repack_fields": [
+     "Detection rules"
+    ],
+    "repackaged": 1,
+    "versions": []
    }
   ],
   "trimble-solutions-corporation-trimble-connect": [
@@ -45901,6 +46017,19 @@
       "9.2.1393",
       "9.2.1409",
       1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-01",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.2.1409",
+      "9.2.1434",
+      2
      ]
     ]
    }
@@ -48508,7 +48637,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261130_074310_AppCatalog.json",
+ "history_through": "20261201_014055_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -48517,9 +48646,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "eb1e9ca5418458fa89fc0329485792e0ebf7e771",
-   "hash": "6bc772ab96cf46524cf43e6765cb95aaac252769",
-   "lastmod": "2026-11-28"
+   "exact": "16d3c4fca9a2e1fbac1215d84dcc25fcd8aa04d6",
+   "hash": "ee72d7e18ba80571c286b1089cd66c7d23ffc766",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "03004d2093b8259fa1c46219dfb73f856dc8b20d",
@@ -50297,9 +50426,9 @@
    "lastmod": "2026-11-23"
   },
   "https://eam.drung.dev/apps/inknoe-classpoint.html": {
-   "exact": "ffb90cb052849ca9faa672a9e0d8b618b6e6e7ed",
-   "hash": "ffb90cb052849ca9faa672a9e0d8b618b6e6e7ed",
-   "lastmod": "2026-11-27"
+   "exact": "64e2822d86372e5fbff797e5bde2ef576bf30168",
+   "hash": "64e2822d86372e5fbff797e5bde2ef576bf30168",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/inkscape.html": {
    "exact": "b4352e4da9a3bd3fe0ca8e73445d1f531f6697ea",
@@ -51442,9 +51571,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/nec-platforms-ltd-univerge-blue-connect.html": {
-   "exact": "c9eae294d7f6319b3684de2256b6dee42adaaedf",
-   "hash": "c9eae294d7f6319b3684de2256b6dee42adaaedf",
-   "lastmod": "2026-11-05"
+   "exact": "13ee010c650b00c50a19b7fa982929718cf33f7b",
+   "hash": "13ee010c650b00c50a19b7fa982929718cf33f7b",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/neevia-technology-docuprinter-lt.html": {
    "exact": "61bf49c8eb842d9d80dbbacfd16950a37d901812",
@@ -51472,9 +51601,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/networkmanager.html": {
-   "exact": "213c92ae82215554c452a8a6d800b2539f5ab843",
-   "hash": "213c92ae82215554c452a8a6d800b2539f5ab843",
-   "lastmod": "2026-11-16"
+   "exact": "31ea53f2cdde4238bd2a17ccef11bc873fda7281",
+   "hash": "31ea53f2cdde4238bd2a17ccef11bc873fda7281",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/new-relic-inc-new-relic-infrastructure-agent.html": {
    "exact": "9af6a77404c5d461f10d23595108595965fe52b3",
@@ -51892,9 +52021,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/proton-ag-proton-vpn.html": {
-   "exact": "0778c505fe0411ec0b99760992f4df850d27a624",
-   "hash": "0778c505fe0411ec0b99760992f4df850d27a624",
-   "lastmod": "2026-11-05"
+   "exact": "bee3a62795cf316ef3967b3d7d86fcb6f4124cbd",
+   "hash": "bee3a62795cf316ef3967b3d7d86fcb6f4124cbd",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/purslane-rustdesk.html": {
    "exact": "1f9c66146a4be13a7f3dbf7c8373148f487c61dd",
@@ -51937,9 +52066,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/qgis-ltr.html": {
-   "exact": "def6b17c068872c46cdb6e3b08ddf17f732c603b",
-   "hash": "def6b17c068872c46cdb6e3b08ddf17f732c603b",
-   "lastmod": "2026-11-05"
+   "exact": "de45e6b698167532af143a6553025819f2ed1962",
+   "hash": "de45e6b698167532af143a6553025819f2ed1962",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/qgis.html": {
    "exact": "c77d7637e389664e2e7afedc950af1e963918e09",
@@ -51962,9 +52091,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "7af8be104b53cdd97a13e8683a92c650afe69845",
-   "hash": "5736d31fc40037b372cfce32ca3d3cd47a5d449e",
-   "lastmod": "2026-11-28"
+   "exact": "457e03282144f61b1eefda1bdd7a33bd810aae3e",
+   "hash": "d1fe96d9244ef38b764653b94d9996ef647cd28d",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -52607,9 +52736,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/textexpander-inc-textexpander.html": {
-   "exact": "89740c373d3885c95e14cd62b75e187f1282ced9",
-   "hash": "89740c373d3885c95e14cd62b75e187f1282ced9",
-   "lastmod": "2026-11-13"
+   "exact": "0fa60d42884b9195770583c03e013879ff974818",
+   "hash": "0fa60d42884b9195770583c03e013879ff974818",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/tgrmn-software-bulk-rename-utility.html": {
    "exact": "ecc5db248785aa4bb8a925628906554ee8b5ac9f",
@@ -52717,9 +52846,9 @@
    "lastmod": "2026-11-19"
   },
   "https://eam.drung.dev/apps/tightvnc.html": {
-   "exact": "29f1c5d9970d1ae591e15e422aa8b2c360e7ef4d",
-   "hash": "29f1c5d9970d1ae591e15e422aa8b2c360e7ef4d",
-   "lastmod": "2026-11-28"
+   "exact": "b9f0e93bc40fb73dd3ddd7af073c3ea3c6f8d30c",
+   "hash": "b9f0e93bc40fb73dd3ddd7af073c3ea3c6f8d30c",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/topaz-systems-inc-topaz-sigplusextlite.html": {
    "exact": "e6c20d6710daf26f2fad7bf99676194d923a1b98",
@@ -52727,9 +52856,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/tortoisegit.html": {
-   "exact": "dea8e3d2dbbcb09a2e0e611a37cfb83a51bee204",
-   "hash": "dea8e3d2dbbcb09a2e0e611a37cfb83a51bee204",
-   "lastmod": "2026-11-19"
+   "exact": "3b93bba811c2b1b04022b376cef637f6e901674f",
+   "hash": "3b93bba811c2b1b04022b376cef637f6e901674f",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/tortoisehg.html": {
    "exact": "cb75f0ae2b71baf4f672fdd6a2329878e92f3fae",
@@ -52767,9 +52896,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/trimble-navigation-limited-sketchup-pro.html": {
-   "exact": "0d4da0b1ec3610114f06b7b926f1abf0fe1f9fee",
-   "hash": "0d4da0b1ec3610114f06b7b926f1abf0fe1f9fee",
-   "lastmod": "2026-11-05"
+   "exact": "1f61173aba5ff16bcc2513f2684213d476b5a47b",
+   "hash": "1f61173aba5ff16bcc2513f2684213d476b5a47b",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/trimble-solutions-corporation-trimble-connect.html": {
    "exact": "11c697aa7c86443f3cf149f7fa2594cc10ff30c8",
@@ -52852,9 +52981,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/vim-developers-vim.html": {
-   "exact": "702657cd609dcb736546dcd0702f809b6b6a77b7",
-   "hash": "702657cd609dcb736546dcd0702f809b6b6a77b7",
-   "lastmod": "2026-11-26"
+   "exact": "f97f81f0831d86fbf876fd16119511b9866d727e",
+   "hash": "f97f81f0831d86fbf876fd16119511b9866d727e",
+   "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/visual-paradigm-international-ltd-visual-paradigm-project-viewer.html": {
    "exact": "b77b2a8764f449a5db7bce458e38567ac3ce0e96",

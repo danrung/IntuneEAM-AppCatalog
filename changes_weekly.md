@@ -1,29 +1,30 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261130_074310_AppCatalog.json` (exported 2026-11-30 07:43:10)  
-> **vs:** `20261123_070615_AppCatalog.json` (exported 2026-11-23 07:06:15)  
+> **Comparing:** `20261201_014055_AppCatalog.json` (exported 2026-12-01 01:40:55)  
+> **vs:** `20261123_234433_AppCatalog.json` (exported 2026-11-23 23:44:33)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-11-30 07:43 UTC
+> **Generated:** 2026-12-01 01:41 UTC
 
 ## Summary
 
 | Change | Count |
 |--------|------:|
-| ✅ Added | 2 |
+| ✅ Added | 3 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 198 |
+| 🔄 Updated | 195 |
 | 🧩 Repackaged | 3 |
 
-> 96 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 104 further packages got a new package id with no change to the catalog entry or the deployment details.
 
-## ✅ Added (2 packages)
+## ✅ Added (3 packages)
 
 | Publisher | App | Branch | Version | Architecture |
 |-----------|-----|--------|---------|:------------:|
 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.20 | `9.20.0.58427` | x64 |
 | RStudio | Rstudio | RStudio 2026.11 | `2026.11.0.0` | x64 |
+| Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2025 | `2025.0.660` | x64 |
 
-## 🔄 Updated (198 packages)
+## 🔄 Updated (195 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -40,7 +41,7 @@
 | Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.99.57` | `1.100.59` | Version |
 | Burnaware | BurnAware Free | BurnAware Free | `19.5` | `19.6` | Version |
 | Cloud Software Group, Inc. | XenCenter | XenCenter | `2026.6.0` | `2026.7.0` | Version |
-| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9820.32758` | `7.1.9825.30388` | Version |
+| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9822.43041` | `7.1.9825.30388` | Version |
 | Datadog | Datadog Agent | Datadog Agent | `7.85.5` | `7.86.0` | Version |
 | DBeaver Corp | DBeaver Community | DBeaver Community (x64) | `26.2.5` | `26.2.5.2` | Version |
 | DBeaver Corp | DBeaver Enterprise | DBeaver Enterprise (x64) | `26.2.0.1` | `26.2.0.3` | Version |
@@ -64,7 +65,7 @@
 | Google LLC | Google Chrome | Google Chrome (x64) (msi) | `158.0.8127.37` | `158.0.8127.89` | Version |
 | GSL Biotech LLC | SnapGene Viewer | SnapGene Viewer | `9.0.0` | `9.0.1` | Version |
 | HP | HP Client Management Script Library | HP Client Management Script Library | `1.9.0` | `1.9.1` | Version |
-| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.22.0` | `2.11.26.0` | Version |
+| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.24.0` | `2.11.28.0` | Version |
 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.933.1` | `5.4.937.0` | Version |
 | International GeoGebra Institute | GeoGebra 6 | GeoGebra 6 | `6.0.936.0` | `6.0.937.0` | Version |
 | InterPromo GMBH | 4K Video Downloader+ | 4K Video Downloader+ (x64) | `26.4.0` | `26.4.1` | Version |
@@ -83,16 +84,12 @@
 | JetBrains | WebStorm | WebStorm 2025.3 (x64) | `2025.3.6.2` | `2025.3.6.3` | Version |
 | JetBrains | WebStorm | WebStorm 2026.1 (x64) | `2026.1.5.1` | `2026.1.5.2` | Version |
 | JetBrains | WebStorm | WebStorm 2026.2 (x64) | `2026.2.5` | `2026.2.5.1` | Version |
-| Kai Kramer | KeyStore Explorer | KeyStore Explorer | `5.7.0` | `5.7.1` | Version |
 | Kandra Labs, Inc. | Zulip | Zulip (x64) | `5.14.2` | `5.14.3` | Version |
 | KNIME AG | KNIME Analytics Platform | KNIME Analytics Platform | `5.12.0` | `5.12.1` | Version |
-| Kovid Goyal | Calibre | Calibre (x64) | `9.18.0` | `9.19.0` | Version |
 | Krisp | Krisp | Krisp 3.x | `3.19.7` | `3.20.5` | Version |
 | Krita Foundation | Krita | Krita (x64) | `5.3.4.1` | `5.3.5` | Version |
-| Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.6.18` | `8.7.16` | Version |
+| Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.7.11` | `8.7.16` | Version |
 | LiquidFiles Pty Ltd | LiquidFiles Outlook Plugin | LiquidFiles Outlook Plugin (Admin) | `3.0.51` | `3.0.57` | Version |
-| Microsoft | Azure Functions Core Tools | Azure Functions Core Tools (x64) | `4.16.1` | `4.17.0` | Version |
-| Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `159.0.4402.7` | `159.0.4402.13` | Version |
 | Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `160.0.4408.0` | `160.0.4416.0` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Chinese Simplified) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Chinese Traditional) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
@@ -105,7 +102,6 @@
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Portuguese Brazil) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Russian) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Spanish) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
-| Microsoft | Microsoft OneDrive | OneDrive (x64) | `26.204.1019.0009` | `26.212.1029.0006` | Version |
 | Microsoft | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) | `2.159.1231.0` | `2.160.1151.0` | Version |
 | Microsoft | Microsoft Visual Studio Code | Visual Studio Code (System Installer) (x64) | `1.147.0` | `1.148.0` | Version |
 | Mirantis, Inc | Lens Desktop | Lens Desktop | `2026.11.91422` | `2026.11.261430` | Version |
@@ -203,24 +199,26 @@
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Ukrainian) (x64) | `115.44.0` | `115.46.0` | Version |
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Vietnamese) (x64) | `115.44.0` | `115.46.0` | Version |
 | Mythicsoft Ltd | Agent Ransack | Agent Ransack | `9.2.3568.1` | `9.2.3569.1` | Version |
+| NEC Platforms, Ltd. | UNIVERGE BLUE CONNECT | UNIVERGE BLUE CONNECT | `2.32.143` | `2.34.121` | Version |
 | NetBird GmbH | NetBird | NetBird | `0.83.1` | `0.84.0` | Version |
+| NETworkManager | NETworkManager | NETworkManager (x64) | `2026.11.15.0` | `2026.11.15.0` | Branch |
 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.1.1` | `2.1.3` | Version |
-| NGWIN | PicPick | PicPick | `7.6.2` | `7.7.0` | Version |
 | ocenaudio | ocenaudio | ocenaudio | `3.22.2` | `3.22.3` | Version |
-| openaudible.org | OpenAudible | OpenAudible | `5.2` | `5.3` | Version |
 | PaperCut Software Pty Ltd | PaperCut MF | PaperCut MF 26.0 | `26.0.6.76873` | `26.0.7.77045` | Version |
 | PaperCut Software Pty Ltd | PaperCut NG | PaperCut NG 26.0 | `26.0.6.76874` | `26.0.7.77046` | Version |
+| Proton AG | Proton VPN | Proton VPN (x64) | `5.1.9` | `5.1.10` | Version |
+| QGIS | QGIS LTR | QGIS LTR (x64) | `3.44.15` | `3.44.16` | Version, MSI upgrade code |
 | Rocket.Chat Technologies Corp. | Rocket.Chat | Rocket.Chat (x64) | `4.19.3` | `4.19.4` | Version |
 | Sejda BV | Sejda PDF Desktop | Sejda PDF Desktop (x64) | `7.9.12` | `7.10.2` | Version |
 | SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3334.0` | `10.0.3336.0` | Version |
-| SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.1` | `2.5.2` | Version |
 | Softland | Softland doPDF | doPDF | `11.9.532` | `11.9.534` | Version |
-| The VirtualGL Project | TurboVNC | TurboVNC (x64) | `3.3.1` | `3.3.2` | Version |
+| TextExpander, Inc. | TextExpander | TextExpander (x64) | `8.6.0` | `8.6` | Version |
 | Thingamahoochie Software | WinMerge | WinMerge (x64) | `2.16.60` | `2.16.60.2` | Version |
-| TightVNC | TightVNC | TightVNC 2 (x64) | `2.8.90.0` | `2.8.91.0` | Version |
-| typora.io | Typora | Typora (x64) | `1.14.16` | `1.14.18` | Version |
-| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1373` | `9.2.1409` | Version |
-| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1373` | `9.2.1409` | Version |
+| TightVNC | TightVNC | TightVNC 2 (x64) | `2.8.90.0` | `2.8.91` | Version |
+| TortoiseGit | TortoiseGit | TortoiseGit (x64) | `2.19.2.0` | `2.19.3.0` | Version |
+| typora.io | Typora | Typora (x64) | `1.14.17` | `1.14.18` | Version |
+| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1373` | `9.2.1434` | Version |
+| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1373` | `9.2.1434` | Version |
 | Waterfox | Waterfox | Waterfox (x64) | `6.7.8` | `6.7.9` | Version |
 | Wazuh Inc. | Wazuh Agent | Wazuh Agent | `4.14.10` | `4.14.11` | Version |
 | Wrike.com | Wrike | Wrike (x64) | `4.6.2.3052` | `4.6.3.3073` | Version |
@@ -232,7 +230,7 @@ Same branch and version, new package, and the deployment template Intune creates
 
 | Publisher | App | Branch | Version | Changed |
 |-----------|-----|--------|:-------:|---------|
-| Iniciativas Informáticas y de Comunicación | Air Explorer | Air Explorer | `6.0.0.0` | Installer size |
+| Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2026 | `2026.2.243` | Detection rules |
 | Visual Paradigm International Ltd | Visual Paradigm Project Viewer | Visual Paradigm Project Viewer | `18.1.0.0` | Install command, Installer file, Installer size |
 | Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.7.0` | Uninstall command, Detection rules, MSI product code, Installer size |
 
