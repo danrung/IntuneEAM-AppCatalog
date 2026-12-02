@@ -1118,6 +1118,16 @@
       1
      ]
     ]
+   },
+   {
+    "added": 1,
+    "branches_added": [
+     "CMake 4.5 (x64)"
+    ],
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": []
    }
   ],
   "2brightsparks-ptd-ltd-syncbackfree": [
@@ -4459,6 +4469,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.130.39111.0",
+      "1.131.39495.0",
+      1
+     ]
+    ]
    }
   ],
   "ascensio-system-sia-avs-image-converter": [
@@ -4705,6 +4728,27 @@
      [
       "10.2.20",
       "10.2.22",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 1,
+    "branches_added": [
+     "Atlassian Confluence 11.1"
+    ],
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "10.2.22",
+      "10.2.23",
+      1
+     ],
+     [
+      "9.2.30",
+      "9.2.31",
       1
      ]
     ]
@@ -5135,6 +5179,19 @@
      [
       "1.19.2.0",
       "1.21.1.5",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.21.1.5",
+      "1.21.2.2",
       1
      ]
     ]
@@ -9152,6 +9209,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.1.9819.18791",
+      "1.1.9831.25089",
+      1
+     ]
+    ]
    }
   ],
   "cloud-software-group-inc-xencenter": [
@@ -11712,6 +11782,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "26.2.5.2",
+      "26.3.0",
+      1
+     ]
+    ]
    }
   ],
   "dbeaver-corp-dbeaver-enterprise": [
@@ -12042,6 +12125,19 @@
      [
       "26.2.5",
       "26.3",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "26.3",
+      "26.3.1",
       1
      ]
     ]
@@ -13960,6 +14056,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "26.11.0",
+      "26.11.1",
+      1
+     ]
+    ]
    }
   ],
   "draw-io-desktop": [
@@ -14858,6 +14967,19 @@
       2
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "280.4.5053",
+      "281.4.5455",
+      2
+     ]
+    ]
    }
   ],
   "druva-technologies-pte-ltd-druva-insync": [
@@ -14909,6 +15031,19 @@
      [
       "8.1.6",
       "8.1.9",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.1.9",
+      "8.2.1",
       1
      ]
     ]
@@ -16877,6 +17012,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "11.44.6",
+      "11.45.7",
+      1
+     ]
+    ]
    }
   ],
   "exacq-technologies-exacqvision-client": [
@@ -17446,6 +17594,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "13.2.7.24160",
+      "13.2.8.24181",
+      2
+     ]
+    ]
    }
   ],
   "foxit-software-foxit-pdf-editor-pro-13": [
@@ -17591,6 +17752,19 @@
       "2025.2.0.33046",
       "2026.2.1.39815",
       1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2026.2.1.39815",
+      "2026.2.2.39862",
+      2
      ]
     ]
    }
@@ -21612,6 +21786,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "5.4.937.0",
+      "5.4.938.0",
+      1
+     ]
+    ]
    }
   ],
   "international-geogebra-institute-geogebra-6": [
@@ -24989,6 +25176,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.7.16",
+      "8.9.10",
+      1
+     ]
+    ]
    }
   ],
   "laurent-cozic-joplin": [
@@ -26288,6 +26488,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.93.0",
+      "2.94.0",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-azure-connected-machine-agent": [
@@ -26668,6 +26881,19 @@
      [
       "16.5.0.41350",
       "17.0.0.41393",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "17.0.0.41393",
+      "17.1.0.41426",
       1
      ]
     ]
@@ -28093,6 +28319,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "160.0.4416.0",
+      "160.0.4435.0",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-edge-for-business": [
@@ -28535,6 +28774,19 @@
      [
       "18.7.5",
       "18.7.6",
+      14
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "18.7.6",
+      "18.7.7",
       14
      ]
     ]
@@ -29729,6 +29981,19 @@
      [
       "0.102.3001.0",
       "0.102.3101.0",
+      2
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "0.102.3101.0",
+      "0.102.3290.0",
       2
      ]
     ]
@@ -32311,6 +32576,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.53.3",
+      "1.53.4",
+      1
+     ]
+    ]
    }
   ],
   "mongodb-inc-mongodb-compass-isolated-edition": [
@@ -32508,6 +32786,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.53.3",
+      "1.53.4",
+      1
+     ]
+    ]
    }
   ],
   "mongodb-inc-mongodb-compass-readonly-edition": [
@@ -32702,6 +32993,19 @@
      [
       "1.53.2",
       "1.53.3",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.53.3",
+      "1.53.4",
       1
      ]
     ]
@@ -34705,6 +35009,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "35.0.3.20261104",
+      "35.0.5.20261130",
+      1
+     ]
+    ]
    }
   ],
   "nextivaone": [
@@ -34964,6 +35281,19 @@
      [
       "26.13.0",
       "26.13.1",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "26.13.1",
+      "26.14.0",
       1
      ]
     ]
@@ -36629,6 +36959,17 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "repack_fields": [
+     "Detection rules"
+    ],
+    "repackaged": 1,
+    "versions": []
    }
   ],
   "oracle-mysql-connector-net-9": [
@@ -37738,6 +38079,19 @@
      [
       "2.201.0.0",
       "2.203.2.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.203.2.0",
+      "2.206.0.0",
       1
      ]
     ]
@@ -41865,6 +42219,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.5.2",
+      "2.5.3",
+      1
+     ]
+    ]
    }
   ],
   "softland-dopdf": [
@@ -43790,6 +44157,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.56.1.1",
+      "2.56.1.2",
+      1
+     ]
+    ]
    }
   ],
   "the-virtualgl-project-turbovnc": [
@@ -44193,6 +44573,19 @@
      [
       "6.9",
       "7.0.1",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.0.1",
+      "7.2.5",
       1
      ]
     ]
@@ -48277,6 +48670,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-02",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.2.5",
+      "7.2.6",
+      1
+     ]
+    ]
    }
   ],
   "zoom-video-communications-inc-zoom-vdi-universal-plugin": [
@@ -48637,7 +49043,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261201_014055_AppCatalog.json",
+ "history_through": "20261202_103730_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -48646,14 +49052,14 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "16d3c4fca9a2e1fbac1215d84dcc25fcd8aa04d6",
-   "hash": "ee72d7e18ba80571c286b1089cd66c7d23ffc766",
-   "lastmod": "2026-12-01"
+   "exact": "096fe58613ffd082ead804b844bff7cae1041ca8",
+   "hash": "1d92f8fc8f1124ed59c31fd6d8142b8f3c1d9805",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
-   "exact": "03004d2093b8259fa1c46219dfb73f856dc8b20d",
-   "hash": "03004d2093b8259fa1c46219dfb73f856dc8b20d",
-   "lastmod": "2026-11-05"
+   "exact": "107701cb73eeb37a555161563b4008325a5add9c",
+   "hash": "107701cb73eeb37a555161563b4008325a5add9c",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-syncbackfree.html": {
    "exact": "ae4584f7381e9ca3381342f2d6b46441e0b91f45",
@@ -48916,9 +49322,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/articulate-360.html": {
-   "exact": "11a200478ff9f031eff4197699ad49087ad5b65a",
-   "hash": "11a200478ff9f031eff4197699ad49087ad5b65a",
-   "lastmod": "2026-11-11"
+   "exact": "29adbc380cc5b3f7833e10b2f6658946ffcfc3f2",
+   "hash": "29adbc380cc5b3f7833e10b2f6658946ffcfc3f2",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/articulate-replay-360.html": {
    "exact": "99473fcb70558e1b4948b6e826eb462b127f6eba",
@@ -48951,9 +49357,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/atlassian-inc-atlassian-confluence.html": {
-   "exact": "aedb6cfe7b4beaefecc489c05476589d88041f67",
-   "hash": "aedb6cfe7b4beaefecc489c05476589d88041f67",
-   "lastmod": "2026-11-26"
+   "exact": "80c45db33454b74de890d1ac6e4e0728ec6a737b",
+   "hash": "80c45db33454b74de890d1ac6e4e0728ec6a737b",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/atomi-systems-inc-atomi-systems-activepresenter.html": {
    "exact": "d18cdc10ba8e48318bc03687f1e8fae2e1ba309b",
@@ -48986,9 +49392,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/autodesk-inc-autodesk-identity-manager.html": {
-   "exact": "e61d74db8373dde4c32edaf17f59bb5d35cf5ddf",
-   "hash": "e61d74db8373dde4c32edaf17f59bb5d35cf5ddf",
-   "lastmod": "2026-11-05"
+   "exact": "ad1d4831854647bbdb8728b26c585090986cefe9",
+   "hash": "ad1d4831854647bbdb8728b26c585090986cefe9",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/autodesk-inc-autodesk-interoperability-tools.html": {
    "exact": "c6b23167ce106f974b988c006b2a30e5d6ad50e5",
@@ -49461,9 +49867,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/clockassist.html": {
-   "exact": "3035a803ab3dbb03495d0de319a96b712de007bd",
-   "hash": "3035a803ab3dbb03495d0de319a96b712de007bd",
-   "lastmod": "2026-11-19"
+   "exact": "11978ca50979f09f83c2935191ac1c48153b300f",
+   "hash": "11978ca50979f09f83c2935191ac1c48153b300f",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/cloud-software-group-inc-xencenter.html": {
    "exact": "c960547a5672f628bd12b300f1b4b21f6022f78c",
@@ -49606,9 +50012,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/dbeaver-corp-dbeaver-community.html": {
-   "exact": "3ba789c3eb6dbab8531d44f6c663e156e5158744",
-   "hash": "3ba789c3eb6dbab8531d44f6c663e156e5158744",
-   "lastmod": "2026-11-25"
+   "exact": "3f0b4906b6f2d47dbb1e93368dade557c5ffe3b3",
+   "hash": "3f0b4906b6f2d47dbb1e93368dade557c5ffe3b3",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/dbeaver-corp-dbeaver-enterprise.html": {
    "exact": "32a0314c7d8ef0b571b53dfaa48f41fb61e5bb51",
@@ -49626,9 +50032,9 @@
    "lastmod": "2026-11-25"
   },
   "https://eam.drung.dev/apps/dbvis-software-ab-dbvisualizer.html": {
-   "exact": "70ff9e4b8edef3cf8f87b91fb5887b4815250022",
-   "hash": "70ff9e4b8edef3cf8f87b91fb5887b4815250022",
-   "lastmod": "2026-11-20"
+   "exact": "07c3f7cba07f5148b322550035daa3a33aa784b8",
+   "hash": "07c3f7cba07f5148b322550035daa3a33aa784b8",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/dedoose-desktop-app.html": {
    "exact": "d75ea8afe39369da2206e826fd6e299cff4f230c",
@@ -49736,9 +50142,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/draftable-desktop.html": {
-   "exact": "dc9ff190bd351dd6df254102930b5871d06c6a63",
-   "hash": "dc9ff190bd351dd6df254102930b5871d06c6a63",
-   "lastmod": "2026-11-09"
+   "exact": "fe1a083c5e127ae37c1d46f5a7c7d9c1950064e9",
+   "hash": "fe1a083c5e127ae37c1d46f5a7c7d9c1950064e9",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/draw-io-desktop.html": {
    "exact": "be57587a10467cefd6a3f75602bdd888e3513498",
@@ -49751,14 +50157,14 @@
    "lastmod": "2026-11-18"
   },
   "https://eam.drung.dev/apps/dropbox.html": {
-   "exact": "67746c78d24a5110acca6db57bf981b2e35e9957",
-   "hash": "67746c78d24a5110acca6db57bf981b2e35e9957",
-   "lastmod": "2026-11-18"
+   "exact": "05ae3c3597dcb213e0cdc742b550010fd2b946c1",
+   "hash": "05ae3c3597dcb213e0cdc742b550010fd2b946c1",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/druva-technologies-pte-ltd-druva-insync.html": {
-   "exact": "fe01014f8a7779ea5969fc84db41feabf22d531d",
-   "hash": "fe01014f8a7779ea5969fc84db41feabf22d531d",
-   "lastmod": "2026-11-16"
+   "exact": "24aa5e1a601cf87ffe9400bd60a39a14d57d807d",
+   "hash": "24aa5e1a601cf87ffe9400bd60a39a14d57d807d",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/ducfabulous-ultraviewer.html": {
    "exact": "c2b36d6ec61b073c06c536d4546a7e3330e4ff91",
@@ -49991,9 +50397,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/evernote.html": {
-   "exact": "5ff8198d7289da256e1c23174f3493a329c5067f",
-   "hash": "5ff8198d7289da256e1c23174f3493a329c5067f",
-   "lastmod": "2026-11-24"
+   "exact": "bc90cc933f240978322aa91053b7f48fe8bfe6d4",
+   "hash": "bc90cc933f240978322aa91053b7f48fe8bfe6d4",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/exacq-technologies-exacqvision-client.html": {
    "exact": "26cbc3ce7305782c24fa1e54386ea8f1a3a9332d",
@@ -50061,9 +50467,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/foxit-software-foxit-pdf-editor-13.html": {
-   "exact": "9e3b452223545e6668399deb72b701c013cb08d5",
-   "hash": "9e3b452223545e6668399deb72b701c013cb08d5",
-   "lastmod": "2026-11-05"
+   "exact": "219911e6dffbe9988b34bb3acc9fced264196541",
+   "hash": "219911e6dffbe9988b34bb3acc9fced264196541",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/foxit-software-foxit-pdf-editor-2024.html": {
    "exact": "ae3be4267e8acf3f1f9b3dbb9a495a26ec5f5145",
@@ -50081,9 +50487,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/foxit-software-foxit-pdf-reader.html": {
-   "exact": "069cb8894de3769349bb8fe98eac21112f94c483",
-   "hash": "069cb8894de3769349bb8fe98eac21112f94c483",
-   "lastmod": "2026-11-05"
+   "exact": "63a9e2b618f42da92ba6e0372562ff83662e0cbf",
+   "hash": "63a9e2b618f42da92ba6e0372562ff83662e0cbf",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/foxit-software-foxit-phantompdf-10.html": {
    "exact": "872323337694ddb09c22aed5fcc3e7d2083279c9",
@@ -50451,9 +50857,9 @@
    "lastmod": "2026-11-12"
   },
   "https://eam.drung.dev/apps/international-geogebra-institute-geogebra-5.html": {
-   "exact": "c50fb682ac7273ad0545a502b07145066994f69d",
-   "hash": "c50fb682ac7273ad0545a502b07145066994f69d",
-   "lastmod": "2026-11-24"
+   "exact": "10b2fc82c26b2842c2e74da96bcd8ee596542547",
+   "hash": "10b2fc82c26b2842c2e74da96bcd8ee596542547",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/international-geogebra-institute-geogebra-6.html": {
    "exact": "40b803354aa5960ae97a7e5acec4e15f0dcdd979",
@@ -50726,9 +51132,9 @@
    "lastmod": "2026-11-09"
   },
   "https://eam.drung.dev/apps/lark-technologies-pte-ltd-lark-deployment-tool.html": {
-   "exact": "7e251b6061ffb985733b7616b4d26cccd6bb215d",
-   "hash": "7e251b6061ffb985733b7616b4d26cccd6bb215d",
-   "lastmod": "2026-11-24"
+   "exact": "2f08513941fda0f216c5a6138c8fffdd34f9c941",
+   "hash": "2f08513941fda0f216c5a6138c8fffdd34f9c941",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/lastpass.html": {
    "exact": "01447811238b6a3095fc5c67adac8c92a3e30f4d",
@@ -51041,9 +51447,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/microsoft-azure-cli.html": {
-   "exact": "676899d09f555bf0b5fd54ed4e702305a0e1a0af",
-   "hash": "676899d09f555bf0b5fd54ed4e702305a0e1a0af",
-   "lastmod": "2026-11-16"
+   "exact": "f2d57997292e885681679f1deae1d642c5d6cc9f",
+   "hash": "f2d57997292e885681679f1deae1d642c5d6cc9f",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/microsoft-azure-connected-machine-agent.html": {
    "exact": "6856bf6e85f4ff87e145e79c41dcc1ee8e351076",
@@ -51066,9 +51472,9 @@
    "lastmod": "2026-11-23"
   },
   "https://eam.drung.dev/apps/microsoft-azure-powershell.html": {
-   "exact": "715994f7e38abe511145dc6ea5f553edf32d6b03",
-   "hash": "715994f7e38abe511145dc6ea5f553edf32d6b03",
-   "lastmod": "2026-11-18"
+   "exact": "2165b64cc3d6963a5061a0852b07bb6c21f00587",
+   "hash": "2165b64cc3d6963a5061a0852b07bb6c21f00587",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/microsoft-azure-storage-explorer.html": {
    "exact": "afa4cc0328f680069104d5f627ca8bd4b2272329",
@@ -51111,9 +51517,9 @@
    "lastmod": "2026-11-23"
   },
   "https://eam.drung.dev/apps/microsoft-edge-dev.html": {
-   "exact": "d1fcb906762bd389a8678542cc2644d4f5bad514",
-   "hash": "d1fcb906762bd389a8678542cc2644d4f5bad514",
-   "lastmod": "2026-11-25"
+   "exact": "a3786e8b3168ec035d5117042cb4dbc74a94fa7e",
+   "hash": "a3786e8b3168ec035d5117042cb4dbc74a94fa7e",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/microsoft-edge-for-business.html": {
    "exact": "7321fd0b9501893b28df60cc1ed6575651505294",
@@ -51191,9 +51597,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/microsoft-ole-db-driver-18-for-sql-server.html": {
-   "exact": "d3277845ed7619e76c927500c681eecef1140b71",
-   "hash": "d3277845ed7619e76c927500c681eecef1140b71",
-   "lastmod": "2026-11-05"
+   "exact": "750c3d5f0092ba807d075e1563de6e555369f0ae",
+   "hash": "750c3d5f0092ba807d075e1563de6e555369f0ae",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/microsoft-on-premises-data-gateway.html": {
    "exact": "b9e24e27ad7300e4b2837b3dd5d8a962866c22a9",
@@ -51241,9 +51647,9 @@
    "lastmod": "2026-11-17"
   },
   "https://eam.drung.dev/apps/microsoft-powertoys.html": {
-   "exact": "b06c749bcf756fed894b2fbd7474093566f301f5",
-   "hash": "b06c749bcf756fed894b2fbd7474093566f301f5",
-   "lastmod": "2026-11-07"
+   "exact": "925a5bfa12973e2ac10278ff2307067886c056db",
+   "hash": "925a5bfa12973e2ac10278ff2307067886c056db",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/microsoft-purview-information-protection-client.html": {
    "exact": "a8137729aca23557d5b1966f1acd3b636a16a96e",
@@ -51481,19 +51887,19 @@
    "lastmod": "2026-11-17"
   },
   "https://eam.drung.dev/apps/mongodb-inc-mongodb-compass-isolated-edition.html": {
-   "exact": "21de1e8beabcc91474700a85ac62393001dc0fcb",
-   "hash": "21de1e8beabcc91474700a85ac62393001dc0fcb",
-   "lastmod": "2026-11-21"
+   "exact": "8e74d3375cee19e1e7c5285009ba3dd81c68693f",
+   "hash": "8e74d3375cee19e1e7c5285009ba3dd81c68693f",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/mongodb-inc-mongodb-compass-readonly-edition.html": {
-   "exact": "38e9acd25e3712b4b786c8c2b0bbb4e21d300251",
-   "hash": "38e9acd25e3712b4b786c8c2b0bbb4e21d300251",
-   "lastmod": "2026-11-21"
+   "exact": "81e6d7a9e81c69c5cc066dc5c05084516ee7871d",
+   "hash": "81e6d7a9e81c69c5cc066dc5c05084516ee7871d",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/mongodb-inc-mongodb-compass.html": {
-   "exact": "ba5d8c30d531f56d35c4d1985d63c72b2d44e13b",
-   "hash": "ba5d8c30d531f56d35c4d1985d63c72b2d44e13b",
-   "lastmod": "2026-11-21"
+   "exact": "37d101d0a11bccf3f10eb213638ae66fa192d0d7",
+   "hash": "37d101d0a11bccf3f10eb213638ae66fa192d0d7",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/moos-project-viewer.html": {
    "exact": "0d61b20e896cfb290d160fa76df94f5ceaba42dd",
@@ -51611,9 +52017,9 @@
    "lastmod": "2026-11-24"
   },
   "https://eam.drung.dev/apps/nextcloud.html": {
-   "exact": "6a26a655435909114144343ee03816f531b45b36",
-   "hash": "6a26a655435909114144343ee03816f531b45b36",
-   "lastmod": "2026-11-06"
+   "exact": "01d2cc67383110f30b223ca9d65ebb863e95543f",
+   "hash": "01d2cc67383110f30b223ca9d65ebb863e95543f",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/nextivaone.html": {
    "exact": "13d6e00c2df32ef07db0d90c2b0fc40507637964",
@@ -51686,9 +52092,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/node-js-foundation-node-js.html": {
-   "exact": "3e1776b64d8f44518d97fc1fc71629bc8fca48b4",
-   "hash": "3e1776b64d8f44518d97fc1fc71629bc8fca48b4",
-   "lastmod": "2026-11-12"
+   "exact": "48abb25dbae3e4685c74e3fb4d2f10639a5508dd",
+   "hash": "48abb25dbae3e4685c74e3fb4d2f10639a5508dd",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/nomachine-enterprise-client.html": {
    "exact": "93c4cafcf03555e8cc80245426e64630ea0fbf39",
@@ -51801,9 +52207,9 @@
    "lastmod": "2026-11-21"
   },
   "https://eam.drung.dev/apps/oracle-java-se-development-kit-17.html": {
-   "exact": "5ff3d3cd24db522637d5d3e6203a37e026c87df1",
-   "hash": "5ff3d3cd24db522637d5d3e6203a37e026c87df1",
-   "lastmod": "2026-11-18"
+   "exact": "485124a8fb8696b6dc091bf56771e0cee0f54164",
+   "hash": "485124a8fb8696b6dc091bf56771e0cee0f54164",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/oracle-java-se-development-kit-23.html": {
    "exact": "d935cbcabb2d316c77a47c3feb15fa0755836dbb",
@@ -51981,9 +52387,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/poldervalley-selfguide-recorder.html": {
-   "exact": "3fabe883b6c678093bca2b2898646aa70a943b26",
-   "hash": "3fabe883b6c678093bca2b2898646aa70a943b26",
-   "lastmod": "2026-11-06"
+   "exact": "5d36c931e1b50d3ce669922072057f478be4f3d9",
+   "hash": "5d36c931e1b50d3ce669922072057f478be4f3d9",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/poll-everywhere.html": {
    "exact": "55b4d039f68d477b67fd4c15d237e5b3bc9bea23",
@@ -52091,9 +52497,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "457e03282144f61b1eefda1bdd7a33bd810aae3e",
-   "hash": "d1fe96d9244ef38b764653b94d9996ef647cd28d",
-   "lastmod": "2026-12-01"
+   "exact": "26e234eaf24ff3f2d9ee0823e9a988e9244ee33d",
+   "hash": "c097cc94b825289364488e9cdfa0c0a1abfe7f5e",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -52456,9 +52862,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/softfever-orcaslicer.html": {
-   "exact": "7b9e00b501cec377554c876e188832fcba9c2f61",
-   "hash": "7b9e00b501cec377554c876e188832fcba9c2f61",
-   "lastmod": "2026-11-23"
+   "exact": "c3b0fa0d0f7372e44e0810f9cc424fe6051713c8",
+   "hash": "c3b0fa0d0f7372e44e0810f9cc424fe6051713c8",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/softland-dopdf.html": {
    "exact": "8ebfa7402dad7eb0fe1b0ab4eb87d7653d157471",
@@ -52806,9 +53212,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/the-git-development-community-git.html": {
-   "exact": "3c9ab24c17991d43f03478a68551ed0f2fb1b40a",
-   "hash": "3c9ab24c17991d43f03478a68551ed0f2fb1b40a",
-   "lastmod": "2026-11-12"
+   "exact": "2f998c394ee451c18bbff56305ed171b325dab6b",
+   "hash": "2f998c394ee451c18bbff56305ed171b325dab6b",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/the-graphviz-authors-graphviz.html": {
    "exact": "45066c93364904b0ff7435f5269fb6b97b05bf62",
@@ -52861,9 +53267,9 @@
    "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/tortoisehg.html": {
-   "exact": "cb75f0ae2b71baf4f672fdd6a2329878e92f3fae",
-   "hash": "cb75f0ae2b71baf4f672fdd6a2329878e92f3fae",
-   "lastmod": "2026-11-05"
+   "exact": "425cbe5aaf11909c9414adadb1ef58f0a323c5e0",
+   "hash": "425cbe5aaf11909c9414adadb1ef58f0a323c5e0",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/tortoisesvn-ipv6.html": {
    "exact": "653fabcf0deb99b5f66d3b10737cf1c6fedf7dd6",
@@ -53266,9 +53672,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/zoom-video-communications-inc-zoom-rooms.html": {
-   "exact": "b768cfb1ce2ff447ab533b165a87aeee8ca1b319",
-   "hash": "b768cfb1ce2ff447ab533b165a87aeee8ca1b319",
-   "lastmod": "2026-11-11"
+   "exact": "c54c728c6bd4c37547aabc41bdf73acb2857bb29",
+   "hash": "c54c728c6bd4c37547aabc41bdf73acb2857bb29",
+   "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/zoom-video-communications-inc-zoom-vdi-universal-plugin.html": {
    "exact": "b0be89eccfff6e45585ad149d877ed946bcf299f",
