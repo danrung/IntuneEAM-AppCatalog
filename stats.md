@@ -1,18 +1,18 @@
 # App Catalog Statistics
 
-> **Source:** `20261203_145602_AppCatalog.json` (exported 2026-12-03 14:56:02)  
-> **Generated:** 2026-12-03 14:56 UTC
+> **Source:** `20261204_132202_AppCatalog.json` (exported 2026-12-04 13:22:02)  
+> **Generated:** 2026-12-04 13:22 UTC
 
 ## Summary
 
 | Metric | Value |
 |--------|------:|
-| Total Packages | **1,605** |
+| Total Packages | **1,606** |
 | Unique Apps (Publisher + Name) | 935 |
 | Unique Products (by Product ID) | 934 |
 | Publishers | 498 |
 | Auto-Update Capable | 367 (22.9%) |
-| Not Auto-Update Capable | 1,238 (77.1%) |
+| Not Auto-Update Capable | 1,239 (77.1%) |
 | Available Locales | 65 |
 | Multi-Locale Packages | 0 |
 | Packages Without Architecture | 0 |
@@ -21,7 +21,7 @@
 
 | Rank | Publisher | Packages | Share |
 |-----:|-----------|--------:|------:|
-| 1 | Mozilla | 256 | 16.0% |
+| 1 | Mozilla | 256 | 15.9% |
 | 2 | Microsoft | 184 | 11.5% |
 | 3 | The Document Foundation | 59 | 3.7% |
 | 4 | JetBrains | 50 | 3.1% |
@@ -36,7 +36,7 @@
 
 | Architecture | Packages | Share |
 |--------------|--------:|------:|
-| x64 | 1,294 | 80.6% |
+| x64 | 1,295 | 80.6% |
 | x86,x64 | 311 | 19.4% |
 
 ## Available Locales

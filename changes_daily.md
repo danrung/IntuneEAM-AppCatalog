@@ -1,36 +1,56 @@
 # Catalog Changes — Daily (≥1 day apart)
 
-> **Comparing:** `20261203_145602_AppCatalog.json` (exported 2026-12-03 14:56:02)  
+> **Comparing:** `20261204_132202_AppCatalog.json` (exported 2026-12-04 13:22:02)  
 > **vs:** `20261202_103730_AppCatalog.json` (exported 2026-12-02 10:37:30)  
-> **Span:** 1 day between exports  
-> **Generated:** 2026-12-03 14:56 UTC
+> **Span:** 2 days between exports  
+> **Generated:** 2026-12-04 13:22 UTC
 
 ## Summary
 
 | Change | Count |
 |--------|------:|
-| ✅ Added | 0 |
+| ✅ Added | 1 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 69 |
-| 🧩 Repackaged | 0 |
+| 🔄 Updated | 96 |
+| 🧩 Repackaged | 2 |
 
-> 67 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 81 further packages got a new package id with no change to the catalog entry or the deployment details.
 
-## 🔄 Updated (69 packages)
+## ✅ Added (1 packages)
+
+| Publisher | App | Branch | Version | Architecture |
+|-----------|-----|--------|---------|:------------:|
+| Wireshark Foundation | Wireshark | Wireshark 5.0 (x64) (EXE) | `5.0.0` | x64 |
+
+## 🔄 Updated (96 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
 | 2BrightSparks Ptd Ltd | CMake | CMake 4.5 (x64) | `4.5.0` | `4.5.1` | Version |
 | 3Dflow srl | 3DF Zephyr Free | 3DF Zephyr Free version | `9.500` | `9.503` | Version |
 | Automattic | Simplenote | Simplenote (x64) | `2.27.1` | `2.27.2` | Version |
+| Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.100.59` | `1.100.62` | Version |
+| Brink Software B.V. | Ibis Calculeren voor Bouw | Ibis Calculeren voor Bouw | `4.3.246.0` | `4.4.363.0` | Version |
+| Burnaware | BurnAware Free | BurnAware Free | `19.6` | `19.7` | Version |
 | Cloudflare, Inc. | Cloudflare One Client | Cloudflare One Client | `26.8.2115.0` | `26.9.4083.0` | Version |
+| Creative Force | Creative Force Kelvin | Kelvin | `6.9.0` | `6.16.0` | Version |
 | CrisisGo Inc. | CrisisGo App | CrisisGo App | `6.36.2.12515` | `6.36.4.12561` | Version |
 | DigiDNA SARL | iMazing | iMazing | `3.6.6.1` | `3.6.7.0` | Version |
+| draw.io | draw.io Desktop | draw.io Desktop | `32.7.4` | `32.8.0` | Version |
 | Freedom Scientific | JAWS | JAWS 2026 (x64) | `2026.2603.86.400` | `2026.2609.91.400` | Version |
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (EXE) | `3.81.2` | `3.82.4` | Version |
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (MSI) | `3.81.2` | `3.82.4` | Version |
+| GitHub, Inc. | GitHub CLI | GitHub CLI (x64) | `2.106.0` | `2.106.1` | Version |
+| Google LLC | Google Chrome | Google Chrome (x64) (msi) | `158.0.8127.89` | `158.0.8127.108` | Version |
 | IDM Computer Solutions | UltraFTP | UltraFTP | `25.0.14` | `25.0.18` | Version |
 | Inknoe | ClassPoint | ClassPoint (x64) | `2.11.28.0` | `2.11.29.0` | Version |
+| JetBrains | DataGrip | DataGrip 2026.2 (x64) | `2026.2.7.1` | `2026.2.8` | Version |
+| JetBrains | JetBrains dotUltimate | dotUltimate 2025.2 | `2025.2.3` | `2025.2.6.3` | Version |
+| Kovid Goyal | Calibre | Calibre (x64) | `9.19.0` | `9.20.0` | Version |
+| Lansweeper | Lansweeper | Lansweeper | `13.1.0.5` | `13.1.1.3` | Version |
+| Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.9.10` | `8.9.13` | Version |
+| LogMeIn | LogMeIn Hamachi | LogMeIn Hamachi | `2.4.0.79` | `2.4.0.87` | Version |
+| Mattermost Inc. | Mattermost Desktop | Mattermost Desktop (x64) | `6.4.0` | `6.4.1` | Version |
 | Maxon Computer GmbH | ZBrush | ZBrush (x64) | `2027.0.1` | `2027.1.0` | Version |
 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9 (LTS) | `9.24.45.134586` | `9.24.46.136519` | Version, Detection rules |
 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `159.0.4402.13` | `159.0.4402.36` | Version |
@@ -83,10 +103,32 @@
 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `161.0` | `161.0.1` | Version |
 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `161.0` | `161.0.1` | Version |
 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `161.0` | `161.0.1` | Version |
+| MuseScore | MuseScore Studio 4 | MuseScore Studio 4 | `4.7.7.261109195` | `4.7.8.261202124` | Version |
 | NetBird GmbH | NetBird | NetBird | `0.84.0` | `0.84.1` | Version |
+| New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.1.3` | `2.2.0` | Version |
 | NV Access Limited | NV Access NVDA | NVDA | `2026.3.1` | `2026.3.2` | Version |
+| openaudible.org | OpenAudible | OpenAudible | `5.3` | `5.4` | Version |
+| OpenVPN Technologies, Inc. | OpenVPN | OpenVPN (x64) | `2.7.902` | `2.7.1001` | Version |
 | Passmark Software | PerformanceTest | PerformanceTest (x64) | `11.1.1014.0` | `12.0.17539.0` | Version, Detection rules |
+| PDFgear | PDFgear | PDFgear | `3.0.1` | `3.0.2` | Version |
 | Plex | Plex Media Server | Plex Media Server (x64) | `1.43.5.11079` | `1.43.6.11212` | Version |
+| RingCentral | RingCentral App | RingCentral App (x64) | `26.4.1012.1904` | `26.4.2012.1977` | Version |
+| Rocket.Chat Technologies Corp. | Rocket.Chat | Rocket.Chat (x64) | `4.19.4` | `4.19.5` | Version |
+| Tailscale Inc. | Tailscale | Tailscale (x64) | `1.104.7` | `1.106.3` | Version |
 | TeamViewer GmbH | TeamViewer | TeamViewer (x64) (EXE) | `15.83.7.0` | `15.84.6.0` | Version |
 | TeamViewer GmbH | TeamViewer Host | TeamViewer Host (x64) (EXE) | `15.83.7.0` | `15.84.6.0` | Version |
+| Thycotic Software, LLC | Thycotic Directory Services Agent | Thycotic Directory Services Agent (x64) (MSI) | `12.0.5041` | `12.0.5041` | Branch |
+| Tidio | Tidio | Tidio | `5.11.0` | `5.12.0` | Version |
+| TortoiseHg | TortoiseHg | TortoiseHg (x64) | `7.2.5` | `7.2.6` | Version |
+| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1434` | `9.2.1470` | Version |
+| Zandar Labs SL | Aptakube | Aptakube (x64) | `1.23.1` | `1.23.1` | Branch |
+
+## 🧩 Repackaged (2 packages)
+
+Same branch and version, new package, and the deployment template Intune creates from it changed.
+
+| Publisher | App | Branch | Version | Changed |
+|-----------|-----|--------|:-------:|---------|
+| Microsoft | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) | `2.160.1151.0` | Uninstall command, Detection rules, MSI product code, Installer size |
+| Visual Paradigm International Ltd | Visual Paradigm Project Viewer | Visual Paradigm Project Viewer | `18.1.0.0` | Install command, Installer file, Installer size |
 

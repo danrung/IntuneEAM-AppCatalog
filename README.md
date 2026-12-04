@@ -54,12 +54,12 @@ Items are table-based HTML with inline styles only, so they render in Outlook's 
 <!-- CATALOG_STATS_START -->
 | Metric | Value |
 |--------|-------|
-| Total Packages | **1,605** |
+| Total Packages | **1,606** |
 | Unique Products | 934 |
 | Publishers | 498 |
 | Auto-Update Capable | 367 (22.9%) |
 | Available Locales | 65 |
-| Last Export | 2026-12-03 14:56:02 |
+| Last Export | 2026-12-04 13:22:02 |
 <!-- CATALOG_STATS_END -->
 
 ## Data Fields
