@@ -1448,6 +1448,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-05",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.503",
+      "9.505",
+      1
+     ]
+    ]
    }
   ],
   "8x8-inc-8x8-work": [
@@ -7144,6 +7157,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-05",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.10.1",
+      "4.11.0",
+      1
+     ]
+    ]
    }
   ],
   "box-drive": [
@@ -9259,6 +9285,15 @@
     "fields": [],
     "removed": 0,
     "versions": []
+   },
+   {
+    "added": 0,
+    "date": "2026-12-05",
+    "fields": [
+     "Branch"
+    ],
+    "removed": 0,
+    "versions": []
    }
   ],
   "clockassist": [
@@ -10598,6 +10633,19 @@
      [
       "7.1.9822.43041",
       "7.1.9825.30388",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-05",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.1.9825.30388",
+      "7.1.9831.25371",
       1
      ]
     ]
@@ -17951,6 +17999,21 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-05",
+    "fields": [
+     "Detection rules"
+    ],
+    "removed": 0,
+    "versions": [
+     [
+      "1.1.4",
+      "26.3",
+      1
+     ]
+    ]
    }
   ],
   "freedom-scientific-fusion": [
@@ -23516,6 +23579,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-05",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2026.2.5",
+      "2026.2.6",
+      1
+     ]
+    ]
    }
   ],
   "jetbrains-intellij-idea-community": [
@@ -23918,6 +23994,19 @@
      [
       "2026.2.5",
       "2026.2.5.1",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-05",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2026.2.5.1",
+      "2026.2.6",
       1
      ]
     ]
@@ -36275,6 +36364,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-05",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.1.0.0",
+      "4.2.0.0",
+      1
+     ]
+    ]
    }
   ],
   "nutanix-inc-frame-app": [
@@ -43944,6 +44046,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-05",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.106.3",
+      "1.106.4",
+      1
+     ]
+    ]
    }
   ],
   "talkdesk-inc-talkdesk": [
@@ -44401,6 +44516,19 @@
      [
       "2024.3.5",
       "2024.3.7",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-05",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2024.3.7",
+      "2024.4.0",
       1
      ]
     ]
@@ -49713,7 +49841,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261204_132202_AppCatalog.json",
+ "history_through": "20261205_071222_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -49722,9 +49850,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "fde4f42b12ffac8a5f0295c958841bb11671eb9c",
-   "hash": "7d3d710875704abfc15374a46db914b9b4252156",
-   "lastmod": "2026-12-04"
+   "exact": "ce1479af13f31bf19315f1a7382f3e559179f5d2",
+   "hash": "68a70eb261cd5f2059bce4fe0d9dcc7b61481f7b",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "7ad778eb550085f9e1eee5fe4606b5da49e6a7db",
@@ -49757,9 +49885,9 @@
    "lastmod": "2026-11-28"
   },
   "https://eam.drung.dev/apps/3dflow-srl-3df-zephyr-free.html": {
-   "exact": "7e91d88e043431365ba87457a53bf4087abf8eba",
-   "hash": "7e91d88e043431365ba87457a53bf4087abf8eba",
-   "lastmod": "2026-12-03"
+   "exact": "3e6bd5b1d09482e4721c6a2bb96c2c9295b8ebd3",
+   "hash": "3e6bd5b1d09482e4721c6a2bb96c2c9295b8ebd3",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/3t-software-labs-ltd-robo-3t.html": {
    "exact": "c99b62b07b38113ff0eb3db3a6ad324fe6f2a321",
@@ -50322,9 +50450,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/box-cli.html": {
-   "exact": "c4d931b400d3dd6f8940172b672b90a34d868add",
-   "hash": "c4d931b400d3dd6f8940172b672b90a34d868add",
-   "lastmod": "2026-11-05"
+   "exact": "ce35bcda351b25397575cba0f04e4b0a1c0ea3b0",
+   "hash": "ce35bcda351b25397575cba0f04e4b0a1c0ea3b0",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/box-drive.html": {
    "exact": "d709ef1501676570e186699ff89a43dedcc0aef5",
@@ -50502,9 +50630,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/citrix-workspace-app-ltsr.html": {
-   "exact": "5751b38319f026549bb16518d12bfb1c313a5566",
-   "hash": "5751b38319f026549bb16518d12bfb1c313a5566",
-   "lastmod": "2026-11-20"
+   "exact": "47c4e0b12633cc5d17d5a5492a95298bf741a7f2",
+   "hash": "47c4e0b12633cc5d17d5a5492a95298bf741a7f2",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/citrix-workspace-app.html": {
    "exact": "8bc8ccf43bd2eda3fa7cb510e1b449045adb2613",
@@ -50602,9 +50730,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/coolutils-mail-viewer.html": {
-   "exact": "449cd528cd3f0d00c28d02bc2c291932e9a5b921",
-   "hash": "449cd528cd3f0d00c28d02bc2c291932e9a5b921",
-   "lastmod": "2026-11-25"
+   "exact": "9c20c04105b9c571654ce7e47d2b29313b4e548f",
+   "hash": "9c20c04105b9c571654ce7e47d2b29313b4e548f",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/counterpath-corporation-bria-enterprise.html": {
    "exact": "4c5da268658c3994ccfc9fbb03b3ea8ab6b710ee",
@@ -51172,9 +51300,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/freecad.html": {
-   "exact": "ff1d16406c7724c3f7e23d1f0637524a578e0db2",
-   "hash": "ff1d16406c7724c3f7e23d1f0637524a578e0db2",
-   "lastmod": "2026-11-05"
+   "exact": "16421598d27e39f0c1f07747f485cb97b403474e",
+   "hash": "16421598d27e39f0c1f07747f485cb97b403474e",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/freedom-scientific-fusion.html": {
    "exact": "4b59d8527ef9d2f5ef93775421fe542246e4b38e",
@@ -51667,9 +51795,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/jetbrains-goland.html": {
-   "exact": "9b472c3c2772b2b68ce84bb188fab4d11a4cf9ed",
-   "hash": "9b472c3c2772b2b68ce84bb188fab4d11a4cf9ed",
-   "lastmod": "2026-11-25"
+   "exact": "f6f4b2346291d6d959832cbcb42c6b279d52c2ce",
+   "hash": "f6f4b2346291d6d959832cbcb42c6b279d52c2ce",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/jetbrains-intellij-idea-community.html": {
    "exact": "abdc66434d35a92732ae29547870e3debb743d34",
@@ -51692,9 +51820,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/jetbrains-webstorm.html": {
-   "exact": "a39c5656a7ab429ea9dd7ceabb5f26625208fdb0",
-   "hash": "a39c5656a7ab429ea9dd7ceabb5f26625208fdb0",
-   "lastmod": "2026-11-25"
+   "exact": "a907d7062a1101b8a6b12470078092904aeda013",
+   "hash": "a907d7062a1101b8a6b12470078092904aeda013",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/joachim-eibl-kdiff3.html": {
    "exact": "26e15a3a922eb35eb20ab8285f5366b420cf16bd",
@@ -52787,9 +52915,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/nordvpn-nordlayer.html": {
-   "exact": "39a4f454950305ab142fa74d84b451de81294ebd",
-   "hash": "39a4f454950305ab142fa74d84b451de81294ebd",
-   "lastmod": "2026-11-05"
+   "exact": "c88ef4475b4abba7abf1d5938368ad80691fd9b1",
+   "hash": "c88ef4475b4abba7abf1d5938368ad80691fd9b1",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/nutanix-inc-frame-app.html": {
    "exact": "744d322891460fdb6d7185a412deba2b1c3b6f27",
@@ -53167,9 +53295,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "7abdc2958eb3a41bd400e33b05d1c1a4184b448c",
-   "hash": "30fd88bcb6b4ba3e582793a623b9b0210e369512",
-   "lastmod": "2026-12-04"
+   "exact": "c1b146302d3ac19ab40d4ed15cc8c162b09fc34c",
+   "hash": "c98d0fced3c8baedeea927fef12baef9ab6eec93",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -53697,9 +53825,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/tailscale-inc-tailscale.html": {
-   "exact": "4918c397b3f75d58ccfeab1f44d80d321ecfa570",
-   "hash": "4918c397b3f75d58ccfeab1f44d80d321ecfa570",
-   "lastmod": "2026-12-04"
+   "exact": "c8f71544b0c80f2b61a03903a69e835c9de2ff0a",
+   "hash": "c8f71544b0c80f2b61a03903a69e835c9de2ff0a",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/talkdesk-inc-talkdesk.html": {
    "exact": "f741d2a3178c713d88aa38367cf23eda5919760f",
@@ -53772,9 +53900,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/techsmith-corporation-snagit-2024.html": {
-   "exact": "74dfa1cad0adc7b2663e3e1b5537c97ae193c991",
-   "hash": "74dfa1cad0adc7b2663e3e1b5537c97ae193c991",
-   "lastmod": "2026-11-05"
+   "exact": "c5c5ac449de04f063e3100e3b4a940fd6c1f616e",
+   "hash": "c5c5ac449de04f063e3100e3b4a940fd6c1f616e",
+   "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/telus-business-connect-phone.html": {
    "exact": "438a5ab7ec601a5408454dd0df35125f13b68a27",
