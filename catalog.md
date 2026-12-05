@@ -1,7 +1,7 @@
 # App Catalog — Full Package List
 
-> **Source:** `20261205_071222_AppCatalog.json` (exported 2026-12-05 07:12:22)  
-> **Generated:** 2026-12-05 07:13 UTC  
+> **Source:** `20261205_201630_AppCatalog.json` (exported 2026-12-05 20:16:30)  
+> **Generated:** 2026-12-05 20:17 UTC  
 > **Total:** 1,606 packages · 934 unique products
 
 | # | Publisher | App Name | Branch | Version | Architecture | Auto-Update | Locales |
@@ -732,8 +732,8 @@
 | 724 | Microsoft | Microsoft PowerShell Core | PowerShell Core 7.1 (x64) | `7.1.7` | x64 | ❌ | en-US |
 | 725 | Microsoft | Microsoft PowerShell Core | PowerShell Core 6.2 (x64) | `6.2.4` | x64 | ❌ | en-US |
 | 726 | Microsoft | Microsoft PowerShell Core | PowerShell Core 7.5 (x64) | `7.5.12` | x64 | ❌ | en-US |
-| 727 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3290.0` | x64 | ✅ | en-US |
-| 728 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3290.0` | x64 | ✅ | en-US |
+| 727 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3290.0` | x64 | ✅ | en-US |
+| 728 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3290.0` | x64 | ✅ | en-US |
 | 729 | Microsoft | Microsoft Purview Information Protection client | Purview Information Protection client | `3.2.181.0` | x86,x64 | ❌ | en-US |
 | 730 | Microsoft | Microsoft Remote Desktop WebRTC Redirector | Remote Desktop WebRTC Redirector | `1.56.2603.20001` | x64 | ❌ | en-US |
 | 731 | Microsoft | Microsoft Skype for Desktop | Skype for Desktop | `8.126.0.208` | x86,x64 | ❌ | en-US |
@@ -830,52 +830,52 @@
 | 822 | MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.53.4` | x64 | ❌ | en-US |
 | 823 | MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.53.4` | x64 | ❌ | en-US |
 | 824 | MOOS Project Viewer | MOOS Project Viewer | MOOS Project Viewer | `4.4.0` | x86,x64 | ❌ | en-US |
-| 825 | Mozilla | Mozilla Firefox | Firefox (French) (x64) | `161.0.1` | x64 | ✅ | fr |
-| 826 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `161.0.1` | x64 | ✅ | af |
-| 827 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `161.0.1` | x64 | ✅ | et |
-| 828 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `161.0.1` | x64 | ✅ | zh-TW |
-| 829 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `161.0.1` | x64 | ✅ | hi-IN |
-| 830 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `161.0.1` | x64 | ✅ | el |
-| 831 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `161.0.1` | x64 | ✅ | es-MX |
-| 832 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `161.0.1` | x64 | ✅ | da |
-| 833 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `161.0.1` | x64 | ✅ | en-CA |
-| 834 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `161.0.1` | x64 | ✅ | ja |
-| 835 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `161.0.1` | x64 | ✅ | he |
-| 836 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `161.0.1` | x64 | ✅ | pl |
-| 837 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `161.0.1` | x64 | ✅ | sl |
-| 838 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `161.0.1` | x64 | ✅ | de |
-| 839 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `161.0.1` | x64 | ✅ | ru |
-| 840 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `161.0.1` | x64 | ✅ | es-ES |
-| 841 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `161.0.1` | x64 | ✅ | kk |
-| 842 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `161.0.1` | x64 | ✅ | cs |
+| 825 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `161.0.1` | x64 | ✅ | pt-BR |
+| 826 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `161.0.1` | x64 | ✅ | sk |
+| 827 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `161.0.1` | x64 | ✅ | tr |
+| 828 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `161.0.1` | x64 | ✅ | nb-NO |
+| 829 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `161.0.1` | x64 | ✅ | es-ES |
+| 830 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `161.0.1` | x64 | ✅ | sr |
+| 831 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `161.0.1` | x64 | ✅ | eu |
+| 832 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `161.0.1` | x64 | ✅ | en-CA |
+| 833 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `161.0.1` | x64 | ✅ | ru |
+| 834 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `161.0.1` | x64 | ✅ | hu |
+| 835 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `161.0.1` | x64 | ✅ | es-MX |
+| 836 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `161.0.1` | x64 | ✅ | fi |
+| 837 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `161.0.1` | x64 | ✅ | ro |
+| 838 | Mozilla | Mozilla Firefox | Firefox (French) (x64) | `161.0.1` | x64 | ✅ | fr |
+| 839 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `161.0.1` | x64 | ✅ | it |
+| 840 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `161.0.1` | x64 | ✅ | af |
+| 841 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `161.0.1` | x64 | ✅ | ko |
+| 842 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `161.0.1` | x64 | ✅ | da |
 | 843 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `161.0.1` | x64 | ✅ | id |
-| 844 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `161.0.1` | x64 | ✅ | uk |
-| 845 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `161.0.1` | x64 | ✅ | fi |
-| 846 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `161.0.1` | x64 | ✅ | zh-CN |
-| 847 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `161.0.1` | x64 | ✅ | sr |
-| 848 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `161.0.1` | x64 | ✅ | en-GB |
-| 849 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `161.0.1` | x64 | ✅ | nb-NO |
-| 850 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `161.0.1` | x64 | ✅ | hu |
-| 851 | Mozilla | Mozilla Firefox | Firefox (English US) (x64) | `161.0.1` | x64 | ✅ | en-US |
-| 852 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `161.0.1` | x64 | ✅ | gl |
-| 853 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `161.0.1` | x64 | ✅ | sv-SE |
-| 854 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `161.0.1` | x64 | ✅ | sk |
-| 855 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `161.0.1` | x64 | ✅ | lv |
-| 856 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `161.0.1` | x64 | ✅ | hr |
-| 857 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `161.0.1` | x64 | ✅ | bg |
-| 858 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `161.0.1` | x64 | ✅ | nl |
-| 859 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `161.0.1` | x64 | ✅ | nn-NO |
-| 860 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `161.0.1` | x64 | ✅ | tr |
-| 861 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `161.0.1` | x64 | ✅ | pt-PT |
-| 862 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `161.0.1` | x64 | ✅ | it |
-| 863 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `161.0.1` | x64 | ✅ | ko |
-| 864 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `161.0.1` | x64 | ✅ | lt |
-| 865 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `161.0.1` | x64 | ✅ | eu |
-| 866 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `161.0.1` | x64 | ✅ | pt-BR |
-| 867 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `161.0.1` | x64 | ✅ | ro |
-| 868 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `161.0.1` | x64 | ✅ | th |
-| 869 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `161.0.1` | x64 | ✅ | vi |
-| 870 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `161.0.1` | x64 | ✅ | ar |
+| 844 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `161.0.1` | x64 | ✅ | cs |
+| 845 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `161.0.1` | x64 | ✅ | de |
+| 846 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `161.0.1` | x64 | ✅ | kk |
+| 847 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `161.0.1` | x64 | ✅ | he |
+| 848 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `161.0.1` | x64 | ✅ | ja |
+| 849 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `161.0.1` | x64 | ✅ | uk |
+| 850 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `161.0.1` | x64 | ✅ | lv |
+| 851 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `161.0.1` | x64 | ✅ | en-GB |
+| 852 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `161.0.1` | x64 | ✅ | el |
+| 853 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `161.0.1` | x64 | ✅ | gl |
+| 854 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `161.0.1` | x64 | ✅ | ar |
+| 855 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `161.0.1` | x64 | ✅ | pl |
+| 856 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `161.0.1` | x64 | ✅ | bg |
+| 857 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `161.0.1` | x64 | ✅ | nn-NO |
+| 858 | Mozilla | Mozilla Firefox | Firefox (English US) (x64) | `161.0.1` | x64 | ✅ | en-US |
+| 859 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `161.0.1` | x64 | ✅ | pt-PT |
+| 860 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `161.0.1` | x64 | ✅ | zh-CN |
+| 861 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `161.0.1` | x64 | ✅ | hr |
+| 862 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `161.0.1` | x64 | ✅ | et |
+| 863 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `161.0.1` | x64 | ✅ | lt |
+| 864 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `161.0.1` | x64 | ✅ | hi-IN |
+| 865 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `161.0.1` | x64 | ✅ | zh-TW |
+| 866 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `161.0.1` | x64 | ✅ | sv-SE |
+| 867 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `161.0.1` | x64 | ✅ | nl |
+| 868 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `161.0.1` | x64 | ✅ | sl |
+| 869 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `161.0.1` | x64 | ✅ | th |
+| 870 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `161.0.1` | x64 | ✅ | vi |
 | 871 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `161.0.1` | x64 | ✅ | ms |
 | 872 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Portuguese Brazilian) (x64) | `102.15.1` | x64 | ✅ | pt-BR |
 | 873 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Greek) (x64) | `102.15.1` | x64 | ✅ | el |

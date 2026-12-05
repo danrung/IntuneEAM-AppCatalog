@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261205_071222_AppCatalog.json` (exported 2026-12-05 07:12:22)  
-> **vs:** `20261127_210124_AppCatalog.json` (exported 2026-11-27 21:01:24)  
+> **Comparing:** `20261205_201630_AppCatalog.json` (exported 2026-12-05 20:16:30)  
+> **vs:** `20261128_195257_AppCatalog.json` (exported 2026-11-28 19:52:57)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-05 07:13 UTC
+> **Generated:** 2026-12-05 20:17 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 4 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 163 |
+| 🔄 Updated | 156 |
 | 🧩 Repackaged | 4 |
 
-> 123 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 125 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (4 packages)
 
@@ -25,11 +25,10 @@
 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2025 | `2025.0.660` | x64 |
 | Wireshark Foundation | Wireshark | Wireshark 5.0 (x64) (EXE) | `5.0.0` | x64 |
 
-## 🔄 Updated (163 packages)
+## 🔄 Updated (156 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
-| 3Dconnexion UK | 3DxWare 10 | 3DxWare 10 | `10.9.15.753` | `10.9.16.13` | Version |
 | 3Dflow srl | 3DF Zephyr Free | 3DF Zephyr Free version | `9.500` | `9.505` | Version |
 | Articulate | Articulate 360 | Articulate 360 (EXE) | `1.130.39111.0` | `1.131.39495.0` | Version |
 | Atlassian Inc | Atlassian Confluence | Atlassian Confluence 10.2 | `10.2.22` | `10.2.23` | Version |
@@ -48,14 +47,12 @@
 | CrisisGo Inc. | CrisisGo App | CrisisGo App | `6.36.2.12515` | `6.36.4.12561` | Version |
 | DBeaver Corp | DBeaver Community | DBeaver Community (x64) | `26.2.5.2` | `26.3.0` | Version |
 | DbVis Software AB | DbVisualizer | DbVisualizer with Java (x64) | `26.3` | `26.3.1` | Version |
-| DigiDNA SARL | iMazing | iMazing | `3.6.5.0` | `3.6.7.0` | Version |
+| DigiDNA SARL | iMazing | iMazing | `3.6.6.1` | `3.6.7.0` | Version |
 | Draftable | Draftable Desktop | Draftable Desktop (Per Machine) | `26.11.0` | `26.11.1` | Version |
 | draw.io | draw.io Desktop | draw.io Desktop | `32.7.4` | `32.8.0` | Version |
 | Dropbox | Dropbox | Dropbox (x64) (EXE) | `280.4.5053` | `281.4.5455` | Version |
 | Dropbox | Dropbox | Dropbox (x64) (MSI) | `280.4.5053` | `281.4.5455` | Version |
 | Druva Technologies Pte. Ltd | Druva inSync | Druva inSync | `8.1.9` | `8.2.1` | Version |
-| Eclipse Foundation | Eclipse Temurin JDK with Hotspot 11 (LTS) | Eclipse Temurin JDK with Hotspot 11 (LTS) (x64) | `11.0.33.10` | `11.0.33.101` | Version |
-| Eclipse Foundation | Eclipse Temurin JRE with Hotspot 11 (LTS) | Eclipse Temurin JRE with Hotspot 11 (LTS) (x64) | `11.0.33.10` | `11.0.33.101` | Version |
 | Evernote | Evernote | Evernote | `11.44.6` | `11.45.7` | Version |
 | Foxit Software | Foxit PDF Editor 13 | Foxit PDF Editor 13 | `13.2.7.24160` | `13.2.8.24181` | Version |
 | Foxit Software | Foxit PDF Editor 13 | Foxit PDF Editor 13 (Multi-Language) | `13.2.7.24160` | `13.2.8.24181` | Version |
@@ -65,13 +62,11 @@
 | Freedom Scientific | JAWS | JAWS 2026 (x64) | `2026.2603.86.400` | `2026.2609.91.400` | Version |
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (EXE) | `3.81.2` | `3.82.4` | Version |
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (MSI) | `3.81.2` | `3.82.4` | Version |
-| geek Software GmbH | PDF24 Creator | PDF24 Creator | `11.36.0` | `11.36.1` | Version |
 | GitHub, Inc. | GitHub CLI | GitHub CLI (x64) | `2.106.0` | `2.106.1` | Version |
 | Google LLC | Google Chrome | Google Chrome (x64) (msi) | `158.0.8127.89` | `158.0.8127.108` | Version |
 | IDM Computer Solutions | UltraFTP | UltraFTP | `25.0.14` | `25.0.18` | Version |
 | Inknoe | ClassPoint | ClassPoint (x64) | `2.11.26.0` | `2.11.29.0` | Version |
 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.937.0` | `5.4.938.0` | Version |
-| InterPromo GMBH | 4K Video Downloader+ | 4K Video Downloader+ (x64) | `26.4.0` | `26.4.1` | Version |
 | JetBrains | DataGrip | DataGrip 2026.2 (x64) | `2026.2.7.1` | `2026.2.8` | Version |
 | JetBrains | GoLand | GoLand 2026.2 (x64) | `2026.2.5` | `2026.2.6` | Version |
 | JetBrains | JetBrains dotUltimate | dotUltimate 2025.2 | `2025.2.3` | `2025.2.6.3` | Version |
@@ -157,7 +152,7 @@
 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `161.0` | `161.0.1` | Version |
 | MuseScore | MuseScore Studio 4 | MuseScore Studio 4 | `4.7.7.261109195` | `4.7.8.261202124` | Version |
 | NEC Platforms, Ltd. | UNIVERGE BLUE CONNECT | UNIVERGE BLUE CONNECT | `2.32.143` | `2.34.121` | Version |
-| NetBird GmbH | NetBird | NetBird | `0.83.1` | `0.84.1` | Version |
+| NetBird GmbH | NetBird | NetBird | `0.84.0` | `0.84.1` | Version |
 | NETworkManager | NETworkManager | NETworkManager (x64) | `2026.11.15.0` | `2026.11.15.0` | Branch |
 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.1.3` | `2.2.0` | Version |
 | Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.3.20261104` | `35.0.5.20261130` | Version |
@@ -174,7 +169,6 @@
 | QGIS | QGIS LTR | QGIS LTR (x64) | `3.44.15` | `3.44.16` | Version, MSI upgrade code |
 | RingCentral | RingCentral App | RingCentral App (x64) | `26.4.1012.1904` | `26.4.2012.1977` | Version |
 | Rocket.Chat Technologies Corp. | Rocket.Chat | Rocket.Chat (x64) | `4.19.4` | `4.19.5` | Version |
-| SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3335.0` | `10.0.3336.0` | Version |
 | SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.2` | `2.5.3` | Version |
 | Tailscale Inc. | Tailscale | Tailscale (x64) | `1.104.7` | `1.106.4` | Version |
 | TeamViewer GmbH | TeamViewer | TeamViewer (x64) (EXE) | `15.83.7.0` | `15.84.6.0` | Version |
@@ -182,10 +176,9 @@
 | TechSmith Corporation | Snagit 2024 | Snagit 2024 | `2024.3.7` | `2024.4.0` | Version |
 | TextExpander, Inc. | TextExpander | TextExpander (x64) | `8.6.0` | `8.6` | Version |
 | The Git Development Community | Git | Git (x64) | `2.56.1.1` | `2.56.1.2` | Version |
-| Thingamahoochie Software | WinMerge | WinMerge (x64) | `2.16.60` | `2.16.60.2` | Version |
 | Thycotic Software, LLC | Thycotic Directory Services Agent | Thycotic Directory Services Agent (x64) (MSI) | `12.0.5041` | `12.0.5041` | Branch |
 | Tidio | Tidio | Tidio | `5.11.0` | `5.12.0` | Version |
-| TightVNC | TightVNC | TightVNC 2 (x64) | `2.8.90.0` | `2.8.91` | Version |
+| TightVNC | TightVNC | TightVNC 2 (x64) | `2.8.91.0` | `2.8.91` | Version |
 | TortoiseGit | TortoiseGit | TortoiseGit (x64) | `2.19.2.0` | `2.19.3.0` | Version |
 | TortoiseHg | TortoiseHg | TortoiseHg (x64) | `7.0.1` | `7.2.6` | Version |
 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1409` | `9.2.1434` | Version |
