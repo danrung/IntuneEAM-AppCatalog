@@ -1,9 +1,9 @@
 # Catalog Changes — Daily (≥1 day apart)
 
-> **Comparing:** `20261205_201630_AppCatalog.json` (exported 2026-12-05 20:16:30)  
+> **Comparing:** `20261206_070005_AppCatalog.json` (exported 2026-12-06 07:00:05)  
 > **vs:** `20261204_132202_AppCatalog.json` (exported 2026-12-04 13:22:02)  
 > **Span:** 1 day between exports  
-> **Generated:** 2026-12-05 20:17 UTC
+> **Generated:** 2026-12-06 07:00 UTC
 
 ## Summary
 
@@ -14,7 +14,7 @@
 | 🔄 Updated | 10 |
 | 🧩 Repackaged | 0 |
 
-> 84 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 101 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## 🔄 Updated (10 packages)
 
