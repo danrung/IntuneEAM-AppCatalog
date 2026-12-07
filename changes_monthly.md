@@ -1,9 +1,9 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261206_201649_AppCatalog.json` (exported 2026-12-06 20:16:49)  
-> **vs:** `20261106_191356_AppCatalog.json` (exported 2026-11-06 19:13:56)  
+> **Comparing:** `20261207_073607_AppCatalog.json` (exported 2026-12-07 07:36:07)  
+> **vs:** `20261107_053802_AppCatalog.json` (exported 2026-11-07 05:38:02)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-06 20:17 UTC
+> **Generated:** 2026-12-07 07:36 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 11 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 385 |
+| 🔄 Updated | 382 |
 | 🧩 Repackaged | 2 |
 
-> 118 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 117 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (11 packages)
 
@@ -32,7 +32,7 @@
 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2025 | `2025.0.660` | x64 |
 | Wireshark Foundation | Wireshark | Wireshark 5.0 (x64) (EXE) | `5.0.0` | x64 |
 
-## 🔄 Updated (385 packages)
+## 🔄 Updated (382 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -129,7 +129,7 @@
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (EXE) | `3.80.1` | `3.82.4` | Version |
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (MSI) | `3.80.1` | `3.82.4` | Version |
 | Garmin | Garmin Express | Garmin Express | `7.29.1.0` | `7.29.1.0` | Architecture, Detection rules, Install context |
-| geek Software GmbH | PDF24 Creator | PDF24 Creator | `11.32.0` | `11.36.1` | Version |
+| geek Software GmbH | PDF24 Creator | PDF24 Creator | `11.33.0` | `11.36.1` | Version |
 | General Workings, Inc. | General Workings Streamlabs OBS | Streamlabs OBS | `1.22.4` | `1.22.5` | Version |
 | Genesys | Genesys Cloud | Genesys Cloud (x64) | `2.56.933` | `2.57.944` | Version, Uninstall command |
 | GIMP | GIMP | GIMP | `3.2.6.0` | `3.2.8.0` | Version |
@@ -227,15 +227,15 @@
 | Microsoft | Microsoft OneDrive | OneDrive (x64) | `26.195.1006.0007` | `26.212.1029.0006` | Version |
 | Microsoft | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) | `2.159.1231.0` | `2.160.1151.0` | Version |
 | Microsoft | Microsoft PowerShell Core | PowerShell Core 7.6 (x64) | `7.6.6` | `7.6.10` | Version |
-| Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3001.0` | `0.102.3290.0` | Version |
-| Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3001.0` | `0.102.3290.0` | Version |
+| Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3101.0` | `0.102.3290.0` | Version |
+| Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3101.0` | `0.102.3290.0` | Version |
 | Microsoft | Microsoft Purview Information Protection client | Purview Information Protection client | `3.2.176.0` | `3.2.181.0` | Version |
 | Microsoft | Microsoft SQL Server Management Studio 22 | SQL Server Management Studio 22 | `22.11.3` | `22.12.1` | Version |
 | Microsoft | Microsoft Visual Studio 2022 Community | Microsoft Visual Studio 2022 Community | `17.14.37827.9` | `17.14.37906.3` | Version |
 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (Current) | `17.14.37827.9` | `17.14.37906.3` | Version |
 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (Current) | `17.14.37827.9` | `17.14.37906.3` | Version |
 | Microsoft | Microsoft Visual Studio 2026 Professional | Microsoft Visual Studio 2026 Professional (Current) | `18.11.12328.437` | `18.12.12412.261` | Version |
-| Microsoft | Microsoft Visual Studio Code | Visual Studio Code (System Installer) (x64) | `1.145.1` | `1.149.0` | Version |
+| Microsoft | Microsoft Visual Studio Code | Visual Studio Code (System Installer) (x64) | `1.145.2` | `1.149.0` | Version |
 | Microsoft | Microsoft Visual Studio Team Explorer 2022 | Microsoft Visual Studio Team Explorer 2022 | `17.14.37827.9` | `17.14.37906.3` | Version |
 | Microsoft | OpenJDK | OpenJDK 21 (x64) | `21.0.13.0` | `21.0.13.1` | Version |
 | Microsoft | OpenJDK | OpenJDK 25 (x64) | `25.0.5.0` | `25.0.5.1` | Version |
@@ -376,7 +376,6 @@
 | Rocket.Chat Technologies Corp. | Rocket.Chat | Rocket.Chat (x64) | `4.19.1` | `4.19.5` | Version |
 | Salesforce | Salesforce CLI sf v2 | Salesforce CLI sf v2 (x64) | `2.156.8` | `2.159.7` | Version |
 | Scooter Software, Inc. | Beyond Compare | Beyond Compare 5 (x64) | `5.2.7.32913` | `5.2.8.33052` | Version |
-| secrypt MgbH | digiSeal Reader | digiSeal Reader | `8.0.0.6` | `8.0.0.7` | Version |
 | Sejda BV | Sejda PDF Desktop | Sejda PDF Desktop (x64) | `7.9.12` | `7.10.2` | Version |
 | Serverdata.net, Inc. | Elevate UC | Elevate UC (x64) | `2.34.70.0` | `2.34.121.0` | Version |
 | Siber Systems Inc | GoodSync 12 | GoodSync 12 | `12.11.12.2` | `12.11.14.4` | Version |
@@ -405,8 +404,6 @@
 | TortoiseGit | TortoiseGit | TortoiseGit (x64) | `2.19.1.0` | `2.19.3.0` | Version |
 | TortoiseHg | TortoiseHg | TortoiseHg (x64) | `7.0.1` | `7.2.6` | Version |
 | typora.io | Typora | Typora (x64) | `1.14.10` | `1.14.18` | Version |
-| UltraVNC | UltraVNC | UltraVNC (x64 MSI) | `1.8.3.1` | `1.8.3.2` | Version |
-| UltraVNC | UltraVNC | UltraVNC (x64) | `1.8.3.1` | `1.8.3.2` | Version |
 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1302` | `9.2.1434` | Version |
 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1302` | `9.2.1470` | Version |
 | Waterfox | Waterfox | Waterfox (x64) | `6.7.7` | `6.7.9` | Version |

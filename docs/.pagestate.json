@@ -49841,7 +49841,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261206_201649_AppCatalog.json",
+ "history_through": "20261207_073607_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -49850,7 +49850,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "bf79cc1ad6219bb43dd962f2b3b6b1912dbabba2",
+   "exact": "e7cecd3c00a7838f4687c543ee32da9f8ab44205",
    "hash": "68a70eb261cd5f2059bce4fe0d9dcc7b61481f7b",
    "lastmod": "2026-12-05"
   },
@@ -53295,7 +53295,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "830c21a5364ebf4732f33d9d1ea3c1b5a0cc3ea4",
+   "exact": "aabf9e25de839fd54202154cc8334b0a6f2aebcc",
    "hash": "c98d0fced3c8baedeea927fef12baef9ab6eec93",
    "lastmod": "2026-12-05"
   },
