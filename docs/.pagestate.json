@@ -3987,6 +3987,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "12.22.0.7382",
+      "12.23.0.7453",
+      1
+     ]
+    ]
    }
   ],
   "antibody-software-wiztree": [
@@ -7170,6 +7183,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.11.0",
+      "4.11.1",
+      1
+     ]
+    ]
    }
   ],
   "box-drive": [
@@ -8430,6 +8456,19 @@
      [
       "6.8.3.8958",
       "6.12.6.9050",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "6.12.6.9050",
+      "6.20.1.9213",
       1
      ]
     ]
@@ -10739,6 +10778,19 @@
      [
       "3.01",
       "3.02",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.02",
+      "3.02.1",
       1
      ]
     ]
@@ -16386,6 +16438,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.5.7",
+      "9.6.0",
+      1
+     ]
+    ]
    }
   ],
   "elgato-stream-deck": [
@@ -21789,6 +21854,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.11.29.0",
+      "2.11.30.0",
+      1
+     ]
+    ]
    }
   ],
   "inmatrix-zoom-player": [
@@ -26141,6 +26219,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.10.9127",
+      "2.10.9190",
+      1
+     ]
+    ]
    }
   ],
   "mariadb-foundation-mariadb-server-10-6": [
@@ -28380,6 +28471,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "159.0.4402.36",
+      "159.0.4402.43",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-edge-dev": [
@@ -29776,6 +29880,19 @@
      [
       "26.204.1019.0009",
       "26.212.1029.0006",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "26.212.1029.0006",
+      "26.213.1101.0009",
       1
      ]
     ]
@@ -39115,6 +39232,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.5.3",
+      "1.5.4",
+      1
+     ]
+    ]
    }
   ],
   "python-software-foundation-python-3-13": [
@@ -42494,6 +42624,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "10.0.3336.0",
+      "10.0.3337.0",
+      1
+     ]
+    ]
    }
   ],
   "smath-llc-smath-studio": [
@@ -43182,6 +43325,19 @@
      [
       "150.0.7900.0",
       "154.0.8100.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "154.0.8100.0",
+      "159.0.8350.0",
       1
      ]
     ]
@@ -44275,6 +44431,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "15.84.6.0",
+      "15.84.7.0",
+      1
+     ]
+    ]
    }
   ],
   "teamviewer-gmbh-teamviewer-host": [
@@ -44474,6 +44643,19 @@
      [
       "15.83.7.0",
       "15.84.6.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "15.84.6.0",
+      "15.84.7.0",
       1
      ]
     ]
@@ -45555,6 +45737,19 @@
      [
       "25.10.2",
       "26.4.4.515",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "26.4.4.515",
+      "26.12.3.1446",
       1
      ]
     ]
@@ -47191,6 +47386,24 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.2.1434",
+      "9.2.1479",
+      1
+     ],
+     [
+      "9.2.1470",
+      "9.2.1479",
+      1
+     ]
+    ]
    }
   ],
   "visual-paradigm-international-ltd-visual-paradigm-project-viewer": [
@@ -47659,6 +47872,19 @@
      [
       "6.7.8",
       "6.7.9",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "6.7.9",
+      "6.7.10",
       1
      ]
     ]
@@ -49509,6 +49735,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.0.12.27080",
+      "7.2.10.27220",
+      1
+     ]
+    ]
    }
   ],
   "zoom-video-communications-inc-zoom-workplace": [
@@ -49809,6 +50048,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-08",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "10.0.8",
+      "10.0.10",
+      1
+     ]
+    ]
    }
   ],
   "zultys-inc-zac": [
@@ -49841,7 +50093,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261207_073607_AppCatalog.json",
+ "history_through": "20261208_014703_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -49850,9 +50102,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "e7cecd3c00a7838f4687c543ee32da9f8ab44205",
-   "hash": "68a70eb261cd5f2059bce4fe0d9dcc7b61481f7b",
-   "lastmod": "2026-12-05"
+   "exact": "005ebdbe4491d019ae34d3710921fd883a7454bb",
+   "hash": "d8241898cd8096d7597eecc9293586320a2621d2",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "7ad778eb550085f9e1eee5fe4606b5da49e6a7db",
@@ -50060,9 +50312,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/ansgar-becker-heidisql.html": {
-   "exact": "562a0a58de67196e6713065401683f484c57df3b",
-   "hash": "562a0a58de67196e6713065401683f484c57df3b",
-   "lastmod": "2026-11-05"
+   "exact": "06593fa4d3e60d5abca70c27fd7bcd9fcad19f32",
+   "hash": "06593fa4d3e60d5abca70c27fd7bcd9fcad19f32",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/antibody-software-wiztree.html": {
    "exact": "609b7979c867fddee7caea9c3a46479a6ccc1eb0",
@@ -50450,9 +50702,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/box-cli.html": {
-   "exact": "ce35bcda351b25397575cba0f04e4b0a1c0ea3b0",
-   "hash": "ce35bcda351b25397575cba0f04e4b0a1c0ea3b0",
-   "lastmod": "2026-12-05"
+   "exact": "1827ad59e503dcd73e8a251f6334d7ed484ee1e4",
+   "hash": "1827ad59e503dcd73e8a251f6334d7ed484ee1e4",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/box-drive.html": {
    "exact": "d709ef1501676570e186699ff89a43dedcc0aef5",
@@ -50540,9 +50792,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/cato-networks-cato-client.html": {
-   "exact": "c23c2645f602871169759dd56f9f50dae7f81b43",
-   "hash": "c23c2645f602871169759dd56f9f50dae7f81b43",
-   "lastmod": "2026-11-05"
+   "exact": "8dd9570dcd7c7ee8a9b6305168a7069b5d4dd941",
+   "hash": "8dd9570dcd7c7ee8a9b6305168a7069b5d4dd941",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/causasoft-exhibitmanager.html": {
    "exact": "5e51250bd1f8b28b376ef2e1054ff4fdaa184c52",
@@ -50740,9 +50992,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/cpuid-inc-cpu-z.html": {
-   "exact": "de5552786718ffea73c1fcced15ae0ef99e523af",
-   "hash": "de5552786718ffea73c1fcced15ae0ef99e523af",
-   "lastmod": "2026-11-05"
+   "exact": "01937422cb61e23e9e431075347b16228d139126",
+   "hash": "01937422cb61e23e9e431075347b16228d139126",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/cpuid-inc-hwmonitor.html": {
    "exact": "6572cf6be27ed239ec24b25090fb4de72a1ca623",
@@ -51130,9 +51382,9 @@
    "lastmod": "2026-11-14"
   },
   "https://eam.drung.dev/apps/elasticsearch-b-v-beats-winlogbeat.html": {
-   "exact": "7be16c3c1e33aa9ed5ecbed4217943156f0852f6",
-   "hash": "7be16c3c1e33aa9ed5ecbed4217943156f0852f6",
-   "lastmod": "2026-11-24"
+   "exact": "3b6c8fe098a07f6f164452a19e7a66b51bcc9a9a",
+   "hash": "3b6c8fe098a07f6f164452a19e7a66b51bcc9a9a",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/elgato-stream-deck.html": {
    "exact": "4a78993f4023840b95694e76450db3222ac8102f",
@@ -51630,9 +51882,9 @@
    "lastmod": "2026-11-23"
   },
   "https://eam.drung.dev/apps/inknoe-classpoint.html": {
-   "exact": "a44a0d629a96b2530044737f4bdfb63053008c61",
-   "hash": "a44a0d629a96b2530044737f4bdfb63053008c61",
-   "lastmod": "2026-12-03"
+   "exact": "ca3da8fbfa8823e43fb62b821686d3c0fb4fa09e",
+   "hash": "ca3da8fbfa8823e43fb62b821686d3c0fb4fa09e",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/inkscape.html": {
    "exact": "b4352e4da9a3bd3fe0ca8e73445d1f531f6697ea",
@@ -52060,9 +52312,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/lucidlink-classic.html": {
-   "exact": "1d9fc4b6f2f3ac83f20bd16b9d9828f2a296ffd4",
-   "hash": "1d9fc4b6f2f3ac83f20bd16b9d9828f2a296ffd4",
-   "lastmod": "2026-11-17"
+   "exact": "4aa6f15373abef41e13e44e9b685cdb441f66354",
+   "hash": "4aa6f15373abef41e13e44e9b685cdb441f66354",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/lumivero-nvivo-12.html": {
    "exact": "cdffbc6574b7575d3b7fe85b85c3e54d1c7cfe4d",
@@ -52310,9 +52562,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/microsoft-edge-beta.html": {
-   "exact": "8ee907ce3405c9ecf384727170fba4f3431fc79a",
-   "hash": "8ee907ce3405c9ecf384727170fba4f3431fc79a",
-   "lastmod": "2026-12-03"
+   "exact": "a1d1706e854932c7cf827d65c1aa5153c21400ee",
+   "hash": "a1d1706e854932c7cf827d65c1aa5153c21400ee",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/microsoft-edge-dev.html": {
    "exact": "a3786e8b3168ec035d5117042cb4dbc74a94fa7e",
@@ -52405,9 +52657,9 @@
    "lastmod": "2026-11-19"
   },
   "https://eam.drung.dev/apps/microsoft-onedrive.html": {
-   "exact": "d57ca4acc6f2b437f4a4c7a3f0ad63c535b75b6b",
-   "hash": "d57ca4acc6f2b437f4a4c7a3f0ad63c535b75b6b",
-   "lastmod": "2026-11-23"
+   "exact": "6e7f23ac89e845fd0359e15f68c9ef423ab5e363",
+   "hash": "6e7f23ac89e845fd0359e15f68c9ef423ab5e363",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/microsoft-onenote.html": {
    "exact": "3ea3a67153cdaec4c9afaa16150f9080d74ced65",
@@ -53230,9 +53482,9 @@
    "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/purslane-rustdesk.html": {
-   "exact": "1f9c66146a4be13a7f3dbf7c8373148f487c61dd",
-   "hash": "1f9c66146a4be13a7f3dbf7c8373148f487c61dd",
-   "lastmod": "2026-11-12"
+   "exact": "71247d7cc1aa19095df22ff357558175ee9f2e3d",
+   "hash": "71247d7cc1aa19095df22ff357558175ee9f2e3d",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/python-software-foundation-python-3-10.html": {
    "exact": "d671c0bf411b4ea5498a483266e4194601bc7ea3",
@@ -53295,9 +53547,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "aabf9e25de839fd54202154cc8334b0a6f2aebcc",
-   "hash": "c98d0fced3c8baedeea927fef12baef9ab6eec93",
-   "lastmod": "2026-12-05"
+   "exact": "fde5beff0e7d38d9ac9fa9cae8250515294b3a34",
+   "hash": "35b23d811e7118b82b4fb1ef2f8680779671217d",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -53620,9 +53872,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/smartsoft-ltd-smartftp-client.html": {
-   "exact": "78d6f93b6b5e866b9dd8e9c0969d76435960305d",
-   "hash": "78d6f93b6b5e866b9dd8e9c0969d76435960305d",
-   "lastmod": "2026-11-28"
+   "exact": "e3b93c609ae788ea945446ff3cd2817e548bf2be",
+   "hash": "e3b93c609ae788ea945446ff3cd2817e548bf2be",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/smath-llc-smath-studio.html": {
    "exact": "e5ef1a587312791d5812ba25eb63419db635139a",
@@ -53725,9 +53977,9 @@
    "lastmod": "2026-11-11"
   },
   "https://eam.drung.dev/apps/srware-iron.html": {
-   "exact": "cc75a13d4b2c47c1077456cd7375ebf4cf49ff3f",
-   "hash": "cc75a13d4b2c47c1077456cd7375ebf4cf49ff3f",
-   "lastmod": "2026-11-05"
+   "exact": "e4c400e7a5742171f5beb7919384d8ef23cc677b",
+   "hash": "e4c400e7a5742171f5beb7919384d8ef23cc677b",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/steam.html": {
    "exact": "2e49bf4a73e65991a378d31072d957a81a399d37",
@@ -53855,14 +54107,14 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/teamviewer-gmbh-teamviewer-host.html": {
-   "exact": "4e435e8559aa4efab3a11d3d72f4d73bbd4026fe",
-   "hash": "4e435e8559aa4efab3a11d3d72f4d73bbd4026fe",
-   "lastmod": "2026-12-03"
+   "exact": "b7c1d8978a58e1ebec5d7a95219b6a6f61b6c911",
+   "hash": "b7c1d8978a58e1ebec5d7a95219b6a6f61b6c911",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/teamviewer-gmbh-teamviewer.html": {
-   "exact": "2d8c1a7e20b7907db511cf0be5568a0197c5c6d1",
-   "hash": "2d8c1a7e20b7907db511cf0be5568a0197c5c6d1",
-   "lastmod": "2026-12-03"
+   "exact": "1dd78976cd0b65a787ef5a8bfc9598f3fae2abb9",
+   "hash": "1dd78976cd0b65a787ef5a8bfc9598f3fae2abb9",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/techsmith-corporation-camtasia-2018.html": {
    "exact": "1cdbd8f2878ed16d584bc35007641e7cd7dc4b3d",
@@ -54115,9 +54367,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/turbo-studio.html": {
-   "exact": "292e44d2458d1b3cbdd5266f41ced8df5ffc4820",
-   "hash": "292e44d2458d1b3cbdd5266f41ced8df5ffc4820",
-   "lastmod": "2026-11-05"
+   "exact": "5e11d977f541cac8dd3353ac5b279b56d75d0ac7",
+   "hash": "5e11d977f541cac8dd3353ac5b279b56d75d0ac7",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/typora-io-typora.html": {
    "exact": "7e84cba9f39658e8aad01e32fca9395a70d3f98b",
@@ -54185,9 +54437,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/vim-developers-vim.html": {
-   "exact": "def9d8d074c65b1bfe13d2086bf7af4aa5e54555",
-   "hash": "def9d8d074c65b1bfe13d2086bf7af4aa5e54555",
-   "lastmod": "2026-12-04"
+   "exact": "c6c1a83b77ff7e8d244651a41e943db8af1c07a4",
+   "hash": "c6c1a83b77ff7e8d244651a41e943db8af1c07a4",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/visual-paradigm-international-ltd-visual-paradigm-project-viewer.html": {
    "exact": "334acb02351a910fb006ca26e91e0856ce2901ff",
@@ -54295,9 +54547,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/waterfox.html": {
-   "exact": "69544976bada1db93fb0245675fba0263406078d",
-   "hash": "69544976bada1db93fb0245675fba0263406078d",
-   "lastmod": "2026-11-24"
+   "exact": "8972bad5818c7fda8aedd17d44ef37dd504c7e56",
+   "hash": "8972bad5818c7fda8aedd17d44ef37dd504c7e56",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/wazuh-inc-wazuh-agent.html": {
    "exact": "0ecd5114614cd3eff3f811066c3f19af31f427fd",
@@ -54475,9 +54727,9 @@
    "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/zoom-video-communications-inc-zoom-vdi-universal-plugin.html": {
-   "exact": "b0be89eccfff6e45585ad149d877ed946bcf299f",
-   "hash": "b0be89eccfff6e45585ad149d877ed946bcf299f",
-   "lastmod": "2026-11-05"
+   "exact": "df62d583a24a6718b828554e612ee2ea20115cda",
+   "hash": "df62d583a24a6718b828554e612ee2ea20115cda",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/zoom-video-communications-inc-zoom-workplace.html": {
    "exact": "f45df5b52a80c7afa98f9d833af0820ba83c5d55",
@@ -54490,9 +54742,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/zotero.html": {
-   "exact": "cfd4bea995d5f279f7e1564060679a0db7b5d93b",
-   "hash": "cfd4bea995d5f279f7e1564060679a0db7b5d93b",
-   "lastmod": "2026-11-09"
+   "exact": "93cec20faeb92e92f6f27a702d46ae5c70901892",
+   "hash": "93cec20faeb92e92f6f27a702d46ae5c70901892",
+   "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/zscaler-client-connector-3-6.html": {
    "exact": "50c0872cb64e35f61fc95a0cbac5d6ed0febfad1",

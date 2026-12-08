@@ -1,7 +1,7 @@
 # App Catalog — Full Package List
 
-> **Source:** `20261207_073607_AppCatalog.json` (exported 2026-12-07 07:36:07)  
-> **Generated:** 2026-12-07 07:36 UTC  
+> **Source:** `20261208_014703_AppCatalog.json` (exported 2026-12-08 01:47:03)  
+> **Generated:** 2026-12-08 01:47 UTC  
 > **Total:** 1,606 packages · 934 unique products
 
 | # | Publisher | App Name | Branch | Version | Architecture | Auto-Update | Locales |
@@ -67,7 +67,7 @@
 | 59 | Android | Android Studio 2022 | Android Studio 2022 | `2022.3.1.22` | x64 | ✅ | en-US |
 | 60 | Android | Android Studio 3 | Android Studio 3 | `3.6.3.0` | x64 | ✅ | en-US |
 | 61 | Android | Android Studio 4 | Android Studio 4 | `4.2.2.0` | x64 | ✅ | en-US |
-| 62 | Ansgar Becker | HeidiSQL | HeidiSQL | `12.22.0.7382` | x64 | ❌ | en-US |
+| 62 | Ansgar Becker | HeidiSQL | HeidiSQL | `12.23.0.7453` | x64 | ❌ | en-US |
 | 63 | Antibody Software | WizTree | WizTree | `4.32` | x64 | ❌ | en-US |
 | 64 | AnyBurn | AnyBurn | AnyBurn | `6.5.0` | x64 | ❌ | en-US |
 | 65 | AnyDesk Software GmbH | AnyDesk | AnyDesk | `9.0.2` | x86,x64 | ❌ | en-US |
@@ -196,7 +196,7 @@
 | 188 | Blue Jeans | BlueJeans 2 | BlueJeans 2 User Installer | `2.45.37` | x64 | ✅ | en-US |
 | 189 | Boris Eyrich Software | Artweaver Free | Artweaver Free | `8.1.7.4304` | x64 | ✅ | en-US |
 | 190 | Botkind, Inc. | Allway Sync | Allway Sync (x64) | `22.0.1` | x64 | ❌ | en-US |
-| 191 | Box | Box CLI | Box CLI (x64) | `4.11.0` | x64 | ❌ | en-US |
+| 191 | Box | Box CLI | Box CLI (x64) | `4.11.1` | x64 | ❌ | en-US |
 | 192 | Box | Box Drive | Box Drive (x64) | `2.55.145` | x64 | ❌ | en-US |
 | 193 | Box | Box Tools | Box Tools (System Installer) | `4.32.0.1324` | x64 | ❌ | en-US |
 | 194 | Box | Box Tools | Box Tools (User Installer) | `4.32.0.1324` | x64 | ❌ | en-US |
@@ -215,7 +215,7 @@
 | 207 | Caphyon | Caphyon Advanced Installer | Advanced Installer | `24.2.1` | x86,x64 | ❌ | en-US |
 | 208 | Capture One | Capture One 20 | Capture One 20 | `13.1.4` | x64 | ❌ | en-US |
 | 209 | Capture One | Capture One 22 | Capture One 22 | `15.4.2.10` | x64 | ❌ | en-US |
-| 210 | Cato Networks | Cato Client | Cato Client | `6.12.6.9050` | x86,x64 | ❌ | en-US |
+| 210 | Cato Networks | Cato Client | Cato Client | `6.20.1.9213` | x86,x64 | ❌ | en-US |
 | 211 | Causasoft | Causasoft ExhibitManager | ExhibitManager | `5.4.8870.21640` | x86,x64 | ❌ | en-US |
 | 212 | CCL | NetLogo | NetLogo (x64) | `7.0.0` | x64 | ❌ | en-US |
 | 213 | Certum | proCertum SmartSign SimplySign Desktop | proCertum SmartSign SimplySign Desktop (x64) | `9.4.5.95` | x64 | ❌ | en-US |
@@ -260,7 +260,7 @@
 | 252 | ComponentAgro B.V. | ComponentAgro CHECK PC2Web | CHECK PC2Web | `7.44.0.0` | x86,x64 | ❌ | nl |
 | 253 | CoolUtils | Mail Viewer | Mail Viewer | `7.1.9831.25371` | x86,x64 | ❌ | en-US |
 | 254 | CounterPath Corporation | Bria Enterprise | Bria Enterprise | `6.5.1.108821` | x86,x64 | ❌ | en-US |
-| 255 | CPUID, Inc | CPU-Z | CPU-Z (x64) | `3.02` | x64 | ❌ | en-US |
+| 255 | CPUID, Inc | CPU-Z | CPU-Z (x64) | `3.02.1` | x64 | ❌ | en-US |
 | 256 | CPUID, Inc | HWMonitor | HWMonitor | `1.68` | x64 | ❌ | en-US |
 | 257 | Creative Force | Creative Force Kelvin | Kelvin | `6.16.0` | x64 | ❌ | en-US |
 | 258 | Creative Force | Creative Force Triad | Triad | `4.6.0` | x64 | ❌ | en-US |
@@ -350,7 +350,7 @@
 | 342 | ej-technologies GmbH | JProfiler | JProfiler 7 | `7.2.3` | x64 | ❌ | en-US |
 | 343 | ej-technologies GmbH | JProfiler | JProfiler 14 | `14.0.6` | x64 | ❌ | en-US |
 | 344 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 8 | `8.19.26` | x64 | ❌ | en-US |
-| 345 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 9 | `9.5.7` | x64 | ❌ | en-US |
+| 345 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 9 | `9.6.0` | x64 | ❌ | en-US |
 | 346 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 7 | `7.17.29` | x64 | ❌ | en-US |
 | 347 | Elgato | Elgato Stream Deck | Elgato Stream Deck | `7.6.1.23033` | x64 | ❌ | en-US |
 | 348 | Enpass Technologies Inc. | Enpass | Enpass (x64) | `6.12.8.2751` | x64 | ❌ | en-US |
@@ -472,7 +472,7 @@
 | 464 | Igor Pavlov | 7-Zip | 7-Zip (x64) (msi) | `26.06` | x64 | ❌ | en-US |
 | 465 | Informatiepunt Leefomgeving | Geomilieu | Geomilieu | `2024.0.0` | x64 | ❌ | nl-NL |
 | 466 | Iniciativas Informáticas y de Comunicación | Air Explorer | Air Explorer | `6.0.0.0` | x64 | ❌ | en-US |
-| 467 | Inknoe | ClassPoint | ClassPoint (x64) | `2.11.29.0` | x64 | ❌ | en-US |
+| 467 | Inknoe | ClassPoint | ClassPoint (x64) | `2.11.30.0` | x64 | ❌ | en-US |
 | 468 | Inkscape | Inkscape | Inkscape (x64) | `1.4` | x64 | ❌ | en-US |
 | 469 | Inmatrix | Zoom Player | Zoom Player | `22.5` | x86,x64 | ❌ | en-US |
 | 470 | Inmatrix | Zoom Player Max | Zoom Player Max | `22.5` | x86,x64 | ❌ | en-US |
@@ -594,7 +594,7 @@
 | 586 | LogMeIn | LogMeIn RemotelyAnywhere | RemotelyAnywhere | `12.4.5378` | x86,x64 | ❌ | en-US |
 | 587 | Lucanet AG | LucaNet.Excel-Add-In | LucaNet.Excel-Add-In 12 LTS | `19.11.7.1245` | x64 | ❌ | en-US |
 | 588 | Lucanet AG | LucaNet.Excel-Add-In | LucaNet.Excel-Add-In 11 LTS | `18.11.27.1216` | x64 | ❌ | en-US |
-| 589 | LucidLink | LucidLink Classic | LucidLink Classic | `2.10.9127` | x64 | ❌ | en-US |
+| 589 | LucidLink | LucidLink Classic | LucidLink Classic | `2.10.9190` | x64 | ❌ | en-US |
 | 590 | Lumivero | NVivo 12 | NVivo 12 | `12.6.1.970` | x64 | ❌ | en-US |
 | 591 | Lumivero | NVivo 13 | NVivo 13 | `20.7.2.1560` | x64 | ❌ | en-US |
 | 592 | Macrobond | Macrobond | Macrobond (x64) | `1.23.0.3853` | x64 | ❌ | en-US |
@@ -675,7 +675,7 @@
 | 667 | Microsoft | Microsoft Bot Framework Emulator | Microsoft Bot Framework Emulator | `4.15.1` | x64 | ❌ | en-US |
 | 668 | Microsoft | Microsoft Defender for Endpoint plug-in for WSL | Microsoft Defender for Endpoint plug-in for WSL | `2.26.1102.1` | x64 | ❌ | en-US |
 | 669 | Microsoft | Microsoft Deployment Toolkit (8456) | Deployment Toolkit (MDT) (8456) (x64) | `6.3.8456.1000` | x64 | ❌ | en-US |
-| 670 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `159.0.4402.36` | x64 | ✅ | en-US |
+| 670 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `159.0.4402.43` | x64 | ✅ | en-US |
 | 671 | Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `160.0.4435.0` | x64 | ✅ | en-US |
 | 672 | Microsoft | Microsoft Edge for Business | Microsoft Edge for Business (x64) | `149.0.4022.96` | x64 | ✅ | en-US |
 | 673 | Microsoft | Microsoft Edge WebView2 Runtime | Microsoft Edge WebView2 Runtime (x64) | `152.0.4191.66` | x64 | ❌ | en-US |
@@ -721,7 +721,7 @@
 | 713 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Japanese) (x64) | `18.7.7` | x64 | ❌ | ja-JP |
 | 714 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Chinese Traditional) (x64) | `18.7.7` | x64 | ❌ | zh-TW |
 | 715 | Microsoft | Microsoft On-premises data gateway | On-premises data gateway | `3000.342.5` | x64 | ❌ | en-US |
-| 716 | Microsoft | Microsoft OneDrive | OneDrive (x64) | `26.212.1029.0006` | x64 | ❌ | en-US |
+| 716 | Microsoft | Microsoft OneDrive | OneDrive (x64) | `26.213.1101.0009` | x64 | ❌ | en-US |
 | 717 | Microsoft | Microsoft OneNote | OneNote (x64) | `16.0.18730.20168` | x64 | ❌ | en-US |
 | 718 | Microsoft | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) | `2.160.1151.0` | x64 | ✅ | mul |
 | 719 | Microsoft | Microsoft PowerShell Core | PowerShell Core 7.3 (x64) | `7.3.12` | x64 | ❌ | en-US |
@@ -732,8 +732,8 @@
 | 724 | Microsoft | Microsoft PowerShell Core | PowerShell Core 7.1 (x64) | `7.1.7` | x64 | ❌ | en-US |
 | 725 | Microsoft | Microsoft PowerShell Core | PowerShell Core 6.2 (x64) | `6.2.4` | x64 | ❌ | en-US |
 | 726 | Microsoft | Microsoft PowerShell Core | PowerShell Core 7.5 (x64) | `7.5.12` | x64 | ❌ | en-US |
-| 727 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3290.0` | x64 | ✅ | en-US |
-| 728 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3290.0` | x64 | ✅ | en-US |
+| 727 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3290.0` | x64 | ✅ | en-US |
+| 728 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3290.0` | x64 | ✅ | en-US |
 | 729 | Microsoft | Microsoft Purview Information Protection client | Purview Information Protection client | `3.2.181.0` | x86,x64 | ❌ | en-US |
 | 730 | Microsoft | Microsoft Remote Desktop WebRTC Redirector | Remote Desktop WebRTC Redirector | `1.56.2603.20001` | x64 | ❌ | en-US |
 | 731 | Microsoft | Microsoft Skype for Desktop | Skype for Desktop | `8.126.0.208` | x86,x64 | ❌ | en-US |
@@ -830,52 +830,52 @@
 | 822 | MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.53.4` | x64 | ❌ | en-US |
 | 823 | MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.53.4` | x64 | ❌ | en-US |
 | 824 | MOOS Project Viewer | MOOS Project Viewer | MOOS Project Viewer | `4.4.0` | x86,x64 | ❌ | en-US |
-| 825 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `161.0.1` | x64 | ✅ | zh-TW |
-| 826 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `161.0.1` | x64 | ✅ | nb-NO |
-| 827 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `161.0.1` | x64 | ✅ | ro |
-| 828 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `161.0.1` | x64 | ✅ | en-CA |
-| 829 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `161.0.1` | x64 | ✅ | it |
-| 830 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `161.0.1` | x64 | ✅ | es-ES |
-| 831 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `161.0.1` | x64 | ✅ | pl |
-| 832 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `161.0.1` | x64 | ✅ | ru |
-| 833 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `161.0.1` | x64 | ✅ | bg |
-| 834 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `161.0.1` | x64 | ✅ | nn-NO |
-| 835 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `161.0.1` | x64 | ✅ | th |
-| 836 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `161.0.1` | x64 | ✅ | gl |
-| 837 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `161.0.1` | x64 | ✅ | de |
-| 838 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `161.0.1` | x64 | ✅ | uk |
-| 839 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `161.0.1` | x64 | ✅ | sk |
-| 840 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `161.0.1` | x64 | ✅ | af |
-| 841 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `161.0.1` | x64 | ✅ | pt-PT |
+| 825 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `161.0.1` | x64 | ✅ | nb-NO |
+| 826 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `161.0.1` | x64 | ✅ | nn-NO |
+| 827 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `161.0.1` | x64 | ✅ | en-CA |
+| 828 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `161.0.1` | x64 | ✅ | it |
+| 829 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `161.0.1` | x64 | ✅ | kk |
+| 830 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `161.0.1` | x64 | ✅ | pt-BR |
+| 831 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `161.0.1` | x64 | ✅ | ru |
+| 832 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `161.0.1` | x64 | ✅ | es-ES |
+| 833 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `161.0.1` | x64 | ✅ | pl |
+| 834 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `161.0.1` | x64 | ✅ | lt |
+| 835 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `161.0.1` | x64 | ✅ | bg |
+| 836 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `161.0.1` | x64 | ✅ | lv |
+| 837 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `161.0.1` | x64 | ✅ | hu |
+| 838 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `161.0.1` | x64 | ✅ | et |
+| 839 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `161.0.1` | x64 | ✅ | hr |
+| 840 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `161.0.1` | x64 | ✅ | sr |
+| 841 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `161.0.1` | x64 | ✅ | zh-CN |
 | 842 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `161.0.1` | x64 | ✅ | ar |
-| 843 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `161.0.1` | x64 | ✅ | hu |
-| 844 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `161.0.1` | x64 | ✅ | es-MX |
-| 845 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `161.0.1` | x64 | ✅ | sr |
-| 846 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `161.0.1` | x64 | ✅ | el |
-| 847 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `161.0.1` | x64 | ✅ | vi |
-| 848 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `161.0.1` | x64 | ✅ | en-GB |
-| 849 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `161.0.1` | x64 | ✅ | nl |
-| 850 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `161.0.1` | x64 | ✅ | fi |
-| 851 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `161.0.1` | x64 | ✅ | sv-SE |
-| 852 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `161.0.1` | x64 | ✅ | lt |
-| 853 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `161.0.1` | x64 | ✅ | tr |
-| 854 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `161.0.1` | x64 | ✅ | ms |
+| 843 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `161.0.1` | x64 | ✅ | ja |
+| 844 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `161.0.1` | x64 | ✅ | ms |
+| 845 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `161.0.1` | x64 | ✅ | af |
+| 846 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `161.0.1` | x64 | ✅ | th |
+| 847 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `161.0.1` | x64 | ✅ | fi |
+| 848 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `161.0.1` | x64 | ✅ | sv-SE |
+| 849 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `161.0.1` | x64 | ✅ | el |
+| 850 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `161.0.1` | x64 | ✅ | en-GB |
+| 851 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `161.0.1` | x64 | ✅ | ko |
+| 852 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `161.0.1` | x64 | ✅ | ro |
+| 853 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `161.0.1` | x64 | ✅ | nl |
+| 854 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `161.0.1` | x64 | ✅ | vi |
 | 855 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `161.0.1` | x64 | ✅ | hi-IN |
-| 856 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `161.0.1` | x64 | ✅ | pt-BR |
-| 857 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `161.0.1` | x64 | ✅ | da |
-| 858 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `161.0.1` | x64 | ✅ | hr |
-| 859 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `161.0.1` | x64 | ✅ | zh-CN |
-| 860 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `161.0.1` | x64 | ✅ | et |
-| 861 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `161.0.1` | x64 | ✅ | ko |
+| 856 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `161.0.1` | x64 | ✅ | eu |
+| 857 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `161.0.1` | x64 | ✅ | uk |
+| 858 | Mozilla | Mozilla Firefox | Firefox (English US) (x64) | `161.0.1` | x64 | ✅ | en-US |
+| 859 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `161.0.1` | x64 | ✅ | zh-TW |
+| 860 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `161.0.1` | x64 | ✅ | sk |
+| 861 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `161.0.1` | x64 | ✅ | gl |
 | 862 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `161.0.1` | x64 | ✅ | he |
-| 863 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `161.0.1` | x64 | ✅ | kk |
-| 864 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `161.0.1` | x64 | ✅ | id |
-| 865 | Mozilla | Mozilla Firefox | Firefox (English US) (x64) | `161.0.1` | x64 | ✅ | en-US |
-| 866 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `161.0.1` | x64 | ✅ | lv |
-| 867 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `161.0.1` | x64 | ✅ | ja |
-| 868 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `161.0.1` | x64 | ✅ | sl |
-| 869 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `161.0.1` | x64 | ✅ | cs |
-| 870 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `161.0.1` | x64 | ✅ | eu |
+| 863 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `161.0.1` | x64 | ✅ | sl |
+| 864 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `161.0.1` | x64 | ✅ | de |
+| 865 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `161.0.1` | x64 | ✅ | es-MX |
+| 866 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `161.0.1` | x64 | ✅ | pt-PT |
+| 867 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `161.0.1` | x64 | ✅ | cs |
+| 868 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `161.0.1` | x64 | ✅ | id |
+| 869 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `161.0.1` | x64 | ✅ | da |
+| 870 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `161.0.1` | x64 | ✅ | tr |
 | 871 | Mozilla | Mozilla Firefox | Firefox (French) (x64) | `161.0.1` | x64 | ✅ | fr |
 | 872 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Portuguese Brazilian) (x64) | `102.15.1` | x64 | ✅ | pt-BR |
 | 873 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Greek) (x64) | `102.15.1` | x64 | ✅ | el |
@@ -1224,7 +1224,7 @@
 | 1216 | Privado Networks AG | PrivadoVPN | PrivadoVPN | `4.1.4.0` | x86,x64 | ❌ | en-US |
 | 1217 | Private Internet Access Inc. | Private Internet Access | Private Internet Access (x64) | `3.8` | x64 | ❌ | en-US |
 | 1218 | Proton AG | Proton VPN | Proton VPN (x64) | `5.1.10` | x64 | ❌ | en-US |
-| 1219 | PURSLANE | RustDesk | RustDesk | `1.5.3` | x64 | ❌ | en-US |
+| 1219 | PURSLANE | RustDesk | RustDesk | `1.5.4` | x64 | ❌ | en-US |
 | 1220 | Python Software Foundation | Python 3.10 | Python 3.10 (x64) | `3.10.11150.0` | x64 | ❌ | en-US |
 | 1221 | Python Software Foundation | Python 3.11 | Python 3.11 (x64) | `3.11.9150.0` | x64 | ❌ | en-US |
 | 1222 | Python Software Foundation | Python 3.12 | Python 3.12 (x64) | `3.12.10150.0` | x64 | ❌ | en-US |
@@ -1353,7 +1353,7 @@
 | 1345 | Smart Projects | IsoBuster | IsoBuster (x64) | `5.8` | x64 | ❌ | en-US |
 | 1346 | SmartBear Software | SoapUI | SoapUI (x64) | `5.10.1` | x64 | ❌ | en-US |
 | 1347 | Smartsheet Inc. | Smartsheet desktop app | Smartsheet desktop app | `1.0.54` | x64 | ❌ | en-US |
-| 1348 | SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3336.0` | x64 | ❌ | en-US |
+| 1348 | SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3337.0` | x64 | ❌ | en-US |
 | 1349 | SMath LLC | SMath Studio | SMath Studio | `1.5.0-9678` | x86,x64 | ❌ | en-US |
 | 1350 | Snapmaker | Snapmaker Luban | Snapmaker Luban (x64) | `4.15.0` | x64 | ❌ | en-US |
 | 1351 | SnelStart | SnelStart | SnelStart | `12.195.179` | x86,x64 | ❌ | nl |
@@ -1376,7 +1376,7 @@
 | 1368 | Squirrels | Ditto Connect | Ditto Connect (x64) | `1.11.2` | x64 | ❌ | en-US |
 | 1369 | Squirrels | Squirrels Reflector 3 | Reflector 3 (x64) | `3.2.0` | x64 | ❌ | en-US |
 | 1370 | Squirrels | Squirrels Reflector 4 | Reflector 4 (x64) | `4.1.4` | x64 | ❌ | en-US |
-| 1371 | SRWare | SRWare Iron | Iron (x64) | `154.0.8100.0` | x64 | ❌ | en-US |
+| 1371 | SRWare | SRWare Iron | Iron (x64) | `159.0.8350.0` | x64 | ❌ | en-US |
 | 1372 | Steam | Steam | Steam | `2.10.91.91` | x86,x64 | ❌ | en-US |
 | 1373 | Stefan Freischlad | Filius | Filius | `2.14.0` | x86,x64 | ❌ | de |
 | 1374 | Stefans Tools | grepWin | grepWin (x64) | `2.1.12.1434` | x64 | ❌ | en-US |
@@ -1408,9 +1408,9 @@
 | 1400 | TDP s.r.o. | TDP SecureAnyBox Agent | SecureAnyBox Agent | `3.0.3.0` | x86,x64 | ❌ | en-US |
 | 1401 | TDP s.r.o. | TDP SecureAnyBox Launcher | SecureAnyBox Launcher | `2.6.0.0` | x86,x64 | ❌ | en-US |
 | 1402 | TeamSpeak Systems | TeamSpeak client | TeamSpeak client (x64) | `3.6.2` | x64 | ❌ | en-US |
-| 1403 | TeamViewer GmbH | TeamViewer | TeamViewer (x64) (EXE) | `15.84.6.0` | x64 | ❌ | en-US |
+| 1403 | TeamViewer GmbH | TeamViewer | TeamViewer (x64) (EXE) | `15.84.7.0` | x64 | ❌ | en-US |
 | 1404 | TeamViewer GmbH | TeamViewer Host | TeamViewer Host | `15.69.5.0` | x86,x64 | ❌ | en-US |
-| 1405 | TeamViewer GmbH | TeamViewer Host | TeamViewer Host (x64) (EXE) | `15.84.6.0` | x64 | ❌ | en-US |
+| 1405 | TeamViewer GmbH | TeamViewer Host | TeamViewer Host (x64) (EXE) | `15.84.7.0` | x64 | ❌ | en-US |
 | 1406 | TechSmith Corporation | Camtasia 2018 | Camtasia 2018 | `18.0.8.4591` | x64 | ✅ | en-US |
 | 1407 | TechSmith Corporation | Camtasia 2019 | Camtasia 2019 | `2019.0.11.17779` | x64 | ✅ | en-US |
 | 1408 | TechSmith Corporation | Snagit 2018 | Snagit 2018 (x64) | `2018.2.6` | x64 | ✅ | en-US |
@@ -1511,7 +1511,7 @@
 | 1503 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2025 | `2025.0.660` | x64 | ❌ | en-US |
 | 1504 | Trimble Navigation Limited | Sketchup Pro 2024 | Sketchup Pro 2024 | `24.0.594.0` | x64 | ❌ | en-US |
 | 1505 | Trimble Solutions Corporation | Trimble Connect | Trimble Connect | `1.33.1.841` | x64 | ❌ | en-US |
-| 1506 | Turbo | Turbo Studio | Turbo Studio | `26.4.4.515` | x86,x64 | ❌ | en-US |
+| 1506 | Turbo | Turbo Studio | Turbo Studio | `26.12.3.1446` | x86,x64 | ❌ | en-US |
 | 1507 | Turbo.net | Turbo.net Desktop | Turbo.net Desktop | `26.3.11.2687` | x86,x64 | ❌ | en-US |
 | 1508 | typora.io | Typora | Typora (x64) | `1.14.18` | x64 | ❌ | en-US |
 | 1509 | Ultimaker | Ultimaker Cura | Cura (EXE) | `5.14.0` | x64 | ❌ | en-US |
@@ -1531,8 +1531,8 @@
 | 1523 | Viewer Central | Project Viewer 365 | Project Viewer 365 | `26.12.1292` | x86,x64 | ❌ | en-US |
 | 1524 | Vijua | Kotobee Author | Kotobee Author (x64) | `1.9.9` | x64 | ❌ | en-US |
 | 1525 | Vijua | Kotobee Reader | Kotobee Reader | `1.9.9` | x86,x64 | ❌ | en-US |
-| 1526 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1434` | x64 | ❌ | en-US |
-| 1527 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1470` | x64 | ❌ | en-US |
+| 1526 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1479` | x64 | ❌ | en-US |
+| 1527 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1479` | x64 | ❌ | en-US |
 | 1528 | Visual Paradigm International Ltd | Visual Paradigm Project Viewer | Visual Paradigm Project Viewer | `18.1.0.0` | x64 | ❌ | en-US |
 | 1529 | VMware | VMware Horizon Client 2006 | VMware Horizon Client 2006 (x64) | `8.0.0.16531419` | x64 | ❌ | en-US |
 | 1530 | VMware | VMware Horizon Client 2012 | VMware Horizon Client 2012 (x64) | `8.1.0.17349995` | x64 | ❌ | en-US |
@@ -1555,7 +1555,7 @@
 | 1547 | voidtools | voidtools Everything Lite | Everything Lite (EXE) (x64) | `1.4.1.1032` | x64 | ❌ | en-US |
 | 1548 | voidtools | voidtools Everything Lite | Everything Lite (MSI) (x64) | `1.4.1.1032` | x64 | ❌ | en-US |
 | 1549 | VSCodium | VSCodium | VSCodium with Updates Disabled (x64) | `1.143.17232` | x64 | ❌ | en-US |
-| 1550 | Waterfox | Waterfox | Waterfox (x64) | `6.7.9` | x64 | ❌ | en-US |
+| 1550 | Waterfox | Waterfox | Waterfox (x64) | `6.7.10` | x64 | ❌ | en-US |
 | 1551 | Waterfox | Waterfox Classic | Waterfox Classic | `2022.11` | x64 | ❌ | en-US |
 | 1552 | Wazuh Inc. | Wazuh Agent | Wazuh Agent | `4.14.11` | x86,x64 | ❌ | en-US |
 | 1553 | Webprofusion Pty Ltd | Certify The Web | Certify The Web | `6.1.0` | x64 | ❌ | en-US |
@@ -1598,11 +1598,11 @@
 | 1590 | Zoom Video Communications, Inc. | Zoom Plugin for Skype for Business | Zoom Plugin for Skype for Business | `5.13.10` | x86,x64 | ❌ | en-US |
 | 1591 | Zoom Video Communications, Inc. | Zoom Plugin for Windows Virtual Desktop Client | Zoom Plugin for Windows Virtual Desktop Client | `5.15.24490` | x86,x64 | ❌ | en-US |
 | 1592 | Zoom Video Communications, Inc. | Zoom Rooms | Zoom Rooms (x64) | `7.2.6` | x64 | ❌ | en-US |
-| 1593 | Zoom Video Communications, Inc. | Zoom VDI Universal Plugin | Zoom VDI Universal Plugin (x64) | `7.0.12.27080` | x64 | ❌ | en-US |
+| 1593 | Zoom Video Communications, Inc. | Zoom VDI Universal Plugin | Zoom VDI Universal Plugin (x64) | `7.2.10.27220` | x64 | ❌ | en-US |
 | 1594 | Zoom Video Communications, Inc. | Zoom Workplace | Zoom Workplace (x64) (msi) | `7.2.51704` | x64 | ❌ | en-US |
 | 1595 | Zorus Inc. | Zorus Archon Agent | Zorus Archon Agent | `4.6.0.0` | x64 | ❌ | en-US |
-| 1596 | Zotero | Zotero | Zotero | `7.0.2` | x86,x64 | ❌ | en-US |
-| 1597 | Zotero | Zotero | Zotero (x64) | `10.0.8` | x64 | ❌ | en-US |
+| 1596 | Zotero | Zotero | Zotero (x64) | `10.0.10` | x64 | ❌ | en-US |
+| 1597 | Zotero | Zotero | Zotero | `7.0.2` | x86,x64 | ❌ | en-US |
 | 1598 | Zscaler | Zscaler Client Connector 3.6 | Zscaler Client Connector 3.6 | `3.6.1.25` | x86,x64 | ❌ | en-US |
 | 1599 | Zscaler | Zscaler Client Connector 3.9 | Zscaler Client Connector 3.9 (x64) | `3.9.0.191` | x64 | ❌ | en-US |
 | 1600 | Zscaler | Zscaler Client Connector 3.9 | Zscaler Client Connector 3.9 (x86) | `3.9.0.191` | x86,x64 | ❌ | en-US |
