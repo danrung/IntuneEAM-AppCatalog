@@ -4547,6 +4547,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.131.39495.0",
+      "1.132.39598.0",
+      1
+     ]
+    ]
    }
   ],
   "ascensio-system-sia-avs-image-converter": [
@@ -6591,6 +6604,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.8.4",
+      "4.8.5",
+      1
+     ]
+    ]
    }
   ],
   "bizagi-limited-galaxy-modeler": [
@@ -7325,6 +7351,19 @@
      [
       "2.55.140",
       "2.55.145",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.55.145",
+      "2.56.275",
       1
      ]
     ]
@@ -8896,6 +8935,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "46.11.0.36194",
+      "46.12.0.36362",
+      2
+     ]
+    ]
    }
   ],
   "cisco-systems-inc-duo-desktop": [
@@ -9008,6 +9060,19 @@
      [
       "7.22.0.0",
       "7.23.0.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.23.0.0",
+      "7.24.0.0",
       1
      ]
     ]
@@ -9216,6 +9281,19 @@
       "46.9.0.35800",
       "46.11.0.36194",
       1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "46.11.0.36194",
+      "46.12.0.36362",
+      2
      ]
     ]
    }
@@ -15324,6 +15402,19 @@
      [
       "280.4.5053",
       "281.4.5455",
+      2
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "281.4.5455",
+      "282.4.9012",
       2
      ]
     ]
@@ -31040,6 +31131,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "22.12.1",
+      "22.13.0",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-universal-print-connector": [
@@ -31314,6 +31418,19 @@
      [
       "17.14.37827.9",
       "17.14.37906.3",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "17.14.37906.3",
+      "17.14.37930.15",
       1
      ]
     ]
@@ -32602,6 +32719,19 @@
      [
       "1.148.0",
       "1.149.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.149.0",
+      "1.149.1",
       1
      ]
     ]
@@ -34345,6 +34475,19 @@
       13
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "161.0.1",
+      "162.0",
+      34
+     ]
+    ]
    }
   ],
   "mozilla-firefox-esr-115": [
@@ -34616,6 +34759,19 @@
       "115.46.0",
       "115.47.0",
       2
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-09",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "115.46.0",
+      "115.47.0",
+      42
      ]
     ]
    }
@@ -50421,7 +50577,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261208_232742_AppCatalog.json",
+ "history_through": "20261209_105233_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -50430,9 +50586,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "d74dedec2af87fd9d908270e827c527a743d12ae",
-   "hash": "16fc39ad7d8c8f632ba7bc9b6908aa55820d87e5",
-   "lastmod": "2026-12-08"
+   "exact": "45ef4b9bc460b9595fdc97e69f109d4316f94833",
+   "hash": "b25547945b08704e0a65fb4113e43cabe931d6d9",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "7ad778eb550085f9e1eee5fe4606b5da49e6a7db",
@@ -50700,9 +50856,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/articulate-360.html": {
-   "exact": "29adbc380cc5b3f7833e10b2f6658946ffcfc3f2",
-   "hash": "29adbc380cc5b3f7833e10b2f6658946ffcfc3f2",
-   "lastmod": "2026-12-02"
+   "exact": "d16d2cf0e7d12cb275f739e8b0677afff4fd9e18",
+   "hash": "d16d2cf0e7d12cb275f739e8b0677afff4fd9e18",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/articulate-replay-360.html": {
    "exact": "99473fcb70558e1b4948b6e826eb462b127f6eba",
@@ -50995,9 +51151,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/binary-fortress-software-hashtools.html": {
-   "exact": "0be04330463525aa1f1339561080fa9dbd5e17c7",
-   "hash": "0be04330463525aa1f1339561080fa9dbd5e17c7",
-   "lastmod": "2026-11-05"
+   "exact": "6680109b544973790dd6f7e97805dd14b2e11d7d",
+   "hash": "6680109b544973790dd6f7e97805dd14b2e11d7d",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/bizagi-limited-galaxy-modeler.html": {
    "exact": "ef32b03a9119fb2afe14d7c46f233c9145801f34",
@@ -51035,9 +51191,9 @@
    "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/box-drive.html": {
-   "exact": "d709ef1501676570e186699ff89a43dedcc0aef5",
-   "hash": "d709ef1501676570e186699ff89a43dedcc0aef5",
-   "lastmod": "2026-11-05"
+   "exact": "f5f39712a07db5372cfd2a25fe3a96044e9dcc2a",
+   "hash": "f5f39712a07db5372cfd2a25fe3a96044e9dcc2a",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/box-tools.html": {
    "exact": "e1b2115d43882d768e93aca471329539119f3cae",
@@ -51175,19 +51331,19 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/cisco-systems-inc-cisco-webex-teams.html": {
-   "exact": "00ee2059cc651c3efecfd1ad1f96ebfff82c587c",
-   "hash": "00ee2059cc651c3efecfd1ad1f96ebfff82c587c",
-   "lastmod": "2026-11-05"
+   "exact": "e8988f7f0215d88aaa6047720a757f83872ae7cc",
+   "hash": "e8988f7f0215d88aaa6047720a757f83872ae7cc",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/cisco-systems-inc-duo-desktop.html": {
-   "exact": "56262615105dc2f994537771b9924735cb163d0c",
-   "hash": "56262615105dc2f994537771b9924735cb163d0c",
-   "lastmod": "2026-11-05"
+   "exact": "feb764cc28dcbf6c6734d7486fded9cfdb9bd43e",
+   "hash": "feb764cc28dcbf6c6734d7486fded9cfdb9bd43e",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/cisco-webex-llc-cisco-webex-meetings.html": {
-   "exact": "b480c376cde830c55b340ab9f070fe3975027b47",
-   "hash": "b480c376cde830c55b340ab9f070fe3975027b47",
-   "lastmod": "2026-11-05"
+   "exact": "ddb42c47ef202b5033384a2ccd1f0f2bd9f42890",
+   "hash": "ddb42c47ef202b5033384a2ccd1f0f2bd9f42890",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/cisco-webex-llc-cisco-webex-productivity-tools.html": {
    "exact": "039bc9c46676a77dec4bbb0cd280609a51cda83c",
@@ -51535,9 +51691,9 @@
    "lastmod": "2026-11-18"
   },
   "https://eam.drung.dev/apps/dropbox.html": {
-   "exact": "05ae3c3597dcb213e0cdc742b550010fd2b946c1",
-   "hash": "05ae3c3597dcb213e0cdc742b550010fd2b946c1",
-   "lastmod": "2026-12-02"
+   "exact": "a3803740bd134f9555827031e043f3e1d8dda2f1",
+   "hash": "a3803740bd134f9555827031e043f3e1d8dda2f1",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/druva-technologies-pte-ltd-druva-insync.html": {
    "exact": "24aa5e1a601cf87ffe9400bd60a39a14d57d807d",
@@ -53100,9 +53256,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/microsoft-sql-server-management-studio-22.html": {
-   "exact": "a67e2c2f34e8e753c7af18b225614c533aae35f2",
-   "hash": "a67e2c2f34e8e753c7af18b225614c533aae35f2",
-   "lastmod": "2026-11-18"
+   "exact": "492c85862bb362f923013530a55d8a2ee64533cc",
+   "hash": "492c85862bb362f923013530a55d8a2ee64533cc",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/microsoft-surface-data-eraser.html": {
    "exact": "c7c62c07654b15166948bfb29db6ba78cd79ffff",
@@ -53150,9 +53306,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2022-community.html": {
-   "exact": "ed0ac5ff29a5eae93524faf79056c890fbf32831",
-   "hash": "ed0ac5ff29a5eae93524faf79056c890fbf32831",
-   "lastmod": "2026-11-11"
+   "exact": "0c1a020d7ba81064fab25a3433e0366f8c2960e4",
+   "hash": "0c1a020d7ba81064fab25a3433e0366f8c2960e4",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2022-enterprise.html": {
    "exact": "1bd544183c4549a577e121ea134f5d9f8b93f08c",
@@ -53170,9 +53326,9 @@
    "lastmod": "2026-11-18"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-code.html": {
-   "exact": "b89cffe61606e68b8f24cb60d7ee2744cb25ceb1",
-   "hash": "b89cffe61606e68b8f24cb60d7ee2744cb25ceb1",
-   "lastmod": "2026-12-03"
+   "exact": "643cf61ac74f6cb7cbb71b898318c2b7d2267e2f",
+   "hash": "643cf61ac74f6cb7cbb71b898318c2b7d2267e2f",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-team-explorer-2022.html": {
    "exact": "9e628810359382c1625f3cd9085596f4f33851da",
@@ -53290,14 +53446,14 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/mozilla-firefox-esr-115.html": {
-   "exact": "a7e621a6e9df287de31715c6d05f7a4991ed94c2",
-   "hash": "a7e621a6e9df287de31715c6d05f7a4991ed94c2",
-   "lastmod": "2026-12-08"
+   "exact": "e22ce31788f99f81ab0e4f625a6dafcac758e9f3",
+   "hash": "e22ce31788f99f81ab0e4f625a6dafcac758e9f3",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "9d3ec6ad025151416256ed74dd88193c557e5ce0",
-   "hash": "9d3ec6ad025151416256ed74dd88193c557e5ce0",
-   "lastmod": "2026-12-08"
+   "exact": "48d6eed7c98d73ac80402abd18063be9c180cbd3",
+   "hash": "48d6eed7c98d73ac80402abd18063be9c180cbd3",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
    "exact": "4012f079a1656f2d1b6a390fe3c4b39de0248bbf",
@@ -53875,9 +54031,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "13da4e70707102e006b3d7bcc31fe1ca8fde0c5d",
-   "hash": "ed8ef0278009c2c036e244813f2dec438e6fcd9c",
-   "lastmod": "2026-12-08"
+   "exact": "8f417d1fa301a9c2daf0689cda04630cb0b90a86",
+   "hash": "06ea7258d568e13e7cb69b215fed9b27a6749824",
+   "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
