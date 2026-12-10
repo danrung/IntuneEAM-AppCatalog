@@ -799,8 +799,8 @@
   "tdp-s-r-o-tdp-secureanybox-agent": "2025-12-07",
   "tdp-s-r-o-tdp-secureanybox-launcher": "2025-12-07",
   "teamspeak-systems-teamspeak-client": "2025-12-07",
-  "teamviewer-gmbh-teamviewer": "2026-06-19",
-  "teamviewer-gmbh-teamviewer-host": "2025-12-07",
+  "teamviewer-germany-gmbh-teamviewer": "2026-12-10",
+  "teamviewer-germany-gmbh-teamviewer-host": "2026-12-10",
   "techsmith-corporation-camtasia-2018": "2025-12-07",
   "techsmith-corporation-camtasia-2019": "2026-11-04",
   "techsmith-corporation-snagit-2018": "2025-12-07",
@@ -927,6 +927,7 @@
   "zoom-video-communications-inc-zoom-workplace": "2025-12-07",
   "zorus-inc-zorus-archon-agent": "2025-12-07",
   "zotero": "2025-12-07",
+  "zscaler-client-connector": "2026-12-10",
   "zscaler-client-connector-3-6": "2025-12-07",
   "zscaler-client-connector-3-9": "2025-12-07",
   "zscaler-client-connector-4-0": "2025-12-07",
@@ -1979,6 +1980,19 @@
      [
       "9.5",
       "9.6",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.6",
+      "10.0",
       1
      ]
     ]
@@ -6145,6 +6159,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.05",
+      "8.06",
+      1
+     ]
+    ]
    }
   ],
   "beanbag-inc-rbtools": [
@@ -6586,6 +6613,19 @@
      [
       "6.2",
       "6.3",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "6.3",
+      "6.4",
       1
      ]
     ]
@@ -11772,6 +11812,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.86.0",
+      "7.86.1",
+      1
+     ]
+    ]
    }
   ],
   "david-kocher-cyberduck": [
@@ -13761,6 +13814,19 @@
      [
       "5.0.65.0",
       "5.0.80.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "5.0.80.0",
+      "5.1.15.0",
       1
      ]
     ]
@@ -19296,6 +19362,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "10.0.9.10320",
+      "10.1.0.11267",
+      1
+     ]
+    ]
    }
   ],
   "gimp": [
@@ -22116,6 +22195,19 @@
      [
       "2.11.30.0",
       "2.11.31.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.11.31.0",
+      "2.11.32.0",
       1
      ]
     ]
@@ -25894,6 +25986,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.9.13",
+      "8.10.11",
+      1
+     ]
+    ]
    }
   ],
   "laurent-cozic-joplin": [
@@ -26296,6 +26401,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.3.5714",
+      "1.3.5721",
+      1
+     ]
+    ]
    }
   ],
   "logmein-hamachi": [
@@ -26401,6 +26519,19 @@
      [
       "4.1.16226",
       "4.1.16248",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.1.16248",
+      "4.1.16272",
       1
      ]
     ]
@@ -28754,6 +28885,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "159.0.4402.48",
+      "160.0.4443.8",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-edge-dev": [
@@ -29145,6 +29289,19 @@
      [
       "160.0.4416.0",
       "160.0.4435.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "160.0.4435.0",
+      "161.0.4451.0",
       1
      ]
     ]
@@ -30616,6 +30773,19 @@
     ],
     "repackaged": 1,
     "versions": []
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.160.1151.0",
+      "2.160.1233.0",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-powershell-core": [
@@ -31698,6 +31868,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "17.14.37906.3",
+      "17.14.37930.15",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-visual-studio-2022-professional": [
@@ -31962,6 +32145,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "17.14.37906.3",
+      "17.14.37930.15",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-visual-studio-2026-professional": [
@@ -32088,6 +32284,19 @@
      [
       "18.12.12405.243",
       "18.12.12412.261",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "18.12.12412.261",
+      "18.13.12503.80",
       1
      ]
     ]
@@ -32735,6 +32944,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.149.1",
+      "1.150.0",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-visual-studio-team-explorer-2022": [
@@ -32942,6 +33164,19 @@
      [
       "17.14.37827.9",
       "17.14.37906.3",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "17.14.37906.3",
+      "17.14.37930.15",
       1
      ]
     ]
@@ -36335,6 +36570,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "26.14.0",
+      "26.15.0",
+      1
+     ]
+    ]
    }
   ],
   "node-js-foundation-node-js-20-lts": [
@@ -39671,6 +39919,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.5.4",
+      "1.5.5",
+      1
+     ]
+    ]
    }
   ],
   "python-software-foundation-python-3-13": [
@@ -41377,6 +41638,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.159.7",
+      "2.161.16",
+      1
+     ]
+    ]
    }
   ],
   "sandisk-corporation-sandisk-dashboard": [
@@ -42810,6 +43084,18 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "repack_fields": [
+     "Detection rules",
+     "Installer size"
+    ],
+    "repackaged": 1,
+    "versions": []
    }
   ],
   "smartbear-software-soapui": [
@@ -43873,6 +44159,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.14.0",
+      "2.15.0",
+      1
+     ]
+    ]
    }
   ],
   "stellarium-developers-stellarium": [
@@ -44695,6 +44994,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.3.0",
+      "3.3.1",
+      1
+     ]
+    ]
    }
   ],
   "tarma-software-research-ltd-publish-or-perish": [
@@ -44725,385 +45037,47 @@
     ]
    }
   ],
-  "teamviewer-gmbh-teamviewer": [
+  "teamviewer-germany-gmbh-teamviewer": [
    {
-    "added": 1,
-    "branches_added": [
-     "TeamViewer (x64) (EXE)"
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [
+     "Branch",
+     "Publisher",
+     "Auto-Update",
+     "Installer type",
+     "Install command",
+     "Detection rules",
+     "Return codes",
+     "Installer file",
+     "Installer size",
+     "Description"
     ],
-    "date": "2026-06-19",
-    "fields": [],
     "removed": 0,
     "versions": []
-   },
-   {
-    "added": 0,
-    "date": "2026-07-30",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.78.4.0",
-      "15.80.4.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-13",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.80.4.0",
-      "15.80.6.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-26",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.80.6.0",
-      "15.64.7.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-27",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.64.7.0",
-      "15.81.5.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-04",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.81.5.0",
-      "15.81.6.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-30",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.81.6.0",
-      "15.64.8.0",
-      1
-     ],
-     [
-      "15.64.8.0",
-      "15.82.6.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-28",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.82.6.0",
-      "15.83.3.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-31",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.83.3.0",
-      "15.83.5.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-16",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.83.5.0",
-      "15.83.7.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-12-03",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.83.7.0",
-      "15.84.6.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-12-08",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.84.6.0",
-      "15.84.7.0",
-      1
-     ]
-    ]
    }
   ],
-  "teamviewer-gmbh-teamviewer-host": [
+  "teamviewer-germany-gmbh-teamviewer-host": [
    {
     "added": 1,
-    "branches_added": [
-     "TeamViewer Host (x64) (EXE)"
-    ],
-    "branches_removed": [
-     "TeamViewer Host (x64)"
-    ],
-    "date": "2026-04-15",
-    "fields": [],
-    "removed": 1,
-    "versions": []
-   },
-   {
-    "added": 0,
-    "date": "2026-05-08",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.76.5.0",
-      "15.76.6.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-05-27",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.76.6.0",
-      "15.78.3.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-06-11",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.78.3.0",
-      "15.78.4.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-06-23",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.78.4.0",
-      "15.79.4.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-07-30",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.79.4.0",
-      "15.80.4.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-13",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.80.4.0",
-      "15.80.6.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-26",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.80.6.0",
-      "15.64.7.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-27",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.64.7.0",
-      "15.81.5.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-03",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.81.5.0",
-      "15.81.6.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-30",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.81.6.0",
-      "15.64.8.0",
-      1
-     ],
-     [
-      "15.64.8.0",
-      "15.82.6.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-28",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.82.6.0",
-      "15.83.3.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-31",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.83.3.0",
-      "15.83.5.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-16",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.83.5.0",
-      "15.83.7.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-12-03",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "15.83.7.0",
-      "15.84.6.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "archs_removed": [
+    "archs_added": [
      "x86"
     ],
-    "branches_removed": [
-     "TeamViewer Host"
+    "branches_added": [
+     "TeamViewer Host (x86) (exe)"
     ],
-    "date": "2026-12-08",
-    "fields": [],
-    "removed": 1,
-    "versions": [
-     [
-      "15.84.6.0",
-      "15.84.7.0",
-      1
-     ]
-    ]
+    "date": "2026-12-10",
+    "fields": [
+     "Branch",
+     "Publisher",
+     "Installer type",
+     "Install command",
+     "Detection rules",
+     "Return codes",
+     "Description"
+    ],
+    "removed": 0,
+    "versions": []
    }
   ],
   "techsmith-corporation-camtasia-2018": [
@@ -47888,6 +47862,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.2.1479",
+      "9.2.1499",
+      1
+     ]
+    ]
    }
   ],
   "visual-paradigm-international-ltd-visual-paradigm-project-viewer": [
@@ -49923,6 +49910,19 @@
     ],
     "removed": 0,
     "versions": []
+   },
+   {
+    "added": 0,
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.23.1",
+      "1.23.2",
+      1
+     ]
+    ]
    }
   ],
   "zello-inc-zello": [
@@ -50547,6 +50547,20 @@
     ]
    }
   ],
+  "zscaler-client-connector": [
+   {
+    "added": 3,
+    "branches_added": [
+     "Zscaler Client Connector 4.5 (x64)",
+     "Zscaler Client Connector 4.6 (x64)",
+     "Zscaler Client Connector 4.7 (x64)"
+    ],
+    "date": "2026-12-10",
+    "fields": [],
+    "removed": 0,
+    "versions": []
+   }
+  ],
   "zultys-inc-zac": [
    {
     "added": 0,
@@ -50577,7 +50591,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261209_105233_AppCatalog.json",
+ "history_through": "20261210_024801_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -50586,9 +50600,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "45ef4b9bc460b9595fdc97e69f109d4316f94833",
-   "hash": "b25547945b08704e0a65fb4113e43cabe931d6d9",
-   "lastmod": "2026-12-09"
+   "exact": "403884924ee78057f27afd11a6001d86c7dfdc02",
+   "hash": "884e7b8a9ce47aa085e232db604a51e400c7545e",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "7ad778eb550085f9e1eee5fe4606b5da49e6a7db",
@@ -50686,9 +50700,9 @@
    "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/allplayer-org-allplayer.html": {
-   "exact": "8fa448ee807ede32de12615f8be07577e32d8fc0",
-   "hash": "8fa448ee807ede32de12615f8be07577e32d8fc0",
-   "lastmod": "2026-11-05"
+   "exact": "d46e748f11ba2bd533def486b9e8f8cdfc14c362",
+   "hash": "d46e748f11ba2bd533def486b9e8f8cdfc14c362",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/allround-automations-pl-sql-developer-15.html": {
    "exact": "0b8ab93228c1001d1dac87f43aaec205ecb7abe7",
@@ -51081,9 +51095,9 @@
    "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/bandisoft-bandiview.html": {
-   "exact": "28b94432ab3cc2b6d405f9fb9161caf9ff560dd0",
-   "hash": "28b94432ab3cc2b6d405f9fb9161caf9ff560dd0",
-   "lastmod": "2026-11-05"
+   "exact": "103cbbc4bc18396fbfaa9cacbb861edf84ffaf4b",
+   "hash": "103cbbc4bc18396fbfaa9cacbb861edf84ffaf4b",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/beanbag-inc-rbtools.html": {
    "exact": "f27397802362f7a1f45c4993a513917c1cc8c336",
@@ -51141,9 +51155,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/binary-fortress-software-clipboardfusion.html": {
-   "exact": "bd59e602c78d74cb53c2ebf3b082180fe11079c5",
-   "hash": "bd59e602c78d74cb53c2ebf3b082180fe11079c5",
-   "lastmod": "2026-11-05"
+   "exact": "dc4b577e285d6f09c61cc402cd39aac3115ac20f",
+   "hash": "dc4b577e285d6f09c61cc402cd39aac3115ac20f",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/binary-fortress-software-cloudshow.html": {
    "exact": "86675ac71575926d79cfd898e9c93702ab24c6f5",
@@ -51526,9 +51540,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/datadog-agent.html": {
-   "exact": "975e0c3bba983b005366a68f8b126410aed3500e",
-   "hash": "975e0c3bba983b005366a68f8b126410aed3500e",
-   "lastmod": "2026-11-24"
+   "exact": "399cd13e2babd5dea403acc68f665099a3548cb4",
+   "hash": "399cd13e2babd5dea403acc68f665099a3548cb4",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/david-kocher-cyberduck.html": {
    "exact": "8d4f748a73631da20996a496b978a3bf27af373a",
@@ -51651,9 +51665,9 @@
    "lastmod": "2026-11-24"
   },
   "https://eam.drung.dev/apps/dngrep.html": {
-   "exact": "22d51d9bb123fe1ba2bf8ee789436dc6e15ba312",
-   "hash": "22d51d9bb123fe1ba2bf8ee789436dc6e15ba312",
-   "lastmod": "2026-11-12"
+   "exact": "d6d255cc78bbad9d09cc6afcf74bd7994fdc3da0",
+   "hash": "d6d255cc78bbad9d09cc6afcf74bd7994fdc3da0",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/docker-inc-docker-desktop.html": {
    "exact": "d39fbc1d57179d7c4f6eabe8fbde67c3456291a0",
@@ -52136,9 +52150,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/gfi-software-kerio-connect.html": {
-   "exact": "50fa2e8667b181ff06cb4c597cbae820bdbd9569",
-   "hash": "50fa2e8667b181ff06cb4c597cbae820bdbd9569",
-   "lastmod": "2026-11-05"
+   "exact": "0076a7a548584c3e980850cd76fab9fb4f484e1e",
+   "hash": "0076a7a548584c3e980850cd76fab9fb4f484e1e",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/gimp.html": {
    "exact": "4147ed17abc499568d450e9f733aaab2861c427f",
@@ -52366,9 +52380,9 @@
    "lastmod": "2026-11-23"
   },
   "https://eam.drung.dev/apps/inknoe-classpoint.html": {
-   "exact": "ee25e3900f344f7c7e0f3e1493469c751a9da5bb",
-   "hash": "ee25e3900f344f7c7e0f3e1493469c751a9da5bb",
-   "lastmod": "2026-12-08"
+   "exact": "174efcd0c27112d25281dd59c35fe6f995acfb42",
+   "hash": "174efcd0c27112d25281dd59c35fe6f995acfb42",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/inkscape.html": {
    "exact": "b4352e4da9a3bd3fe0ca8e73445d1f531f6697ea",
@@ -52666,9 +52680,9 @@
    "lastmod": "2026-12-04"
   },
   "https://eam.drung.dev/apps/lark-technologies-pte-ltd-lark-deployment-tool.html": {
-   "exact": "25e7383999fb690b387b5e82b4a81135dc794fb5",
-   "hash": "25e7383999fb690b387b5e82b4a81135dc794fb5",
-   "lastmod": "2026-12-04"
+   "exact": "c1c8fd1a6265ed632bbff56081adbf075310edaa",
+   "hash": "c1c8fd1a6265ed632bbff56081adbf075310edaa",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/lastpass.html": {
    "exact": "01447811238b6a3095fc5c67adac8c92a3e30f4d",
@@ -52761,9 +52775,9 @@
    "lastmod": "2026-11-06"
   },
   "https://eam.drung.dev/apps/logmein-client.html": {
-   "exact": "bc80e1142f27ae4b79d04f712762c1c59a34eb17",
-   "hash": "bc80e1142f27ae4b79d04f712762c1c59a34eb17",
-   "lastmod": "2026-11-05"
+   "exact": "1f3b2c9e5f941471bb768222d9861471771cbcec",
+   "hash": "1f3b2c9e5f941471bb768222d9861471771cbcec",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/logmein-gotomeeting-it-installer.html": {
    "exact": "93be23b40bcdc72786ac838fb917ef2af80fda1a",
@@ -52781,9 +52795,9 @@
    "lastmod": "2026-12-04"
   },
   "https://eam.drung.dev/apps/logmein-host.html": {
-   "exact": "23f35d00f4c9d22b191714e3f247da07f814e00f",
-   "hash": "23f35d00f4c9d22b191714e3f247da07f814e00f",
-   "lastmod": "2026-11-05"
+   "exact": "a40121a7e93dcc0f9ddb89ee422d7b6bd61cb91f",
+   "hash": "a40121a7e93dcc0f9ddb89ee422d7b6bd61cb91f",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/logmein-remotelyanywhere.html": {
    "exact": "de781559d6980013f376b8fe34a4c58b58d051b0",
@@ -53046,14 +53060,14 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/microsoft-edge-beta.html": {
-   "exact": "f48fb71824f13a7b688eb3aff8f7449008b4a875",
-   "hash": "f48fb71824f13a7b688eb3aff8f7449008b4a875",
-   "lastmod": "2026-12-08"
+   "exact": "4b859e03b03715fe6e1c94e5ce9f37952b05eea8",
+   "hash": "4b859e03b03715fe6e1c94e5ce9f37952b05eea8",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/microsoft-edge-dev.html": {
-   "exact": "a3786e8b3168ec035d5117042cb4dbc74a94fa7e",
-   "hash": "a3786e8b3168ec035d5117042cb4dbc74a94fa7e",
-   "lastmod": "2026-12-02"
+   "exact": "98751227474ab9a00b4974c125b319b9e9a8fda3",
+   "hash": "98751227474ab9a00b4974c125b319b9e9a8fda3",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/microsoft-edge-for-business.html": {
    "exact": "7321fd0b9501893b28df60cc1ed6575651505294",
@@ -53171,9 +53185,9 @@
    "lastmod": "2026-11-19"
   },
   "https://eam.drung.dev/apps/microsoft-power-bi-desktop.html": {
-   "exact": "41e8c267b4b9bc09555bfd50207206a0d787e697",
-   "hash": "41e8c267b4b9bc09555bfd50207206a0d787e697",
-   "lastmod": "2026-12-04"
+   "exact": "d765a3a574eb765bb6a11b5c0e88d4d55e5f1c69",
+   "hash": "d765a3a574eb765bb6a11b5c0e88d4d55e5f1c69",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/microsoft-powershell-core.html": {
    "exact": "5c2264c7e455554ac879e3030b30d0f62f8b50ab",
@@ -53311,29 +53325,29 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2022-enterprise.html": {
-   "exact": "1bd544183c4549a577e121ea134f5d9f8b93f08c",
-   "hash": "1bd544183c4549a577e121ea134f5d9f8b93f08c",
-   "lastmod": "2026-11-12"
+   "exact": "31e7ab291ad08cbb270a635a4abd0554753e650e",
+   "hash": "31e7ab291ad08cbb270a635a4abd0554753e650e",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2022-professional.html": {
-   "exact": "9a9c99e0d94d95f8d9cc185f4d5ba051d85a5607",
-   "hash": "9a9c99e0d94d95f8d9cc185f4d5ba051d85a5607",
-   "lastmod": "2026-11-11"
+   "exact": "5281bab00efe2b48c1cf311fd406bb6b3e4fd41d",
+   "hash": "5281bab00efe2b48c1cf311fd406bb6b3e4fd41d",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2026-professional.html": {
-   "exact": "cf584b09fae0e59de6dcb0acd520063671bb2fdc",
-   "hash": "cf584b09fae0e59de6dcb0acd520063671bb2fdc",
-   "lastmod": "2026-11-18"
+   "exact": "dd7241c7dc9de48a3b7c271c6c1a1be5ad2087c4",
+   "hash": "dd7241c7dc9de48a3b7c271c6c1a1be5ad2087c4",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-code.html": {
-   "exact": "643cf61ac74f6cb7cbb71b898318c2b7d2267e2f",
-   "hash": "643cf61ac74f6cb7cbb71b898318c2b7d2267e2f",
-   "lastmod": "2026-12-09"
+   "exact": "2e519ac271fd4fd2bc3a44bfb4b38cfb3ab1072a",
+   "hash": "2e519ac271fd4fd2bc3a44bfb4b38cfb3ab1072a",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-team-explorer-2022.html": {
-   "exact": "9e628810359382c1625f3cd9085596f4f33851da",
-   "hash": "9e628810359382c1625f3cd9085596f4f33851da",
-   "lastmod": "2026-11-11"
+   "exact": "916c4dc8af8a491b0c0b8b5f7af06d2aa311bf7d",
+   "hash": "916c4dc8af8a491b0c0b8b5f7af06d2aa311bf7d",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/microsoft-windows-admin-center.html": {
    "exact": "096868e2bb8a6d4556fce604aa3585ec8b36e497",
@@ -53626,9 +53640,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/node-js-foundation-node-js.html": {
-   "exact": "48abb25dbae3e4685c74e3fb4d2f10639a5508dd",
-   "hash": "48abb25dbae3e4685c74e3fb4d2f10639a5508dd",
-   "lastmod": "2026-12-02"
+   "exact": "79cf3044cc26903347951d079cb444d8015f37b4",
+   "hash": "79cf3044cc26903347951d079cb444d8015f37b4",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/nomachine-enterprise-client.html": {
    "exact": "93c4cafcf03555e8cc80245426e64630ea0fbf39",
@@ -53966,9 +53980,9 @@
    "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/purslane-rustdesk.html": {
-   "exact": "71247d7cc1aa19095df22ff357558175ee9f2e3d",
-   "hash": "71247d7cc1aa19095df22ff357558175ee9f2e3d",
-   "lastmod": "2026-12-08"
+   "exact": "42dfc1beaadc361abe7823168237e49283d374ca",
+   "hash": "42dfc1beaadc361abe7823168237e49283d374ca",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/python-software-foundation-python-3-10.html": {
    "exact": "d671c0bf411b4ea5498a483266e4194601bc7ea3",
@@ -54031,9 +54045,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "8f417d1fa301a9c2daf0689cda04630cb0b90a86",
-   "hash": "06ea7258d568e13e7cb69b215fed9b27a6749824",
-   "lastmod": "2026-12-09"
+   "exact": "2cbc073ae92a60da34ed32b805dd8077b22d8850",
+   "hash": "c85975d5f481fa600771e2cf8c413ed09ce9a9c6",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -54151,9 +54165,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/salesforce-cli-sf-v2.html": {
-   "exact": "cd8281514d8702b6f1809384ebcb8cf6b0382ae4",
-   "hash": "cd8281514d8702b6f1809384ebcb8cf6b0382ae4",
-   "lastmod": "2026-11-19"
+   "exact": "dbedc3100d69249a0a0b4cc80ea0ad6d9f6ff960",
+   "hash": "dbedc3100d69249a0a0b4cc80ea0ad6d9f6ff960",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/samsung-smart-switch.html": {
    "exact": "bef0348cb26fb53a44316cd7edc074b5c2e12f23",
@@ -54341,9 +54355,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/smart-projects-isobuster.html": {
-   "exact": "896ac3640de67ea9d24f4a515e0e980c37162e59",
-   "hash": "896ac3640de67ea9d24f4a515e0e980c37162e59",
-   "lastmod": "2026-12-08"
+   "exact": "4873f10884881da220192c19457b975999018961",
+   "hash": "4873f10884881da220192c19457b975999018961",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/smartbear-software-soapui.html": {
    "exact": "105ef7fc1d80fdc6564fd6ce5ef1169769b447cd",
@@ -54471,9 +54485,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/stefan-freischlad-filius.html": {
-   "exact": "349854f23a8dadaf587cb3f4d4fd0b54e69ebfeb",
-   "hash": "349854f23a8dadaf587cb3f4d4fd0b54e69ebfeb",
-   "lastmod": "2026-11-05"
+   "exact": "df27909554a20b16d63356325c1ba5686c48d307",
+   "hash": "df27909554a20b16d63356325c1ba5686c48d307",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/stefans-tools-grepwin.html": {
    "exact": "8d44c71e2df858ddad9b2c070baf3f844d02ad3e",
@@ -54566,9 +54580,9 @@
    "lastmod": "2026-12-05"
   },
   "https://eam.drung.dev/apps/talkdesk-inc-talkdesk.html": {
-   "exact": "f741d2a3178c713d88aa38367cf23eda5919760f",
-   "hash": "f741d2a3178c713d88aa38367cf23eda5919760f",
-   "lastmod": "2026-11-05"
+   "exact": "89cf37915ed63a07005f9e5a4aee792a6194f382",
+   "hash": "89cf37915ed63a07005f9e5a4aee792a6194f382",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/tarma-software-research-ltd-publish-or-perish.html": {
    "exact": "715e47ada25e82c5bc2705e232ccc47c76307e1f",
@@ -54590,15 +54604,15 @@
    "hash": "d938db99a69a05ab55aedd25a05c41a75933e8c1",
    "lastmod": "2026-11-05"
   },
-  "https://eam.drung.dev/apps/teamviewer-gmbh-teamviewer-host.html": {
-   "exact": "3e577cbb71cf70d1fec445ad8a7bbd3c5f05fe1e",
-   "hash": "3e577cbb71cf70d1fec445ad8a7bbd3c5f05fe1e",
-   "lastmod": "2026-12-08"
+  "https://eam.drung.dev/apps/teamviewer-germany-gmbh-teamviewer-host.html": {
+   "exact": "120bd1e24bb25816fdc3a169354acc6123722d42",
+   "hash": "120bd1e24bb25816fdc3a169354acc6123722d42",
+   "lastmod": "2026-12-10"
   },
-  "https://eam.drung.dev/apps/teamviewer-gmbh-teamviewer.html": {
-   "exact": "1dd78976cd0b65a787ef5a8bfc9598f3fae2abb9",
-   "hash": "1dd78976cd0b65a787ef5a8bfc9598f3fae2abb9",
-   "lastmod": "2026-12-08"
+  "https://eam.drung.dev/apps/teamviewer-germany-gmbh-teamviewer.html": {
+   "exact": "a5474032c83576ff8d89ac9178e7a99f2ff101c2",
+   "hash": "a5474032c83576ff8d89ac9178e7a99f2ff101c2",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/techsmith-corporation-camtasia-2018.html": {
    "exact": "1cdbd8f2878ed16d584bc35007641e7cd7dc4b3d",
@@ -54921,9 +54935,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/vim-developers-vim.html": {
-   "exact": "c6c1a83b77ff7e8d244651a41e943db8af1c07a4",
-   "hash": "c6c1a83b77ff7e8d244651a41e943db8af1c07a4",
-   "lastmod": "2026-12-08"
+   "exact": "278dd82c9cc1f2e467c6799c831deb6075d4ede2",
+   "hash": "278dd82c9cc1f2e467c6799c831deb6075d4ede2",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/visual-paradigm-international-ltd-visual-paradigm-project-viewer.html": {
    "exact": "334acb02351a910fb006ca26e91e0856ce2901ff",
@@ -55171,9 +55185,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/zandar-labs-sl-aptakube.html": {
-   "exact": "6d9500b4962bf9479154225aa0debc5fe911e700",
-   "hash": "6d9500b4962bf9479154225aa0debc5fe911e700",
-   "lastmod": "2026-12-04"
+   "exact": "6a139dfc94fab0f3b8119856bbbc506ae0b01e80",
+   "hash": "6a139dfc94fab0f3b8119856bbbc506ae0b01e80",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/zello-inc-zello.html": {
    "exact": "a9a1b411fbaf397eb6c5151b0863e3a8741287c5",
@@ -55231,34 +55245,39 @@
    "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/zscaler-client-connector-3-6.html": {
-   "exact": "50c0872cb64e35f61fc95a0cbac5d6ed0febfad1",
-   "hash": "50c0872cb64e35f61fc95a0cbac5d6ed0febfad1",
-   "lastmod": "2026-11-05"
+   "exact": "82f5a8f23d7fa3b56db59f0d910b56401f7c9940",
+   "hash": "82f5a8f23d7fa3b56db59f0d910b56401f7c9940",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/zscaler-client-connector-3-9.html": {
-   "exact": "b9f8656ffb138be04d9d2b9051097235c2f36589",
-   "hash": "b9f8656ffb138be04d9d2b9051097235c2f36589",
-   "lastmod": "2026-11-05"
+   "exact": "74b4d2cb1b7fa9e5e6aa38a178861eebc7acb67e",
+   "hash": "74b4d2cb1b7fa9e5e6aa38a178861eebc7acb67e",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/zscaler-client-connector-4-0.html": {
-   "exact": "1b3271a927a8ec5a8fb4958f08a37bc30d512977",
-   "hash": "1b3271a927a8ec5a8fb4958f08a37bc30d512977",
-   "lastmod": "2026-11-05"
+   "exact": "320ce9af18cecadd66db4309b54f64f49261ed0e",
+   "hash": "320ce9af18cecadd66db4309b54f64f49261ed0e",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/zscaler-client-connector-4-1.html": {
-   "exact": "bb0b6b11b7819796b90d1425b56a0cd1fce32145",
-   "hash": "bb0b6b11b7819796b90d1425b56a0cd1fce32145",
-   "lastmod": "2026-11-05"
+   "exact": "109bac7f7b5d8c89bb8a894b41471503531d5bf8",
+   "hash": "109bac7f7b5d8c89bb8a894b41471503531d5bf8",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/zscaler-client-connector-4-3.html": {
-   "exact": "e1db2ddea09ef667e2f8148c0c91f967030087c6",
-   "hash": "e1db2ddea09ef667e2f8148c0c91f967030087c6",
-   "lastmod": "2026-11-05"
+   "exact": "a92c77fd4ba3bfe295887feffea066c035242c06",
+   "hash": "a92c77fd4ba3bfe295887feffea066c035242c06",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/zscaler-client-connector-for-vdi.html": {
-   "exact": "8b221cdd12b20455b65f1474e24dff62f2182782",
-   "hash": "8b221cdd12b20455b65f1474e24dff62f2182782",
-   "lastmod": "2026-11-05"
+   "exact": "b7cb07f504d557440b3bd58f701cd74cc61b26aa",
+   "hash": "b7cb07f504d557440b3bd58f701cd74cc61b26aa",
+   "lastmod": "2026-12-10"
+  },
+  "https://eam.drung.dev/apps/zscaler-client-connector.html": {
+   "exact": "3daa4a976315070747df17c5f7a980bb11b94dfb",
+   "hash": "3daa4a976315070747df17c5f7a980bb11b94dfb",
+   "lastmod": "2026-12-10"
   },
   "https://eam.drung.dev/apps/zultys-inc-zac.html": {
    "exact": "03db8aee2273b63a551f14b0f6514578a208cbff",
