@@ -1,18 +1,18 @@
 # App Catalog Statistics
 
-> **Source:** `20261210_024801_AppCatalog.json` (exported 2026-12-10 02:48:01)  
-> **Generated:** 2026-12-10 02:48 UTC
+> **Source:** `20261211_054220_AppCatalog.json` (exported 2026-12-11 05:42:20)  
+> **Generated:** 2026-12-11 05:42 UTC
 
 ## Summary
 
 | Metric | Value |
 |--------|------:|
-| Total Packages | **1,609** |
+| Total Packages | **1,611** |
 | Unique Apps (Publisher + Name) | 936 |
 | Unique Products (by Product ID) | 935 |
 | Publishers | 498 |
-| Auto-Update Capable | 368 (22.9%) |
-| Not Auto-Update Capable | 1,241 (77.1%) |
+| Auto-Update Capable | 368 (22.8%) |
+| Not Auto-Update Capable | 1,243 (77.2%) |
 | Available Locales | 65 |
 | Multi-Locale Packages | 0 |
 | Packages Without Architecture | 0 |
@@ -36,7 +36,7 @@
 
 | Architecture | Packages | Share |
 |--------------|--------:|------:|
-| x64 | 1,298 | 80.7% |
+| x64 | 1,300 | 80.7% |
 | x86,x64 | 311 | 19.3% |
 
 ## Available Locales
