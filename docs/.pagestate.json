@@ -4887,6 +4887,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.0.0",
+      "4.1.0",
+      1
+     ]
+    ]
    }
   ],
   "atostek-oy-atostek-id": [
@@ -6208,6 +6221,19 @@
      [
       "5.3",
       "6.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "6.0",
+      "7.0",
       1
      ]
     ]
@@ -13746,6 +13772,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.7.0.0",
+      "3.7.1.0",
+      1
+     ]
+    ]
    }
   ],
   "diroots-lda-diroots-prosheets": [
@@ -17129,6 +17168,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.19",
+      "9.20",
+      1
+     ]
+    ]
    }
   ],
   "epos-group-a-s-epos-connect": [
@@ -19890,6 +19942,19 @@
      [
       "2.106.0",
       "2.106.1",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.106.1",
+      "2.107.0",
       1
      ]
     ]
@@ -27484,6 +27549,19 @@
      [
       "18.0.326.0",
       "18.0.368.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "18.0.368.0",
+      "18.0.392.0",
       1
      ]
     ]
@@ -36310,6 +36388,19 @@
      [
       "2.2.0",
       "2.2.1",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.2.1",
+      "2.2.2",
       1
      ]
     ]
@@ -45384,6 +45475,19 @@
     ],
     "removed": 0,
     "versions": []
+   },
+   {
+    "added": 0,
+    "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "15.84.7.0",
+      "15.84.8.0",
+      1
+     ]
+    ]
    }
   ],
   "techsmith-corporation-camtasia-2018": [
@@ -46881,6 +46985,19 @@
       2
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2027.1.03",
+      "2027.1.04",
+      2
+     ]
+    ]
    }
   ],
   "varicad-viewer": [
@@ -46958,6 +47075,19 @@
      [
       "2027.1.02",
       "2027.1.03",
+      2
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2027.1.03",
+      "2027.1.04",
       2
      ]
     ]
@@ -49065,6 +49195,20 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "repack_fields": [
+     "Uninstall command",
+     "Detection rules",
+     "MSI product code",
+     "Installer size"
+    ],
+    "repackaged": 1,
+    "versions": []
    }
   ],
   "wireguard-llc-wireguard": [
@@ -50950,7 +51094,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261211_054220_AppCatalog.json",
+ "history_through": "20261212_054212_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -50959,9 +51103,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "0bdcdb882f3663b142438eec68cc4741f50d0a9c",
-   "hash": "137e9950f29212509a6b05aca7df79a980092ab4",
-   "lastmod": "2026-12-11"
+   "exact": "1201a1bd8591cb98440bb9e5e4a0eef6623f8edd",
+   "hash": "047d4c9b1cda2941727c74826bb115ec47f1c983",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "7ad778eb550085f9e1eee5fe4606b5da49e6a7db",
@@ -51274,9 +51418,9 @@
    "lastmod": "2026-11-24"
   },
   "https://eam.drung.dev/apps/atomi-systems-inc-saola-animate.html": {
-   "exact": "1b035763107ab725e44c48ac2a34520f6d4b23be",
-   "hash": "1b035763107ab725e44c48ac2a34520f6d4b23be",
-   "lastmod": "2026-11-19"
+   "exact": "254a2a746879e7f84fc541f4d123a4193b27e1f1",
+   "hash": "254a2a746879e7f84fc541f4d123a4193b27e1f1",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/atostek-oy-atostek-id.html": {
    "exact": "9ac52eb1346e2afa2a4f73a87c34056317f9de29",
@@ -51459,9 +51603,9 @@
    "lastmod": "2026-12-11"
   },
   "https://eam.drung.dev/apps/beanbag-inc-rbtools.html": {
-   "exact": "f27397802362f7a1f45c4993a513917c1cc8c336",
-   "hash": "f27397802362f7a1f45c4993a513917c1cc8c336",
-   "lastmod": "2026-11-05"
+   "exact": "6686b3f831b0d4bb6c2afbff042a8bd836c8d4b4",
+   "hash": "6686b3f831b0d4bb6c2afbff042a8bd836c8d4b4",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/belgian-government-belgium-e-id-viewer.html": {
    "exact": "061fe3c7a90228fda2c198d0e8c88d4f0ca24365",
@@ -52014,9 +52158,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/digidna-sarl-imazing.html": {
-   "exact": "aab52ac8eabe7b0ee081d670a44c88e774ff2dee",
-   "hash": "aab52ac8eabe7b0ee081d670a44c88e774ff2dee",
-   "lastmod": "2026-12-11"
+   "exact": "49ede0fc11b2281cbbd4a0bdf6f384f67231b0d8",
+   "hash": "49ede0fc11b2281cbbd4a0bdf6f384f67231b0d8",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/diroots-lda-diroots-prosheets.html": {
    "exact": "7e7ff94b031725615fa7e6c5e617d8a5bf0c803f",
@@ -52254,9 +52398,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/enterprisedb-corporation-pgadmin-4.html": {
-   "exact": "2f9985cc05a10b5f558ff253094663826eec4a86",
-   "hash": "2f9985cc05a10b5f558ff253094663826eec4a86",
-   "lastmod": "2026-11-05"
+   "exact": "0b752ff0922e8050c74aa45bdeda5ec62a729434",
+   "hash": "0b752ff0922e8050c74aa45bdeda5ec62a729434",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/enterprisedb-corporation-postgresql-12.html": {
    "exact": "b43d3722fce7aadd88f91bbefb13ca879a3b6c93",
@@ -52519,9 +52663,9 @@
    "lastmod": "2026-11-08"
   },
   "https://eam.drung.dev/apps/github-inc-github-cli.html": {
-   "exact": "f1af20863413992fcd2c2ab9e6c90db7edbe2555",
-   "hash": "f1af20863413992fcd2c2ab9e6c90db7edbe2555",
-   "lastmod": "2026-12-04"
+   "exact": "b63cda1354492cf5e81c249e834b8cba90d9e40f",
+   "hash": "b63cda1354492cf5e81c249e834b8cba90d9e40f",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/glavsoft-llc-remote-ripple.html": {
    "exact": "a34b99d21eedde73399f8409ed60505dc1c99259",
@@ -53334,9 +53478,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/microsoft-analysis-services-ole-db-provider.html": {
-   "exact": "30946d49bb1a18116704ed8ffb256ecf5d6724ec",
-   "hash": "30946d49bb1a18116704ed8ffb256ecf5d6724ec",
-   "lastmod": "2026-11-19"
+   "exact": "e12b3f9f898673ac17cc8dcf1601fa4e98366cbf",
+   "hash": "e12b3f9f898673ac17cc8dcf1601fa4e98366cbf",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/microsoft-asp-net-core-runtime-5-0.html": {
    "exact": "87136f29f5ee2133b2ede7cf89c9f83317f24552",
@@ -53919,9 +54063,9 @@
    "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/new-relic-inc-new-relic-infrastructure-agent.html": {
-   "exact": "16ccd2839a2a4d6133c2fca53ecfe058f28ac244",
-   "hash": "16ccd2839a2a4d6133c2fca53ecfe058f28ac244",
-   "lastmod": "2026-12-08"
+   "exact": "9653d6e22b2a20054c53c100a788af4b2e010d4b",
+   "hash": "9653d6e22b2a20054c53c100a788af4b2e010d4b",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/nextcloud.html": {
    "exact": "01d2cc67383110f30b223ca9d65ebb863e95543f",
@@ -54404,9 +54548,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "8e6cedd1746e77b38d2f171cdf133f141a84fd70",
-   "hash": "38bd5cdb9306d2a3e5a641430d181bd2004241f3",
-   "lastmod": "2026-12-11"
+   "exact": "447e3814399b600739e486e8d0efeb1a8f1dbe9c",
+   "hash": "4698c101aefbfb0c5f8ff96719b5f6d9ec38ff21",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -54964,9 +55108,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/teamviewer-germany-gmbh-teamviewer-host.html": {
-   "exact": "120bd1e24bb25816fdc3a169354acc6123722d42",
-   "hash": "120bd1e24bb25816fdc3a169354acc6123722d42",
-   "lastmod": "2026-12-10"
+   "exact": "591b98cf63915941777ec110739ef07621b1dd09",
+   "hash": "591b98cf63915941777ec110739ef07621b1dd09",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/teamviewer-germany-gmbh-teamviewer.html": {
    "exact": "a5474032c83576ff8d89ac9178e7a99f2ff101c2",
@@ -55249,14 +55393,14 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/varicad-viewer.html": {
-   "exact": "fb0d47b668ead4513aee30a2790695c1a2282439",
-   "hash": "fb0d47b668ead4513aee30a2790695c1a2282439",
-   "lastmod": "2026-12-11"
+   "exact": "51fd51f07586d40dcf9c06e86ffe858f81394256",
+   "hash": "51fd51f07586d40dcf9c06e86ffe858f81394256",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/varicad.html": {
-   "exact": "ea8fd93330140b0a80ff6dec028486dfd7d49a43",
-   "hash": "ea8fd93330140b0a80ff6dec028486dfd7d49a43",
-   "lastmod": "2026-12-11"
+   "exact": "6242e0f0617b39377b5c3b8428de20ff8b2f2041",
+   "hash": "6242e0f0617b39377b5c3b8428de20ff8b2f2041",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/veracrypt.html": {
    "exact": "4b47a240b02037b6a8cbf6723d728902f1bb7fa9",
@@ -55434,9 +55578,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/wind-information-co-ltd-wind-financial-terminal.html": {
-   "exact": "32f15dc1c0befecc15da8d9d7dccf4c4ee7bc282",
-   "hash": "32f15dc1c0befecc15da8d9d7dccf4c4ee7bc282",
-   "lastmod": "2026-11-27"
+   "exact": "dcf3b95f83dc1f90bb7d06c15fe418919fb26844",
+   "hash": "dcf3b95f83dc1f90bb7d06c15fe418919fb26844",
+   "lastmod": "2026-12-12"
   },
   "https://eam.drung.dev/apps/windirstat-team-windirstat.html": {
    "exact": "1dca1dfee01cf1f7dfca01eaf921ce6b04778bc3",
