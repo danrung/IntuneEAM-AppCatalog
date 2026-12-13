@@ -27259,6 +27259,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-13",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.148.0.341",
+      "2.154.0",
+      1
+     ]
+    ]
    }
   ],
   "mendix-technology-b-v-mendix-studio-pro-9": [
@@ -45452,6 +45465,19 @@
     ],
     "removed": 0,
     "versions": []
+   },
+   {
+    "added": 0,
+    "date": "2026-12-13",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "15.84.7.0",
+      "15.84.8.0",
+      1
+     ]
+    ]
    }
   ],
   "teamviewer-germany-gmbh-teamviewer-host": [
@@ -45479,6 +45505,19 @@
    {
     "added": 0,
     "date": "2026-12-12",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "15.84.7.0",
+      "15.84.8.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-13",
     "fields": [],
     "removed": 0,
     "versions": [
@@ -51094,7 +51133,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261212_054212_AppCatalog.json",
+ "history_through": "20261213_041346_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -51103,9 +51142,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "1201a1bd8591cb98440bb9e5e4a0eef6623f8edd",
-   "hash": "047d4c9b1cda2941727c74826bb115ec47f1c983",
-   "lastmod": "2026-12-12"
+   "exact": "f02f7680c01062d669317db845dcc2870ef1f239",
+   "hash": "b8b9c500059a372614f36f2c05537cacf7aa6d17",
+   "lastmod": "2026-12-13"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "7ad778eb550085f9e1eee5fe4606b5da49e6a7db",
@@ -53428,9 +53467,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/mendeley-ltd-mendeley-reference-manager.html": {
-   "exact": "660aaec50c2011effa2b636a97f58d8f0c9a3d0e",
-   "hash": "660aaec50c2011effa2b636a97f58d8f0c9a3d0e",
-   "lastmod": "2026-11-05"
+   "exact": "75dd92f4c4dc9aa9996957cd794320a84e14b4e2",
+   "hash": "75dd92f4c4dc9aa9996957cd794320a84e14b4e2",
+   "lastmod": "2026-12-13"
   },
   "https://eam.drung.dev/apps/mendix-technology-b-v-mendix-studio-pro-9.html": {
    "exact": "d0dc63fc844498c33ab8f7c2cc5b1f817a8fc5d3",
@@ -54548,9 +54587,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "447e3814399b600739e486e8d0efeb1a8f1dbe9c",
-   "hash": "4698c101aefbfb0c5f8ff96719b5f6d9ec38ff21",
-   "lastmod": "2026-12-12"
+   "exact": "436f68ad50e2a561d2d9e35e2a240a3d6e9eda77",
+   "hash": "7e1ab44b47096de35a3a5f10c0d56a3e4ff1da00",
+   "lastmod": "2026-12-13"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -55108,14 +55147,14 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/teamviewer-germany-gmbh-teamviewer-host.html": {
-   "exact": "591b98cf63915941777ec110739ef07621b1dd09",
-   "hash": "591b98cf63915941777ec110739ef07621b1dd09",
-   "lastmod": "2026-12-12"
+   "exact": "723edbc662d0247eeb34bbe966e88e7e793c0e6b",
+   "hash": "723edbc662d0247eeb34bbe966e88e7e793c0e6b",
+   "lastmod": "2026-12-13"
   },
   "https://eam.drung.dev/apps/teamviewer-germany-gmbh-teamviewer.html": {
-   "exact": "a5474032c83576ff8d89ac9178e7a99f2ff101c2",
-   "hash": "a5474032c83576ff8d89ac9178e7a99f2ff101c2",
-   "lastmod": "2026-12-10"
+   "exact": "bcbf269211d9bdfdc6a611bd723d9f907ec30c15",
+   "hash": "bcbf269211d9bdfdc6a611bd723d9f907ec30c15",
+   "lastmod": "2026-12-13"
   },
   "https://eam.drung.dev/apps/techsmith-corporation-camtasia-2018.html": {
    "exact": "1cdbd8f2878ed16d584bc35007641e7cd7dc4b3d",

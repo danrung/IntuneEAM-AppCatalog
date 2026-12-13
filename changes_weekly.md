@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261212_054212_AppCatalog.json` (exported 2026-12-12 05:42:12)  
-> **vs:** `20261204_132202_AppCatalog.json` (exported 2026-12-04 13:22:02)  
+> **Comparing:** `20261213_041346_AppCatalog.json` (exported 2026-12-13 04:13:46)  
+> **vs:** `20261205_201630_AppCatalog.json` (exported 2026-12-05 20:16:30)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-12 05:42 UTC
+> **Generated:** 2026-12-13 04:14 UTC
 
 ## Summary
 
@@ -11,7 +11,7 @@
 |--------|------:|
 | ✅ Added | 5 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 204 |
+| 🔄 Updated | 197 |
 | 🧩 Repackaged | 1 |
 
 > 97 further packages got a new package id with no change to the catalog entry or the deployment details.
@@ -26,11 +26,10 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.540` | x64 |
 
-## 🔄 Updated (204 packages)
+## 🔄 Updated (197 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
-| 3Dflow srl | 3DF Zephyr Free | 3DF Zephyr Free version | `9.503` | `9.505` | Version |
 | alfaview Gmbh | alfaview | alfaview | `9.30.5` | `9.31.3` | Version |
 | ALLPLayer.org | ALLPlayer | ALLPlayer | `9.6` | `10.0` | Version |
 | Amazon | AWS SAM command line interface | AWS SAM command line interface | `1.174.1` | `1.175.0` | Version |
@@ -43,7 +42,7 @@
 | Binary Fortress Software | ClipboardFusion | ClipboardFusion | `6.3` | `6.4.1` | Version |
 | Binary Fortress Software | HashTools | HashTools | `4.8.4` | `4.8.5` | Version |
 | Blender Foundation | Blender | Blender 5.3 (x64) | `5.3.0` | `5.3.1` | Version |
-| Box | Box CLI | Box CLI (x64) | `4.10.1` | `4.11.1` | Version |
+| Box | Box CLI | Box CLI (x64) | `4.11.0` | `4.11.1` | Version |
 | Box | Box Drive | Box Drive (x64) | `2.55.145` | `2.56.275` | Version |
 | Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.100.62` | `1.101.63` | Version |
 | Cake.com Inc. | Clockify | Clockify | `2.4.4` | `2.4.5` | Version |
@@ -53,8 +52,7 @@
 | Cisco Systems, Inc. | Duo Desktop | Duo Desktop | `7.23.0.0` | `7.24.0.0` | Version |
 | Cisco Webex LLC | Cisco Webex Meetings | Webex Meetings (Localized) (x64) | `46.11.0.36194` | `46.12.0.36362` | Version |
 | Cisco Webex LLC | Cisco Webex Meetings | Webex Meetings (Non Localized) (x64) | `46.11.0.36194` | `46.12.0.36362` | Version |
-| Citrix | Citrix Workspace app LTSR | Citrix Workspace app LTSR 26 (Neutral) | `26.7.1.4` | `26.7.1.4` | Branch |
-| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9825.30388` | `7.1.9839.32911` | Version |
+| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9831.25371` | `7.1.9839.32911` | Version |
 | CPUID, Inc | CPU-Z | CPU-Z (x64) | `3.02` | `3.02.1` | Version |
 | Creative Force | Creative Force Kelvin | Kelvin | `6.16.0` | `6.16.1` | Version |
 | Datadog | Datadog Agent | Datadog Agent | `7.86.0` | `7.86.1` | Version |
@@ -77,7 +75,6 @@
 | Foxit Software | Foxit PDF Editor 2024 | Foxit PDF Editor 2024 (Multi-Language) | `2024.4.1.27687` | `2024.4.1.27687` | Locales |
 | Foxit Software | Foxit PDF Reader | Foxit PDF Reader (Multi-Language) (x64) (EXE) | `2026.2.2.39862` | `2026.2.2.39862` | Locales |
 | Foxit Software | Foxit PDF Reader | Foxit PDF Reader (Multi-Language) (x64) (MSI) | `2026.2.2.39862` | `2026.2.2.39862` | Locales |
-| FreeCAD | FreeCAD | FreeCAD (x64) | `1.1.4` | `26.3` | Version, Detection rules |
 | General Workings, Inc. | General Workings Streamlabs OBS | Streamlabs OBS | `1.22.5` | `1.22.6` | Version |
 | Genesys | Genesys Cloud | Genesys Cloud (x64) | `2.57.944` | `2.58.945` | Version |
 | GFI Software | Kerio Connect | Kerio Connect | `10.0.9.10320` | `10.1.0.11267` | Version |
@@ -85,13 +82,12 @@
 | Google | Google Chrome Remote Desktop Host | Chrome Remote Desktop Host | `157.0.8103.41` | `159.0.8154.7` | Version |
 | HARMAN International | Adobe AIR | Adobe AIR | `51.4.1.2` | `51.5.1.2` | Version |
 | Inknoe | ClassPoint | ClassPoint (x64) | `2.11.29.0` | `2.11.32.0` | Version |
-| JetBrains | GoLand | GoLand 2026.2 (x64) | `2026.2.5` | `2026.2.6` | Version |
-| JetBrains | WebStorm | WebStorm 2026.2 (x64) | `2026.2.5.1` | `2026.2.6` | Version |
 | Krisp | Krisp | Krisp 3.x | `3.20.5` | `3.20.9` | Version |
 | Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.9.13` | `8.10.11` | Version |
 | LogMeIn | LogMeIn Client | LogMeIn Client | `1.3.5714` | `1.3.5721` | Version |
 | LogMeIn | LogMeIn Host | LogMeIn Host | `4.1.16248` | `4.1.16272` | Version |
 | LucidLink | LucidLink Classic | LucidLink Classic | `2.10.9127` | `2.10.9190` | Version |
+| Mendeley Ltd | Mendeley Reference Manager | Mendeley Reference Manager | `2.148.0.341` | `2.154.0` | Version |
 | Microsoft | Microsoft Analysis Services OLE DB Provider | Microsoft Analysis Services OLE DB Provider (x64) | `18.0.368.0` | `18.0.392.0` | Version |
 | Microsoft | Microsoft Azure CLI | Azure CLI (x64) | `2.94.0` | `2.94.1` | Version |
 | Microsoft | Microsoft Azure Connected Machine Agent | Azure Connected Machine Agent | `1.70.03595.3521` | `1.71.03627.3635` | Version |
@@ -202,7 +198,6 @@
 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.2.0` | `2.2.2` | Version |
 | Node.js Foundation | Node.js | Node.js 26 LTS (x64) | `26.14.0` | `26.15.0` | Version |
 | NoMachine | NoMachine Enterprise Desktop | NoMachine Enterprise Desktop (x64) | `10.2.3` | `10.3.10` | Version |
-| NordVPN | NordLayer | NordLayer | `4.1.0.0` | `4.2.0.0` | Version |
 | OpenShot Studios | OpenShot Video Editor | OpenShot Video Editor (x64) | `4.1.1` | `4.3.0` | Version |
 | PaperCut Software Pty Ltd | PaperCut MF | PaperCut MF 25.0 | `25.0.13.76604` | `25.0.14.77097` | Version |
 | PaperCut Software Pty Ltd | PaperCut NG | PaperCut NG 25.0 | `25.0.13.76605` | `25.0.14.77098` | Version |
@@ -214,13 +209,11 @@
 | SRWare | SRWare Iron | Iron (x64) | `154.0.8100.0` | `159.0.8350.0` | Version |
 | Stefan Freischlad | Filius | Filius | `2.14.0` | `2.15.0` | Version |
 | TablePlus, Inc | TablePlus | TablePlus | `26.10.2` | `27.5.0` | Version |
-| Tailscale Inc. | Tailscale | Tailscale (x64) | `1.106.3` | `1.106.4` | Version |
 | Talkdesk, Inc. | Talkdesk | Talkdesk | `3.3.0` | `3.3.1` | Version |
 | Tarma Software Research Ltd | Publish or Perish | Publish or Perish | `8.20.5889.9811` | `8.21.5928.9841` | Version |
-| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.84.6.0` | `15.84.7.0` | Version, Branch, Publisher, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
-| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.84.6.0` | `15.84.7.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
+| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.84.6.0` | `15.84.8.0` | Version, Branch, Publisher, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
+| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.84.6.0` | `15.84.8.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
 | TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x86) (exe) | `15.69.5.0` | `15.84.8.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
-| TechSmith Corporation | Snagit 2024 | Snagit 2024 | `2024.3.7` | `2024.4.0` | Version |
 | Turbo | Turbo Studio | Turbo Studio | `26.4.4.515` | `26.12.3.1446` | Version |
 | Ultimaker | Ultimaker Cura | Cura (EXE) | `5.14.0` | `5.14.1` | Version |
 | Ultimaker | Ultimaker Cura | Cura (MSI) | `5.14.0` | `5.14.1` | Version |
