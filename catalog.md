@@ -1,7 +1,7 @@
 # App Catalog — Full Package List
 
-> **Source:** `20261213_041346_AppCatalog.json` (exported 2026-12-13 04:13:46)  
-> **Generated:** 2026-12-13 04:14 UTC  
+> **Source:** `20261214_034009_AppCatalog.json` (exported 2026-12-14 03:40:09)  
+> **Generated:** 2026-12-14 03:40 UTC  
 > **Total:** 1,611 packages · 935 unique products
 
 | # | Publisher | App Name | Branch | Version | Architecture | Auto-Update | Locales |
@@ -777,21 +777,21 @@
 | 769 | Microsoft | Microsoft Visual C++ 2012 Redistributable | Microsoft Visual C++ 2012 Redistributable (x64) | `11.0.61030.0` | x64 | ❌ | en-US |
 | 770 | Microsoft | Microsoft Visual Studio 2010 Tools for Office Runtime | Visual Studio 2010 Tools for Office Runtime (x64) | `10.0.60917.00` | x64 | ❌ | en-US |
 | 771 | Microsoft | Microsoft Visual Studio 2022 Community | Microsoft Visual Studio 2022 Community | `17.14.37930.15` | x64 | ❌ | en-US |
-| 772 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.2) | `17.2.34408.132` | x64 | ❌ | en-US |
-| 773 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.10) | `17.10.36631.13` | x64 | ❌ | en-US |
-| 774 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.12) | `17.12.37502.7` | x64 | ❌ | en-US |
-| 775 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.8) | `17.8.36227.8` | x64 | ❌ | en-US |
-| 776 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.0) | `17.0.33829.163` | x64 | ❌ | en-US |
-| 777 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (Current) | `17.14.37930.15` | x64 | ❌ | en-US |
+| 772 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (Current) | `17.14.37930.15` | x64 | ❌ | en-US |
+| 773 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.2) | `17.2.34408.132` | x64 | ❌ | en-US |
+| 774 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.10) | `17.10.36631.13` | x64 | ❌ | en-US |
+| 775 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.12) | `17.12.37502.7` | x64 | ❌ | en-US |
+| 776 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.8) | `17.8.36227.8` | x64 | ❌ | en-US |
+| 777 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.0) | `17.0.33829.163` | x64 | ❌ | en-US |
 | 778 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.6) | `17.6.35707.66` | x64 | ❌ | en-US |
 | 779 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.4) | `17.4.35026.314` | x64 | ❌ | en-US |
 | 780 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.8) | `17.8.36227.8` | x64 | ❌ | en-US |
 | 781 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.6) | `17.6.35707.66` | x64 | ❌ | en-US |
-| 782 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.4) | `17.4.35026.314` | x64 | ❌ | en-US |
-| 783 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.0) | `17.0.33829.163` | x64 | ❌ | en-US |
-| 784 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.10) | `17.10.36428.16` | x64 | ❌ | en-US |
-| 785 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.12) | `17.12.37502.7` | x64 | ❌ | en-US |
-| 786 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (Current) | `17.14.37930.15` | x64 | ❌ | en-US |
+| 782 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (Current) | `17.14.37930.15` | x64 | ❌ | en-US |
+| 783 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.4) | `17.4.35026.314` | x64 | ❌ | en-US |
+| 784 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.0) | `17.0.33829.163` | x64 | ❌ | en-US |
+| 785 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.10) | `17.10.36428.16` | x64 | ❌ | en-US |
+| 786 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.12) | `17.12.37502.7` | x64 | ❌ | en-US |
 | 787 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.2) | `17.2.34408.132` | x64 | ❌ | en-US |
 | 788 | Microsoft | Microsoft Visual Studio 2026 Professional | Microsoft Visual Studio 2026 Professional (Current) | `18.13.12503.80` | x64 | ❌ | en-US |
 | 789 | Microsoft | Microsoft Visual Studio Code | Visual Studio Code (System Installer) (x64) | `1.150.0` | x64 | ✅ | en-US |
@@ -831,52 +831,52 @@
 | 823 | MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.53.4` | x64 | ❌ | en-US |
 | 824 | MOOS Project Viewer | MOOS Project Viewer | MOOS Project Viewer | `4.4.0` | x86,x64 | ❌ | en-US |
 | 825 | Mozilla | Mozilla Firefox | Firefox (French) (x64) | `162.0` | x64 | ✅ | fr |
-| 826 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `162.0` | x64 | ✅ | cs |
-| 827 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `162.0` | x64 | ✅ | en-GB |
-| 828 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `162.0` | x64 | ✅ | ru |
-| 829 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `162.0` | x64 | ✅ | th |
-| 830 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `162.0` | x64 | ✅ | it |
-| 831 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `162.0` | x64 | ✅ | af |
-| 832 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `162.0` | x64 | ✅ | ar |
-| 833 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `162.0` | x64 | ✅ | ms |
-| 834 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `162.0` | x64 | ✅ | ko |
+| 826 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `162.0` | x64 | ✅ | zh-CN |
+| 827 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `162.0` | x64 | ✅ | tr |
+| 828 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `162.0` | x64 | ✅ | th |
+| 829 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `162.0` | x64 | ✅ | cs |
+| 830 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `162.0` | x64 | ✅ | af |
+| 831 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `162.0` | x64 | ✅ | en-GB |
+| 832 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `162.0` | x64 | ✅ | nb-NO |
+| 833 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `162.0` | x64 | ✅ | uk |
+| 834 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `162.0` | x64 | ✅ | ms |
 | 835 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `162.0` | x64 | ✅ | nl |
 | 836 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `162.0` | x64 | ✅ | nn-NO |
 | 837 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `162.0` | x64 | ✅ | da |
 | 838 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `162.0` | x64 | ✅ | hi-IN |
-| 839 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `162.0` | x64 | ✅ | pl |
-| 840 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `162.0` | x64 | ✅ | zh-TW |
-| 841 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `162.0` | x64 | ✅ | ro |
-| 842 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `162.0` | x64 | ✅ | es-ES |
-| 843 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `162.0` | x64 | ✅ | gl |
-| 844 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `162.0` | x64 | ✅ | uk |
-| 845 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `162.0` | x64 | ✅ | pt-BR |
-| 846 | Mozilla | Mozilla Firefox | Firefox (English US) (x64) | `162.0` | x64 | ✅ | en-US |
-| 847 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `162.0` | x64 | ✅ | kk |
-| 848 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `162.0` | x64 | ✅ | el |
-| 849 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `162.0` | x64 | ✅ | id |
+| 839 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `162.0` | x64 | ✅ | pt-BR |
+| 840 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `162.0` | x64 | ✅ | ar |
+| 841 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `162.0` | x64 | ✅ | es-ES |
+| 842 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `162.0` | x64 | ✅ | gl |
+| 843 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `162.0` | x64 | ✅ | ru |
+| 844 | Mozilla | Mozilla Firefox | Firefox (English US) (x64) | `162.0` | x64 | ✅ | en-US |
+| 845 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `162.0` | x64 | ✅ | kk |
+| 846 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `162.0` | x64 | ✅ | el |
+| 847 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `162.0` | x64 | ✅ | es-MX |
+| 848 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `162.0` | x64 | ✅ | id |
+| 849 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `162.0` | x64 | ✅ | sk |
 | 850 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `162.0` | x64 | ✅ | lv |
-| 851 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `162.0` | x64 | ✅ | es-MX |
-| 852 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `162.0` | x64 | ✅ | ja |
-| 853 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `162.0` | x64 | ✅ | eu |
-| 854 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `162.0` | x64 | ✅ | de |
-| 855 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `162.0` | x64 | ✅ | et |
-| 856 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `162.0` | x64 | ✅ | he |
-| 857 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `162.0` | x64 | ✅ | sk |
+| 851 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `162.0` | x64 | ✅ | pl |
+| 852 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `162.0` | x64 | ✅ | it |
+| 853 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `162.0` | x64 | ✅ | hr |
+| 854 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `162.0` | x64 | ✅ | eu |
+| 855 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `162.0` | x64 | ✅ | ko |
+| 856 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `162.0` | x64 | ✅ | et |
+| 857 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `162.0` | x64 | ✅ | he |
 | 858 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `162.0` | x64 | ✅ | vi |
-| 859 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `162.0` | x64 | ✅ | bg |
-| 860 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `162.0` | x64 | ✅ | sl |
-| 861 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `162.0` | x64 | ✅ | sr |
-| 862 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `162.0` | x64 | ✅ | tr |
+| 859 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `162.0` | x64 | ✅ | fi |
+| 860 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `162.0` | x64 | ✅ | bg |
+| 861 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `162.0` | x64 | ✅ | de |
+| 862 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `162.0` | x64 | ✅ | sr |
 | 863 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `162.0` | x64 | ✅ | sv-SE |
 | 864 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `162.0` | x64 | ✅ | lt |
-| 865 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `162.0` | x64 | ✅ | hu |
-| 866 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `162.0` | x64 | ✅ | nb-NO |
-| 867 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `162.0` | x64 | ✅ | pt-PT |
-| 868 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `162.0` | x64 | ✅ | en-CA |
-| 869 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `162.0` | x64 | ✅ | fi |
-| 870 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `162.0` | x64 | ✅ | hr |
-| 871 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `162.0` | x64 | ✅ | zh-CN |
+| 865 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `162.0` | x64 | ✅ | ro |
+| 866 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `162.0` | x64 | ✅ | pt-PT |
+| 867 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `162.0` | x64 | ✅ | en-CA |
+| 868 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `162.0` | x64 | ✅ | ja |
+| 869 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `162.0` | x64 | ✅ | hu |
+| 870 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `162.0` | x64 | ✅ | sl |
+| 871 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `162.0` | x64 | ✅ | zh-TW |
 | 872 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Portuguese Brazilian) (x64) | `102.15.1` | x64 | ✅ | pt-BR |
 | 873 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Greek) (x64) | `102.15.1` | x64 | ✅ | el |
 | 874 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Lithuanian) (x64) | `102.15.1` | x64 | ✅ | lt |
@@ -1514,13 +1514,13 @@
 | 1506 | Turbo | Turbo Studio | Turbo Studio | `26.12.3.1446` | x86,x64 | ❌ | en-US |
 | 1507 | Turbo.net | Turbo.net Desktop | Turbo.net Desktop | `26.3.11.2687` | x86,x64 | ❌ | en-US |
 | 1508 | typora.io | Typora | Typora (x64) | `1.14.18` | x64 | ❌ | en-US |
-| 1509 | Ultimaker | Ultimaker Cura | Cura (MSI) | `5.14.1` | x64 | ❌ | en-US |
-| 1510 | Ultimaker | Ultimaker Cura | Cura (EXE) | `5.14.1` | x64 | ❌ | en-US |
+| 1509 | Ultimaker | Ultimaker Cura | Cura (EXE) | `5.14.1` | x64 | ❌ | en-US |
+| 1510 | Ultimaker | Ultimaker Cura | Cura (MSI) | `5.14.1` | x64 | ❌ | en-US |
 | 1511 | UltraVNC | UltraVNC | UltraVNC (x64 MSI) | `1.8.3.2` | x64 | ❌ | en-US |
 | 1512 | UltraVNC | UltraVNC | UltraVNC (x64) | `1.8.3.2` | x64 | ❌ | en-US |
 | 1513 | Unity Technologies ApS | Unity Hub | Unity Hub | `3.14.4.0` | x64 | ❌ | en-US |
-| 1514 | VariCAD | VariCAD | VariCAD (German) | `2027.1.04` | x64 | ❌ | de |
-| 1515 | VariCAD | VariCAD | VariCAD (English) | `2027.1.04` | x64 | ❌ | en-US |
+| 1514 | VariCAD | VariCAD | VariCAD (English) | `2027.1.04` | x64 | ❌ | en-US |
+| 1515 | VariCAD | VariCAD | VariCAD (German) | `2027.1.04` | x64 | ❌ | de |
 | 1516 | VariCAD | VariCAD Viewer | VariCAD Viewer (English) | `2027.1.04` | x64 | ❌ | en-US |
 | 1517 | VariCAD | VariCAD Viewer | VariCAD Viewer (German) | `2027.1.04` | x64 | ❌ | de |
 | 1518 | VeraCrypt | VeraCrypt | VeraCrypt (x64) | `1.26.31` | x64 | ❌ | en-US |
