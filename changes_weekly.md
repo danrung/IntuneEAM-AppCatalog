@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261214_034009_AppCatalog.json` (exported 2026-12-14 03:40:09)  
-> **vs:** `20261206_201649_AppCatalog.json` (exported 2026-12-06 20:16:49)  
+> **Comparing:** `20261215_095852_AppCatalog.json` (exported 2026-12-15 09:58:52)  
+> **vs:** `20261208_014703_AppCatalog.json` (exported 2026-12-08 01:47:03)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-14 03:40 UTC
+> **Generated:** 2026-12-15 09:59 UTC
 
 ## Summary
 
@@ -11,7 +11,7 @@
 |--------|------:|
 | ✅ Added | 5 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 197 |
+| 🔄 Updated | 205 |
 | 🧩 Repackaged | 1 |
 
 > 95 further packages got a new package id with no change to the catalog entry or the deployment details.
@@ -26,48 +26,45 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.540` | x64 |
 
-## 🔄 Updated (197 packages)
+## 🔄 Updated (205 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
+| 8x8 Inc. | 8x8 Work | 8x8 Work (x64) | `8.38.5.1` | `8.39.3.1` | Version |
 | alfaview Gmbh | alfaview | alfaview | `9.30.5` | `9.31.3` | Version |
 | ALLPLayer.org | ALLPlayer | ALLPlayer | `9.6` | `10.0` | Version |
 | Amazon | AWS SAM command line interface | AWS SAM command line interface | `1.174.1` | `1.175.0` | Version |
-| Ansgar Becker | HeidiSQL | HeidiSQL | `12.22.0.7382` | `12.23.0.7453` | Version |
 | Articulate | Articulate 360 | Articulate 360 (EXE) | `1.131.39495.0` | `1.132.39598.0` | Version |
 | Atomi Systems, Inc. | Saola Animate | Saola Animate | `4.0.0` | `4.1.0` | Version |
 | Bambu Lab | Bambu Studio | Bambu Studio | `2.9.2.62` | `2.9.2.65` | Version |
 | Bandisoft | BandiView | BandiView | `8.05` | `8.06` | Version |
 | Beanbag, Inc. | RBTools | RBTools | `6.0` | `7.0` | Version |
-| Binary Fortress Software | ClipboardFusion | ClipboardFusion | `6.3` | `6.4.1` | Version |
+| Binary Fortress Software | ClipboardFusion | ClipboardFusion | `6.3` | `6.4.2` | Version |
 | Binary Fortress Software | HashTools | HashTools | `4.8.4` | `4.8.5` | Version |
 | Blender Foundation | Blender | Blender 5.3 (x64) | `5.3.0` | `5.3.1` | Version |
-| Box | Box CLI | Box CLI (x64) | `4.11.0` | `4.11.1` | Version |
 | Box | Box Drive | Box Drive (x64) | `2.55.145` | `2.56.275` | Version |
 | Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.100.62` | `1.101.63` | Version |
 | Cake.com Inc. | Clockify | Clockify | `2.4.4` | `2.4.5` | Version |
-| Cato Networks | Cato Client | Cato Client | `6.12.6.9050` | `6.20.1.9213` | Version |
 | Cisco Systems, Inc. | Cisco Webex Teams | Webex Teams (Localized) (x64) | `46.11.0.36194` | `46.12.0.36362` | Version |
 | Cisco Systems, Inc. | Cisco Webex Teams | Webex Teams (Non Localized) (x64) | `46.11.0.36194` | `46.12.0.36362` | Version |
 | Cisco Systems, Inc. | Duo Desktop | Duo Desktop | `7.23.0.0` | `7.24.0.0` | Version |
 | Cisco Webex LLC | Cisco Webex Meetings | Webex Meetings (Localized) (x64) | `46.11.0.36194` | `46.12.0.36362` | Version |
 | Cisco Webex LLC | Cisco Webex Meetings | Webex Meetings (Non Localized) (x64) | `46.11.0.36194` | `46.12.0.36362` | Version |
-| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9831.25371` | `7.1.9839.32911` | Version |
-| CPUID, Inc | CPU-Z | CPU-Z (x64) | `3.02` | `3.02.1` | Version |
+| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9831.25371` | `7.1.9842.25540` | Version |
 | Creative Force | Creative Force Kelvin | Kelvin | `6.16.0` | `6.16.1` | Version |
+| Daniel Girardeau-Montaut | CloudCompare | CloudCompare (x64) | `2.13.2` | `2.14.0` | Version |
 | Datadog | Datadog Agent | Datadog Agent | `7.86.0` | `7.86.1` | Version |
 | DBeaver Corp | DBeaver Enterprise | DBeaver Enterprise (x64) | `26.2.0.3` | `26.3.0` | Version |
 | DBeaver Corp | DBeaver Lite | DBeaver Lite (x64) | `26.2.0.3` | `26.3.0` | Version |
 | DBeaver Corp | DBeaver Ultimate | DBeaver Ultimate (x64) | `26.2.0.3` | `26.3.0` | Version |
-| Devolutions inc | Devolutions Launcher | Devolutions Launcher (MSI) | `2026.3.19.0` | `2027.1.5.0` | Version |
-| Devolutions inc | Devolutions Remote Desktop Manager | Remote Desktop Manager (x64) | `2026.3.19.0` | `2027.1.5.0` | Version |
+| Devolutions inc | Devolutions Launcher | Devolutions Launcher (MSI) | `2026.3.19.0` | `2027.1.6.0` | Version |
+| Devolutions inc | Devolutions Remote Desktop Manager | Remote Desktop Manager (x64) | `2026.3.19.0` | `2027.1.6.0` | Version |
 | DigiDNA SARL | iMazing | iMazing | `3.6.7.0` | `3.7.1.0` | Version |
 | DiRoots, LDA | DiRoots ProSheets | DiRoots ProSheets | `2.5.1` | `2.6.0` | Version |
 | dnGrep | dnGrep | dnGrep (x64) | `5.0.80.0` | `5.1.15.0` | Version |
 | Draftable | Draftable Desktop | Draftable Desktop (Per Machine) | `26.11.1` | `26.12.0` | Version |
 | Dropbox | Dropbox | Dropbox (x64) (EXE) | `281.4.5455` | `282.4.9012` | Version |
 | Dropbox | Dropbox | Dropbox (x64) (MSI) | `281.4.5455` | `282.4.9012` | Version |
-| Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 9 | `9.5.7` | `9.6.0` | Version |
 | Elgato | Elgato Stream Deck | Elgato Stream Deck | `7.6.1.23033` | `8.0.0.24582` | Version |
 | EnterpriseDB Corporation | pgAdmin 4 | pgAdmin 4 | `9.19` | `9.20` | Version |
 | Evernote | Evernote | Evernote | `11.45.7` | `11.46.6` | Version |
@@ -75,33 +72,38 @@
 | Foxit Software | Foxit PDF Editor 2024 | Foxit PDF Editor 2024 (Multi-Language) | `2024.4.1.27687` | `2024.4.1.27687` | Locales |
 | Foxit Software | Foxit PDF Reader | Foxit PDF Reader (Multi-Language) (x64) (EXE) | `2026.2.2.39862` | `2026.2.2.39862` | Locales |
 | Foxit Software | Foxit PDF Reader | Foxit PDF Reader (Multi-Language) (x64) (MSI) | `2026.2.2.39862` | `2026.2.2.39862` | Locales |
+| FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (EXE) | `3.82.4` | `3.83.1` | Version |
+| FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (MSI) | `3.82.4` | `3.83.1` | Version |
 | General Workings, Inc. | General Workings Streamlabs OBS | Streamlabs OBS | `1.22.5` | `1.22.6` | Version |
 | Genesys | Genesys Cloud | Genesys Cloud (x64) | `2.57.944` | `2.58.945` | Version |
 | GFI Software | Kerio Connect | Kerio Connect | `10.0.9.10320` | `10.1.0.11267` | Version |
 | GitHub, Inc. | GitHub CLI | GitHub CLI (x64) | `2.106.1` | `2.107.0` | Version |
 | Google | Google Chrome Remote Desktop Host | Chrome Remote Desktop Host | `157.0.8103.41` | `159.0.8154.7` | Version |
+| Google | Google Drive | Google Drive | `134.0.1.0` | `135.0.1.0` | Version |
+| Google | Google Drive File Stream | Google Drive File Stream | `134.0.1.0` | `135.0.1.0` | Version |
 | HARMAN International | Adobe AIR | Adobe AIR | `51.4.1.2` | `51.5.1.2` | Version |
-| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.29.0` | `2.11.32.0` | Version |
+| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.30.0` | `2.11.33.0` | Version |
 | Krisp | Krisp | Krisp 3.x | `3.20.5` | `3.20.9` | Version |
 | Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.9.13` | `8.10.11` | Version |
 | LogMeIn | LogMeIn Client | LogMeIn Client | `1.3.5714` | `1.3.5721` | Version |
 | LogMeIn | LogMeIn Host | LogMeIn Host | `4.1.16248` | `4.1.16272` | Version |
-| LucidLink | LucidLink Classic | LucidLink Classic | `2.10.9127` | `2.10.9190` | Version |
+| Mattermost Inc. | Mattermost Desktop | Mattermost Desktop (x64) | `6.4.1` | `6.4.2` | Version |
 | Mendeley Ltd | Mendeley Reference Manager | Mendeley Reference Manager | `2.148.0.341` | `2.154.0` | Version |
 | Microsoft | Microsoft Analysis Services OLE DB Provider | Microsoft Analysis Services OLE DB Provider (x64) | `18.0.368.0` | `18.0.392.0` | Version |
 | Microsoft | Microsoft Azure CLI | Azure CLI (x64) | `2.94.0` | `2.94.1` | Version |
 | Microsoft | Microsoft Azure Connected Machine Agent | Azure Connected Machine Agent | `1.70.03595.3521` | `1.71.03627.3635` | Version |
-| Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `159.0.4402.36` | `160.0.4443.8` | Version |
+| Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `159.0.4402.43` | `160.0.4443.13` | Version |
 | Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `160.0.4435.0` | `161.0.4451.0` | Version |
-| Microsoft | Microsoft OneDrive | OneDrive (x64) | `26.212.1029.0006` | `26.213.1101.0009` | Version |
+| Microsoft | Microsoft On-premises data gateway | On-premises data gateway | `3000.342.5` | `3000.342.6` | Version |
+| Microsoft | Microsoft OneDrive | OneDrive (x64) | `26.213.1101.0009` | `26.218.1108.0006` | Version |
 | Microsoft | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) | `2.160.1151.0` | `2.160.1233.0` | Version |
 | Microsoft | Microsoft SQL Server Management Studio 22 | SQL Server Management Studio 22 | `22.12.1` | `22.13.0` | Version |
-| Microsoft | Microsoft Visual Studio 2022 Community | Microsoft Visual Studio 2022 Community | `17.14.37906.3` | `17.14.37930.15` | Version |
+| Microsoft | Microsoft Visual Studio 2022 Community | Microsoft Visual Studio 2022 Community | `17.14.37906.3` | `17.14.38010.16` | Version |
 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (Current) | `17.14.37906.3` | `17.14.37930.15` | Version |
 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (Current) | `17.14.37906.3` | `17.14.37930.15` | Version |
 | Microsoft | Microsoft Visual Studio 2026 Professional | Microsoft Visual Studio 2026 Professional (Current) | `18.12.12412.261` | `18.13.12503.80` | Version |
 | Microsoft | Microsoft Visual Studio Code | Visual Studio Code (System Installer) (x64) | `1.149.0` | `1.150.0` | Version |
-| Microsoft | Microsoft Visual Studio Team Explorer 2022 | Microsoft Visual Studio Team Explorer 2022 | `17.14.37906.3` | `17.14.37930.15` | Version |
+| Microsoft | Microsoft Visual Studio Team Explorer 2022 | Microsoft Visual Studio Team Explorer 2022 | `17.14.37906.3` | `17.14.38010.16` | Version |
 | Microsoft Corporation | Remote Help | Remote Help (x64) (exe) | `5.2.1210.0` | `5.2.1284.0` | Version |
 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `161.0.1` | `162.0` | Version |
 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `161.0.1` | `162.0` | Version |
@@ -194,39 +196,45 @@
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Thai) (x64) | `115.46.0` | `115.47.0` | Version |
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Ukrainian) (x64) | `115.46.0` | `115.47.0` | Version |
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Vietnamese) (x64) | `115.46.0` | `115.47.0` | Version |
-| NetBird GmbH | NetBird | NetBird | `0.84.1` | `0.85.0` | Version |
+| NetBird GmbH | NetBird | NetBird | `0.84.1` | `0.85.1` | Version |
 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.2.0` | `2.2.2` | Version |
+| NICE Software | Amazon DCV Client | Amazon DCV Client | `26.0.14158.0` | `26.0.15730.0` | Version |
 | Node.js Foundation | Node.js | Node.js 26 LTS (x64) | `26.14.0` | `26.15.0` | Version |
 | NoMachine | NoMachine Enterprise Desktop | NoMachine Enterprise Desktop (x64) | `10.2.3` | `10.3.10` | Version |
 | OpenShot Studios | OpenShot Video Editor | OpenShot Video Editor (x64) | `4.1.1` | `4.3.0` | Version |
 | PaperCut Software Pty Ltd | PaperCut MF | PaperCut MF 25.0 | `25.0.13.76604` | `25.0.14.77097` | Version |
 | PaperCut Software Pty Ltd | PaperCut NG | PaperCut NG 25.0 | `25.0.13.76605` | `25.0.14.77098` | Version |
-| PURSLANE | RustDesk | RustDesk | `1.5.3` | `1.5.5` | Version |
+| PURSLANE | RustDesk | RustDesk | `1.5.4` | `1.5.5` | Version |
+| Rarlab | Rarlab WinRAR | WinRAR (English) (x64) | `7.23` | `7.30` | Version |
+| Rarlab | Rarlab WinRAR | WinRAR (German) (x64) | `7.23` | `7.30` | Version |
+| Raspberry Pi Ltd | Raspberry Pi Imager | Raspberry Pi Imager | `2.0.11.1` | `2.1` | Version |
+| Rocket.Chat Technologies Corp. | Rocket.Chat | Rocket.Chat (x64) | `4.19.5` | `4.20.0` | Version |
 | Salesforce | Salesforce CLI sf v2 | Salesforce CLI sf v2 (x64) | `2.159.7` | `2.161.16` | Version |
 | Shotcut | Shotcut | Shotcut (x64) | `26.9.27` | `26.11.15` | Version |
+| Siber Systems Inc | GoodSync 12 | GoodSync 12 | `12.11.14.4` | `12.12.1.1` | Version |
+| Siber Systems Inc | GoodSync Personal | GoodSync Personal | `12.11.14.4` | `12.12.1.1` | Version |
+| Slido | Slido | Slido | `1.23.3` | `1.24.0` | Version |
 | Smart Projects | IsoBuster | IsoBuster (x64) | `5.8` | `5.9.1` | Version |
-| SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3336.0` | `10.0.3337.0` | Version |
-| SRWare | SRWare Iron | Iron (x64) | `154.0.8100.0` | `159.0.8350.0` | Version |
+| SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3337.0` | `10.0.3338.0` | Version |
 | Stefan Freischlad | Filius | Filius | `2.14.0` | `2.15.0` | Version |
 | TablePlus, Inc | TablePlus | TablePlus | `26.10.2` | `27.5.0` | Version |
+| Tailscale Inc. | Tailscale | Tailscale (x64) | `1.106.4` | `1.106.5` | Version |
 | Talkdesk, Inc. | Talkdesk | Talkdesk | `3.3.0` | `3.3.1` | Version |
 | Tarma Software Research Ltd | Publish or Perish | Publish or Perish | `8.20.5889.9811` | `8.21.5928.9841` | Version |
-| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.84.6.0` | `15.84.8.0` | Version, Branch, Publisher, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
-| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.84.6.0` | `15.84.8.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
+| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.84.7.0` | `15.84.8.0` | Version, Branch, Publisher, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
+| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.84.7.0` | `15.84.8.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
 | TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x86) (exe) | `15.69.5.0` | `15.84.8.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
-| Turbo | Turbo Studio | Turbo Studio | `26.4.4.515` | `26.12.3.1446` | Version |
+| Tidio | Tidio | Tidio | `5.12.0` | `5.13.0` | Version |
 | Ultimaker | Ultimaker Cura | Cura (EXE) | `5.14.0` | `5.14.1` | Version |
 | Ultimaker | Ultimaker Cura | Cura (MSI) | `5.14.0` | `5.14.1` | Version |
 | VariCAD | VariCAD | VariCAD (English) | `2026.2.05` | `2027.1.04` | Version |
 | VariCAD | VariCAD | VariCAD (German) | `2026.2.05` | `2027.1.04` | Version |
 | VariCAD | VariCAD Viewer | VariCAD Viewer (English) | `2026.2.05` | `2027.1.04` | Version |
 | VariCAD | VariCAD Viewer | VariCAD Viewer (German) | `2026.2.05` | `2027.1.04` | Version |
-| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1434` | `9.2.1479` | Version |
-| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1470` | `9.2.1499` | Version |
-| Waterfox | Waterfox | Waterfox (x64) | `6.7.9` | `6.7.10` | Version |
+| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1479` | `9.2.1499` | Version |
+| Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.7.0` | `26.8.0` | Version |
+| XnSoft | XnSoft XnView MP | XnView MP (x64) | `1.12.3.0` | `1.12.4.0` | Version |
 | Zandar Labs SL | Aptakube | Aptakube (x64) | `1.23.1` | `1.23.2` | Version |
-| Zoom Video Communications, Inc. | Zoom VDI Universal Plugin | Zoom VDI Universal Plugin (x64) | `7.0.12.27080` | `7.2.10.27220` | Version |
-| Zotero | Zotero | Zotero (x64) | `10.0.8` | `10.0.10` | Version |
 
 ## 🧩 Repackaged (1 package)
 
@@ -234,5 +242,5 @@ Same branch and version, new package, and the deployment template Intune creates
 
 | Publisher | App | Branch | Version | Changed |
 |-----------|-----|--------|:-------:|---------|
-| Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.7.0` | Uninstall command, Detection rules, MSI product code, Installer size |
+| Visual Paradigm International Ltd | Visual Paradigm Project Viewer | Visual Paradigm Project Viewer | `18.1.0.0` | Install command, Installer file, Installer size |
 
