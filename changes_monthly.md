@@ -1,9 +1,9 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261216_055139_AppCatalog.json` (exported 2026-12-16 05:51:39)  
-> **vs:** `20261115_184518_AppCatalog.json` (exported 2026-11-15 18:45:18)  
+> **Comparing:** `20261216_205927_AppCatalog.json` (exported 2026-12-16 20:59:27)  
+> **vs:** `20261116_055825_AppCatalog.json` (exported 2026-11-16 05:58:25)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-16 05:52 UTC
+> **Generated:** 2026-12-16 21:00 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 16 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 415 |
+| 🔄 Updated | 423 |
 | 🧩 Repackaged | 3 |
 
-> 125 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 122 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (16 packages)
 
@@ -37,7 +37,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.540` | x64 |
 
-## 🔄 Updated (415 packages)
+## 🔄 Updated (423 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -78,6 +78,8 @@
 | Benthic Software | Golden 8 | Golden 8 (x64) | `8.4.0.846` | `8.4.0.849` | Version |
 | Binary Fortress Software | ClipboardFusion | ClipboardFusion | `6.3` | `6.4.2` | Version |
 | Binary Fortress Software | HashTools | HashTools | `4.8.4` | `4.8.5` | Version |
+| Bizagi Limited | Galaxy Modeler | Galaxy Modeler | `13.7.0` | `14.0.0` | Version |
+| Bizagi Limited | Moon Modeler | Moon Modeler | `13.7.5` | `14.0.0` | Version |
 | Blender Foundation | Blender | Blender 5.2 LTS (x64) | `5.2.4` | `5.2.6` | Version, Branch |
 | Box | Box CLI | Box CLI (x64) | `4.10.1` | `4.11.1` | Version |
 | Box | Box Drive | Box Drive (x64) | `2.55.145` | `2.56.275` | Version |
@@ -118,8 +120,8 @@
 | Draftable | Draftable Desktop | Draftable Desktop (Per Machine) | `26.11.0` | `26.12.0` | Version |
 | draw.io | draw.io Desktop | draw.io Desktop | `32.6.10` | `32.8.8` | Version |
 | dRofus | dRofus | dRofus | `2.19.13.0` | `2.19.14.0` | Version |
-| Dropbox | Dropbox | Dropbox (x64) (EXE) | `279.4.5723` | `282.4.9012` | Version |
-| Dropbox | Dropbox | Dropbox (x64) (MSI) | `279.4.5723` | `282.4.9012` | Version |
+| Dropbox | Dropbox | Dropbox (x64) (EXE) | `279.4.5723` | `283.4.6223` | Version |
+| Dropbox | Dropbox | Dropbox (x64) (MSI) | `279.4.5723` | `283.4.6223` | Version |
 | Druva Technologies Pte. Ltd | Druva inSync | Druva inSync | `8.1.6` | `8.2.1` | Version |
 | Eclipse Foundation | Eclipse Temurin JDK with Hotspot 11 (LTS) | Eclipse Temurin JDK with Hotspot 11 (LTS) (x64) | `11.0.33.10` | `11.0.33.101` | Version |
 | Eclipse Foundation | Eclipse Temurin JDK with Hotspot 17 (LTS) | Eclipse Temurin JDK with Hotspot 17 (LTS) (x64) | `17.0.21.9` | `17.0.21.102` | Version |
@@ -155,8 +157,9 @@
 | Google | IAP Desktop | IAP Desktop (x64) | `2.50.1825` | `2.51.1839` | Version |
 | Google LLC | Google Chrome | Google Chrome (x64) (msi) | `157.0.8103.79` | `158.0.8127.108` | Version |
 | GSL Biotech LLC | SnapGene Viewer | SnapGene Viewer | `9.0.0` | `9.0.1` | Version |
-| HARMAN International | Adobe AIR | Adobe AIR | `51.4.1.2` | `51.5.1.2` | Version |
-| HP | HP Client Management Script Library | HP Client Management Script Library | `1.9.0` | `1.9.1` | Version |
+| HARMAN International | Adobe AIR | Adobe AIR | `51.4.1.2` | `51.5.1.3` | Version |
+| HP Development Company, L.P. | HP Client Management Script Library | HP Client Management Script Library (x86) (exe) | `1.9.0` | `1.9.1` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Description |
+| Ideamerit s.r.o. | Luna Modeler | Luna Modeler | `15.0.0` | `16.0.0` | Version |
 | IDM Computer Solutions | UltraFTP | UltraFTP | `25.0.14` | `25.0.18` | Version |
 | Iniciativas Informáticas y de Comunicación | Air Explorer | Air Explorer | `5.11.0.0` | `6.0.0.0` | Version |
 | Inknoe | ClassPoint | ClassPoint (x64) | `2.11.18.0` | `2.11.33.0` | Version |
@@ -207,7 +210,8 @@
 | Microsoft | Microsoft Azure CLI | Azure CLI (x64) | `2.92.0` | `2.94.1` | Version |
 | Microsoft | Microsoft Azure Connected Machine Agent | Azure Connected Machine Agent | `1.70.03595.3521` | `1.71.03627.3635` | Version |
 | Microsoft | Microsoft Azure PowerShell | Azure PowerShell (x64) | `16.5.0.41350` | `17.1.0.41426` | Version |
-| Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `158.0.4370.16` | `160.0.4443.13` | Version |
+| Microsoft | Microsoft Azure Storage Explorer | Azure Storage Explorer (x64) | `1.47.1` | `1.48.0` | Version |
+| Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `158.0.4370.16` | `160.0.4443.21` | Version |
 | Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `159.0.4393.0` | `161.0.4451.0` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Chinese Simplified) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Chinese Traditional) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
@@ -244,20 +248,21 @@
 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (Current) | `17.14.37906.3` | `17.14.38010.16` | Version |
 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (Current) | `17.14.37906.3` | `17.14.38010.16` | Version |
 | Microsoft | Microsoft Visual Studio 2026 Professional | Microsoft Visual Studio 2026 Professional (Current) | `18.12.12405.243` | `18.13.12511.8` | Version |
-| Microsoft | Microsoft Visual Studio Code | Visual Studio Code (System Installer) (x64) | `1.146.0` | `1.151.0` | Version |
 | Microsoft | Microsoft Visual Studio Team Explorer 2022 | Microsoft Visual Studio Team Explorer 2022 | `17.14.37906.3` | `17.14.38010.16` | Version |
 | Microsoft | OpenJDK | OpenJDK 21 (x64) | `21.0.13.0` | `21.0.13.1` | Version |
 | Microsoft | OpenJDK | OpenJDK 25 (x64) | `25.0.5.0` | `25.0.5.1` | Version |
 | Microsoft | OpenJDK 11 | OpenJDK 11 (x64) | `11.0.33.10` | `11.0.33.101` | Version |
 | Microsoft | OpenJDK 17 | OpenJDK 17 (x64) | `17.0.21.0` | `17.0.21.1` | Version |
 | Microsoft | SharePoint Online Management Shell | SharePoint Online Management Shell | `16.0.27814.12015` | `16.0.27911.12000` | Version |
+| Microsoft Corporation | Microsoft Purview Information Protection Client | Microsoft Purview Information Protection Client (x86) (msi) | `3.2.181.0` | `3.2.181.0` | App Name, Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Return codes, Description |
+| Microsoft Corporation | Microsoft Visual Studio Code | Microsoft Visual Studio Code (x64) (exe) | `1.146.0` | `1.151.0` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
 | Microsoft Corporation | PowerShell | PowerShell 7.6 (x64) (msi) | `7.6.6` | `7.6.11.0` | Version, App Name, Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
 | Microsoft Corporation | Remote Help | Remote Help (x64) (exe) | `5.2.1210.0` | `5.2.1284.0` | Version |
 | Mirantis, Inc | Lens Desktop | Lens Desktop | `2026.11.91422` | `2026.11.261430` | Version |
 | monday.com Ltd | monday | monday | `1.0.46.0` | `1.0.47.0` | Version |
-| MongoDB Inc. | MongoDB Compass | MongoDB Compass | `1.53.2` | `1.53.4` | Version |
-| MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.53.2` | `1.53.4` | Version |
-| MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.53.2` | `1.53.4` | Version |
+| MongoDB Inc. | MongoDB Compass | MongoDB Compass | `1.53.2` | `1.54.0` | Version |
+| MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.53.2` | `1.54.0` | Version |
+| MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.53.2` | `1.54.0` | Version |
 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `160.0` | `162.0.1` | Version |
 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `160.0` | `162.0.1` | Version |
 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `160.0` | `162.0.1` | Version |
@@ -356,8 +361,8 @@
 | NEC Platforms, Ltd. | UNIVERGE BLUE CONNECT | UNIVERGE BLUE CONNECT | `2.32.143` | `2.34.121` | Version |
 | NetBird GmbH | NetBird | NetBird | `0.83.0` | `0.85.1` | Version |
 | NETworkManager | NETworkManager | NETworkManager (x64) | `2026.7.7.0` | `2026.11.15.0` | Version, Branch |
-| New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.0.2` | `2.2.2` | Version |
-| Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.3.20261104` | `35.0.5.20261130` | Version |
+| New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.0.2` | `2.3.0` | Version |
+| Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.3.20261104` | `35.0.6.20261215` | Version |
 | NGWIN | PicPick | PicPick | `7.6.2` | `7.7.0` | Version |
 | NICE Software | Amazon DCV Client | Amazon DCV Client | `26.0.14158.0` | `26.0.15730.0` | Version |
 | Node.js Foundation | Node.js | Node.js 26 LTS (x64) | `26.13.1` | `26.15.0` | Version |
@@ -382,6 +387,7 @@
 | PeaZip srl | PeaZip | PeaZip (x64) | `11.3.0` | `11.4.0` | Version |
 | Plex | Plex Media Server | Plex Media Server (x64) | `1.43.5.11079` | `1.43.6.11212` | Version |
 | PolderValley | SelfGuide Recorder | SelfGuide Recorder | `2.203.2.0` | `2.206.0.0` | Version |
+| PrinterLogic | PrinterLogic Printer Installer Client | Printer Installer Client | `25.1.0.1612` | `25.1.0.1778` | Version |
 | Proton AG | Proton VPN | Proton VPN (x64) | `5.1.9` | `5.1.10` | Version |
 | PURSLANE | RustDesk | RustDesk | `1.5.3` | `1.5.5` | Version |
 | QGIS | QGIS LTR | QGIS LTR (x64) | `3.44.15` | `3.44.16` | Version, MSI upgrade code |
@@ -395,7 +401,7 @@
 | Rarlab | Rarlab WinRAR | WinRAR (Russian) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Vietnamese) (x64) | `7.23` | `7.30` | Version |
 | Raspberry Pi Ltd | Raspberry Pi Imager | Raspberry Pi Imager | `2.0.11.1` | `2.1` | Version |
-| RingCentral | RingCentral App | RingCentral App (x64) | `26.4.1012.1904` | `26.4.2012.1977` | Version |
+| RingCentral | RingCentral App | RingCentral App (x64) | `26.4.1012.1904` | `26.4.3012.2035` | Version |
 | Rocket.Chat Technologies Corp. | Rocket.Chat | Rocket.Chat (x64) | `4.19.3` | `4.20.0` | Version |
 | Salesforce | Salesforce CLI sf v2 | Salesforce CLI sf v2 (x64) | `2.158.7` | `2.161.16` | Version |
 | Sejda BV | Sejda PDF Desktop | Sejda PDF Desktop (x64) | `7.9.12` | `7.10.2` | Version |
@@ -441,6 +447,8 @@
 | VariCAD | VariCAD | VariCAD (German) | `2026.2.05` | `2027.1.04` | Version |
 | VariCAD | VariCAD Viewer | VariCAD Viewer (English) | `2026.2.05` | `2027.1.04` | Version |
 | VariCAD | VariCAD Viewer | VariCAD Viewer (German) | `2026.2.05` | `2027.1.04` | Version |
+| VideoLAN | VLC media player | VLC media player (x64) (exe) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
+| VideoLAN | VLC media player | VLC media player (x64) (msi) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Uninstall command, Detection rules, Description |
 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1320` | `9.2.1479` | Version |
 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1342` | `9.2.1523` | Version |
 | Waterfox | Waterfox | Waterfox (x64) | `6.7.8` | `6.7.10` | Version |

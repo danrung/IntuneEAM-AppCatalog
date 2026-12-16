@@ -1,7 +1,7 @@
 # App Catalog Statistics
 
-> **Source:** `20261216_055139_AppCatalog.json` (exported 2026-12-16 05:51:39)  
-> **Generated:** 2026-12-16 05:52 UTC
+> **Source:** `20261216_205927_AppCatalog.json` (exported 2026-12-16 20:59:27)  
+> **Generated:** 2026-12-16 21:00 UTC
 
 ## Summary
 
@@ -10,9 +10,9 @@
 | Total Packages | **1,611** |
 | Unique Apps (Publisher + Name) | 937 |
 | Unique Products (by Product ID) | 935 |
-| Publishers | 499 |
-| Auto-Update Capable | 369 (22.9%) |
-| Not Auto-Update Capable | 1,242 (77.1%) |
+| Publishers | 500 |
+| Auto-Update Capable | 372 (23.1%) |
+| Not Auto-Update Capable | 1,239 (76.9%) |
 | Available Locales | 65 |
 | Multi-Locale Packages | 0 |
 | Packages Without Architecture | 0 |
@@ -22,7 +22,7 @@
 | Rank | Publisher | Packages | Share |
 |-----:|-----------|--------:|------:|
 | 1 | Mozilla | 256 | 15.9% |
-| 2 | Microsoft | 183 | 11.4% |
+| 2 | Microsoft | 181 | 11.2% |
 | 3 | The Document Foundation | 59 | 3.7% |
 | 4 | JetBrains | 50 | 3.1% |
 | 5 | PaperCut Software Pty Ltd | 32 | 2.0% |
