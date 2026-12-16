@@ -56,10 +56,10 @@ Items are table-based HTML with inline styles only, so they render in Outlook's 
 |--------|-------|
 | Total Packages | **1,611** |
 | Unique Products | 935 |
-| Publishers | 498 |
-| Auto-Update Capable | 368 (22.8%) |
+| Publishers | 499 |
+| Auto-Update Capable | 369 (22.9%) |
 | Available Locales | 65 |
-| Last Export | 2026-12-15 09:58:52 |
+| Last Export | 2026-12-16 05:51:39 |
 <!-- CATALOG_STATS_END -->
 
 ## Data Fields

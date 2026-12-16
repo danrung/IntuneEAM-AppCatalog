@@ -606,7 +606,6 @@
   "node-js-foundation-node-js-19": "2025-12-07",
   "node-js-foundation-node-js-20-lts": "2025-12-07",
   "node-js-foundation-node-js-21": "2025-12-07",
-  "node-js-foundation-node-js-22-lts": "2025-12-07",
   "node-js-foundation-node-js-23": "2026-09-29",
   "nomachine": "2025-12-07",
   "nomachine-enterprise-client": "2025-12-07",
@@ -623,6 +622,7 @@
   "ontotext-graphdb-desktop": "2025-12-07",
   "openaudible-org-openaudible": "2025-12-07",
   "opendns-umbrella-roaming-client": "2025-12-07",
+  "openjs-foundation-node-js-22": "2026-12-16",
   "openlens-authors-openlens": "2025-12-07",
   "openshot-studios-openshot-video-editor": "2025-12-07",
   "opensight-software-llc-flashfxp": "2025-12-07",
@@ -7204,6 +7204,24 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.5.17",
+      "4.5.18",
+      1
+     ],
+     [
+      "5.2.5",
+      "5.2.6",
+      1
+     ]
+    ]
    }
   ],
   "boris-eyrich-software-artweaver-free": [
@@ -11356,6 +11374,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "6.16.1",
+      "6.17.0",
+      1
+     ]
+    ]
    }
   ],
   "creative-force-triad": [
@@ -11381,6 +11412,19 @@
      [
       "4.5.0",
       "4.6.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.6.0",
+      "4.8.0",
       1
      ]
     ]
@@ -15186,6 +15230,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "32.8.0",
+      "32.8.8",
+      1
+     ]
+    ]
    }
   ],
   "drofus": [
@@ -18040,6 +18097,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2016.75.060.014",
+      "2016.75.060.016",
+      1
+     ]
+    ]
    }
   ],
   "faststone-soft-capture": [
@@ -18885,6 +18955,19 @@
      [
       "3.82.4",
       "3.83.1",
+      2
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.83.1",
+      "3.84.1",
       2
      ]
     ]
@@ -22785,6 +22868,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.34.121.0",
+      "2.35.27.0",
+      1
+     ]
+    ]
    }
   ],
   "international-geogebra-institute-geogebra-5": [
@@ -26408,6 +26504,19 @@
      [
       "8.9.13",
       "8.10.11",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.10.11",
+      "8.11.11",
       1
      ]
     ]
@@ -31302,6 +31411,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.160.1233.0",
+      "2.161.732.0",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-powershell-core": [
@@ -31378,6 +31500,27 @@
      [
       "7.6.9",
       "7.6.10",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [
+     "App Name",
+     "Branch",
+     "Publisher",
+     "Auto-Update",
+     "Uninstall command",
+     "Detection rules",
+     "Description"
+    ],
+    "removed": 0,
+    "versions": [
+     [
+      "7.6.10",
+      "7.6.11.0",
       1
      ]
     ]
@@ -32410,6 +32553,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "17.14.37930.15",
+      "17.14.38010.16",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-visual-studio-2022-professional": [
@@ -32687,6 +32843,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "17.14.37930.15",
+      "17.14.38010.16",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-visual-studio-2026-professional": [
@@ -32826,6 +32995,19 @@
      [
       "18.12.12412.261",
       "18.13.12503.80",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "18.13.12503.80",
+      "18.13.12511.8",
       1
      ]
     ]
@@ -33483,6 +33665,19 @@
      [
       "1.149.1",
       "1.150.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.150.0",
+      "1.151.0",
       1
      ]
     ]
@@ -35263,6 +35458,19 @@
       "161.0.1",
       "162.0",
       34
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "162.0",
+      "162.0.1",
+      47
      ]
     ]
    }
@@ -37181,47 +37389,6 @@
     ]
    }
   ],
-  "node-js-foundation-node-js-22-lts": [
-   {
-    "added": 0,
-    "date": "2026-04-15",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "22.21.1",
-      "22.22.2",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-07-14",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "22.22.2",
-      "22.23.1",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-17",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "22.23.1",
-      "22.23.5",
-      1
-     ]
-    ]
-   }
-  ],
   "node-js-foundation-node-js-23": [
    {
     "added": 1,
@@ -38163,6 +38330,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.22.3",
+      "3.22.4",
+      1
+     ]
+    ]
    }
   ],
   "oleg-shparber-zeal": [
@@ -38426,6 +38606,28 @@
      [
       "5.3",
       "5.4",
+      1
+     ]
+    ]
+   }
+  ],
+  "openjs-foundation-node-js-22": [
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [
+     "App Name",
+     "Branch",
+     "Publisher",
+     "Uninstall command",
+     "Detection rules",
+     "Description"
+    ],
+    "removed": 0,
+    "versions": [
+     [
+      "22.23.5",
+      "22.24.0",
       1
      ]
     ]
@@ -41199,6 +41401,19 @@
       2
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.23",
+      "7.30",
+      7
+     ]
+    ]
    }
   ],
   "raspberry-pi-ltd-raspberry-pi-imager": [
@@ -42887,6 +43102,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.34.121.0",
+      "2.35.27.0",
+      1
+     ]
+    ]
    }
   ],
   "shotcut": [
@@ -43566,6 +43794,22 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "repack_fields": [
+     "Install command",
+     "Uninstall command",
+     "Detection rules",
+     "MSI product code",
+     "Installer file",
+     "Installer size"
+    ],
+    "repackaged": 1,
+    "versions": []
    }
   ],
   "skymatic-gmbh-cryptomator": [
@@ -44084,6 +44328,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "10.0.3338.0",
+      "10.0.3340.0",
+      1
+     ]
+    ]
    }
   ],
   "smath-llc-smath-studio": [
@@ -44472,6 +44729,19 @@
      [
       "2.5.2",
       "2.5.3",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.5.3",
+      "2.5.4",
       1
      ]
     ]
@@ -45701,6 +45971,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.106.5",
+      "1.106.6",
+      1
+     ]
+    ]
    }
   ],
   "talkdesk-inc-talkdesk": [
@@ -46090,6 +46373,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.9.10",
+      "8.9.11",
+      1
+     ]
+    ]
    }
   ],
   "the-anylogic-company-anylogic-university": [
@@ -46115,6 +46411,19 @@
      [
       "8.9.9",
       "8.9.10",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.9.10",
+      "8.9.11",
       1
      ]
     ]
@@ -48737,6 +49046,19 @@
      [
       "9.2.1479",
       "9.2.1499",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-16",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.2.1499",
+      "9.2.1523",
       1
      ]
     ]
@@ -51536,7 +51858,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261215_095852_AppCatalog.json",
+ "history_through": "20261216_055139_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -51545,9 +51867,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "d665142c48ba9db0d16dda4f289dcaa6eb203286",
-   "hash": "814512df46251a63b41e813d92cb161111c889fe",
-   "lastmod": "2026-12-15"
+   "exact": "01b466aa9877aacaa6691ffc5677588fc0fa2703",
+   "hash": "b3be6849c457a5ce8344b8b55515a4b66cb2bafb",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "7ad778eb550085f9e1eee5fe4606b5da49e6a7db",
@@ -52125,9 +52447,9 @@
    "lastmod": "2026-11-12"
   },
   "https://eam.drung.dev/apps/blender-foundation-blender.html": {
-   "exact": "fd95f12d59f2cab2c58bb9c643b3d268bbedccb1",
-   "hash": "fd95f12d59f2cab2c58bb9c643b3d268bbedccb1",
-   "lastmod": "2026-12-08"
+   "exact": "74fb44cebd30f68ce3e7cf97ec5fe8efba80d505",
+   "hash": "74fb44cebd30f68ce3e7cf97ec5fe8efba80d505",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/blue-jeans-bluejeans-2.html": {
    "exact": "a82a3997058fa441ab0c8ba4efdb066bb58bc70a",
@@ -52445,14 +52767,14 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/creative-force-kelvin.html": {
-   "exact": "145ef11b12bff4087f44f6a5945ebd6e5bf6ef1e",
-   "hash": "145ef11b12bff4087f44f6a5945ebd6e5bf6ef1e",
-   "lastmod": "2026-12-08"
+   "exact": "c153ce17ff945d4606cdc714f527306402cb9b25",
+   "hash": "c153ce17ff945d4606cdc714f527306402cb9b25",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/creative-force-triad.html": {
-   "exact": "8001c4fdbc460b92c3c75a578aafb8a09d02e491",
-   "hash": "8001c4fdbc460b92c3c75a578aafb8a09d02e491",
-   "lastmod": "2026-11-05"
+   "exact": "63c0bd6b9fa0601e53f796299a8f05a4f9131723",
+   "hash": "63c0bd6b9fa0601e53f796299a8f05a4f9131723",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/crestron-electronics-inc-crestron-airmedia-app.html": {
    "exact": "4cfb3859816980ae932b7862780d2263cebb2f3f",
@@ -52640,9 +52962,9 @@
    "lastmod": "2026-12-11"
   },
   "https://eam.drung.dev/apps/draw-io-desktop.html": {
-   "exact": "870d35cf06eabe402bc02f9dec9981284098e54d",
-   "hash": "870d35cf06eabe402bc02f9dec9981284098e54d",
-   "lastmod": "2026-12-04"
+   "exact": "b2f61d6449b141e9c08d74f8537f360ec55dc1ec",
+   "hash": "b2f61d6449b141e9c08d74f8537f360ec55dc1ec",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/drofus.html": {
    "exact": "1d5c8edbaec14f7a11163e3b8d4d12c6110521b2",
@@ -52905,9 +53227,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/factset-research-systems-inc-factset-workstation.html": {
-   "exact": "87b9534979d111ae986e01cbcd2fb0880a6416d7",
-   "hash": "87b9534979d111ae986e01cbcd2fb0880a6416d7",
-   "lastmod": "2026-11-18"
+   "exact": "a6e17c5b27009772b62d2457bb11959f349e86e3",
+   "hash": "a6e17c5b27009772b62d2457bb11959f349e86e3",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/faststone-soft-capture.html": {
    "exact": "2cc063daaedb350a85639e41361af0fcdd9b9f2a",
@@ -53010,9 +53332,9 @@
    "lastmod": "2026-12-03"
   },
   "https://eam.drung.dev/apps/frontapp-inc-front-desktop.html": {
-   "exact": "dc22535607e1e7f94fbfb7b2ea0130234f960bf7",
-   "hash": "dc22535607e1e7f94fbfb7b2ea0130234f960bf7",
-   "lastmod": "2026-12-15"
+   "exact": "81170d9122e1f8f08b610d91f9b630c67531ba97",
+   "hash": "81170d9122e1f8f08b610d91f9b630c67531ba97",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/fujitsu-finland-mpollux-digisign-client.html": {
    "exact": "314e247513162f18864345def30aca85f89043ba",
@@ -53345,9 +53667,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/intermedia-net-inc-intermedia-unite.html": {
-   "exact": "4a1cdea9d987c5ff290a83e2f75771706878b377",
-   "hash": "4a1cdea9d987c5ff290a83e2f75771706878b377",
-   "lastmod": "2026-11-12"
+   "exact": "9acd530508b5e830a44393e4dd1cfa6cd2319e58",
+   "hash": "9acd530508b5e830a44393e4dd1cfa6cd2319e58",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/international-geogebra-institute-geogebra-5.html": {
    "exact": "10b2fc82c26b2842c2e74da96bcd8ee596542547",
@@ -53625,9 +53947,9 @@
    "lastmod": "2026-12-04"
   },
   "https://eam.drung.dev/apps/lark-technologies-pte-ltd-lark-deployment-tool.html": {
-   "exact": "c1c8fd1a6265ed632bbff56081adbf075310edaa",
-   "hash": "c1c8fd1a6265ed632bbff56081adbf075310edaa",
-   "lastmod": "2026-12-10"
+   "exact": "37ecb07be3f939403717d3dacf85e4982c124b42",
+   "hash": "37ecb07be3f939403717d3dacf85e4982c124b42",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/lastpass.html": {
    "exact": "01447811238b6a3095fc5c67adac8c92a3e30f4d",
@@ -54130,14 +54452,14 @@
    "lastmod": "2026-11-19"
   },
   "https://eam.drung.dev/apps/microsoft-power-bi-desktop.html": {
-   "exact": "d765a3a574eb765bb6a11b5c0e88d4d55e5f1c69",
-   "hash": "d765a3a574eb765bb6a11b5c0e88d4d55e5f1c69",
-   "lastmod": "2026-12-10"
+   "exact": "64f7a814205ae7a35e567dcdf984a349928fbad3",
+   "hash": "64f7a814205ae7a35e567dcdf984a349928fbad3",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/microsoft-powershell-core.html": {
-   "exact": "5c2264c7e455554ac879e3030b30d0f62f8b50ab",
-   "hash": "5c2264c7e455554ac879e3030b30d0f62f8b50ab",
-   "lastmod": "2026-11-17"
+   "exact": "62f2e31969b42967ee249b6c4b9f5163046e9f70",
+   "hash": "62f2e31969b42967ee249b6c4b9f5163046e9f70",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/microsoft-powertoys.html": {
    "exact": "925a5bfa12973e2ac10278ff2307067886c056db",
@@ -54270,24 +54592,24 @@
    "lastmod": "2026-12-15"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2022-enterprise.html": {
-   "exact": "31e7ab291ad08cbb270a635a4abd0554753e650e",
-   "hash": "31e7ab291ad08cbb270a635a4abd0554753e650e",
-   "lastmod": "2026-12-10"
+   "exact": "a844b4aeba13567f48ca1bcb97491ab2908903e4",
+   "hash": "a844b4aeba13567f48ca1bcb97491ab2908903e4",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2022-professional.html": {
-   "exact": "5281bab00efe2b48c1cf311fd406bb6b3e4fd41d",
-   "hash": "5281bab00efe2b48c1cf311fd406bb6b3e4fd41d",
-   "lastmod": "2026-12-10"
+   "exact": "f652b2aca661660be0e5d8ac3aab7b95649e7b23",
+   "hash": "f652b2aca661660be0e5d8ac3aab7b95649e7b23",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2026-professional.html": {
-   "exact": "dd7241c7dc9de48a3b7c271c6c1a1be5ad2087c4",
-   "hash": "dd7241c7dc9de48a3b7c271c6c1a1be5ad2087c4",
-   "lastmod": "2026-12-10"
+   "exact": "57548984c9f47608e7ce0fd2d58ac1569aeac17f",
+   "hash": "57548984c9f47608e7ce0fd2d58ac1569aeac17f",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-code.html": {
-   "exact": "2e519ac271fd4fd2bc3a44bfb4b38cfb3ab1072a",
-   "hash": "2e519ac271fd4fd2bc3a44bfb4b38cfb3ab1072a",
-   "lastmod": "2026-12-10"
+   "exact": "7732e4bfac188dde4104cfd1e2b6ac7778e84ba9",
+   "hash": "7732e4bfac188dde4104cfd1e2b6ac7778e84ba9",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-team-explorer-2022.html": {
    "exact": "7558d66f7d32df98618ac7d6e5eb9f5bd31dffcc",
@@ -54410,9 +54732,9 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "48d6eed7c98d73ac80402abd18063be9c180cbd3",
-   "hash": "48d6eed7c98d73ac80402abd18063be9c180cbd3",
-   "lastmod": "2026-12-09"
+   "exact": "7baae58425c7aeb5b2cd597bc373f0597f5d9a6b",
+   "hash": "7baae58425c7aeb5b2cd597bc373f0597f5d9a6b",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
    "exact": "4012f079a1656f2d1b6a390fe3c4b39de0248bbf",
@@ -54545,49 +54867,44 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/node-js-foundation-node-js-15.html": {
-   "exact": "955a5d0bc59e839285b36e80afd677b60956daba",
-   "hash": "955a5d0bc59e839285b36e80afd677b60956daba",
-   "lastmod": "2026-11-05"
+   "exact": "ac773c164d8a819c74d6fba59340df603af10f94",
+   "hash": "ac773c164d8a819c74d6fba59340df603af10f94",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/node-js-foundation-node-js-17.html": {
-   "exact": "79b26d980ea1be8006fd3f60891d4ac7f155f29d",
-   "hash": "79b26d980ea1be8006fd3f60891d4ac7f155f29d",
-   "lastmod": "2026-11-05"
+   "exact": "2ed50640b5dccb0fad408a1627a9a000ea543b4b",
+   "hash": "2ed50640b5dccb0fad408a1627a9a000ea543b4b",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/node-js-foundation-node-js-18-lts.html": {
-   "exact": "bf2df1b10b6c4312336d89221f7a31381ded621e",
-   "hash": "bf2df1b10b6c4312336d89221f7a31381ded621e",
-   "lastmod": "2026-11-05"
+   "exact": "c1d72a65b580cd4347de825ee8b7b302204306e7",
+   "hash": "c1d72a65b580cd4347de825ee8b7b302204306e7",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/node-js-foundation-node-js-19.html": {
-   "exact": "c975ac6e4c0b26ab72ff2ac5f3451b22ba0d1057",
-   "hash": "c975ac6e4c0b26ab72ff2ac5f3451b22ba0d1057",
-   "lastmod": "2026-11-05"
+   "exact": "370ac9ad4c83fdf6db394ba46b9fc3606a23f4b2",
+   "hash": "370ac9ad4c83fdf6db394ba46b9fc3606a23f4b2",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/node-js-foundation-node-js-20-lts.html": {
-   "exact": "9480b6a5f37f942b737ee943667a1cb89cf0c352",
-   "hash": "9480b6a5f37f942b737ee943667a1cb89cf0c352",
-   "lastmod": "2026-11-05"
+   "exact": "0fe40897862e00789daa21b8fe544f22c1947741",
+   "hash": "0fe40897862e00789daa21b8fe544f22c1947741",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/node-js-foundation-node-js-21.html": {
-   "exact": "5183b573d8903f8f2a5b2695e47653336e2a4230",
-   "hash": "5183b573d8903f8f2a5b2695e47653336e2a4230",
-   "lastmod": "2026-11-05"
-  },
-  "https://eam.drung.dev/apps/node-js-foundation-node-js-22-lts.html": {
-   "exact": "1c59e2e75d3677a8507a9465cbf002c5efa0f539",
-   "hash": "1c59e2e75d3677a8507a9465cbf002c5efa0f539",
-   "lastmod": "2026-11-17"
+   "exact": "291c38365ef83358b4f380e9aa7192f749dfebe9",
+   "hash": "291c38365ef83358b4f380e9aa7192f749dfebe9",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/node-js-foundation-node-js-23.html": {
-   "exact": "67af7a0d929985cfb8c530e42f28d823121d0eb5",
-   "hash": "67af7a0d929985cfb8c530e42f28d823121d0eb5",
-   "lastmod": "2026-11-05"
+   "exact": "bb7d26ebb0d6b8bf6b5a0c6913c48b0fee7098fc",
+   "hash": "bb7d26ebb0d6b8bf6b5a0c6913c48b0fee7098fc",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/node-js-foundation-node-js.html": {
-   "exact": "79cf3044cc26903347951d079cb444d8015f37b4",
-   "hash": "79cf3044cc26903347951d079cb444d8015f37b4",
-   "lastmod": "2026-12-10"
+   "exact": "9d5280334c8cb2c306da57e7fbeee33bf8204ce5",
+   "hash": "9d5280334c8cb2c306da57e7fbeee33bf8204ce5",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/nomachine-enterprise-client.html": {
    "exact": "93c4cafcf03555e8cc80245426e64630ea0fbf39",
@@ -54640,9 +54957,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/ocenaudio.html": {
-   "exact": "bf430ae79e1c819da257d0a3bf9417812bcc7ab0",
-   "hash": "bf430ae79e1c819da257d0a3bf9417812bcc7ab0",
-   "lastmod": "2026-11-25"
+   "exact": "fbb825c751e4355a6bd2bf80e0d8dcb65d583399",
+   "hash": "fbb825c751e4355a6bd2bf80e0d8dcb65d583399",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/oleg-shparber-zeal.html": {
    "exact": "456e0ed0389286afa6afe29beae8f2bd274600c4",
@@ -54663,6 +54980,11 @@
    "exact": "88b0abc6040d703e384f896a0a3b1cf7bca9acde",
    "hash": "88b0abc6040d703e384f896a0a3b1cf7bca9acde",
    "lastmod": "2026-11-05"
+  },
+  "https://eam.drung.dev/apps/openjs-foundation-node-js-22.html": {
+   "exact": "428d538e62cddddbf1de20f4423241f0494aa894",
+   "hash": "428d538e62cddddbf1de20f4423241f0494aa894",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/openlens-authors-openlens.html": {
    "exact": "4e002ff0e0e918c057a2f5d5cac7db232203cdc8",
@@ -54990,9 +55312,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "25991466061742466b04b53cbc9a0c0f1cae3932",
-   "hash": "f219c08d82c111c584b676dd089fbab3da73f4b0",
-   "lastmod": "2026-12-15"
+   "exact": "ac023a13f65c2cd61cbf10068c89a410e2563563",
+   "hash": "a3d976cee6b81d7367303fb92948a9160a90685e",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -55020,9 +55342,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/rarlab-winrar.html": {
-   "exact": "86cf67afe7dddec2cf1d479f77861fcc0eb5814f",
-   "hash": "86cf67afe7dddec2cf1d479f77861fcc0eb5814f",
-   "lastmod": "2026-12-15"
+   "exact": "ee5cac43f058d921ee1a6031011341f347dd7ccb",
+   "hash": "ee5cac43f058d921ee1a6031011341f347dd7ccb",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/raspberry-pi-ltd-raspberry-pi-imager.html": {
    "exact": "b8e786d9dbf6d5997b7c96d036568843be1403e4",
@@ -55235,9 +55557,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/serverdata-net-inc-elevate-uc.html": {
-   "exact": "7d909ad591544986d4a6b9f939025b508de976ad",
-   "hash": "7d909ad591544986d4a6b9f939025b508de976ad",
-   "lastmod": "2026-11-12"
+   "exact": "007f4fce44667972a7dd7072890c6e15ed4773f1",
+   "hash": "007f4fce44667972a7dd7072890c6e15ed4773f1",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/shotcut.html": {
    "exact": "a6aa6e21fd48fb286771855a6ab5ba8f9dda78ff",
@@ -55275,9 +55597,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/simon-tatham-putty-cac.html": {
-   "exact": "9ca7dc73265319ff0dfc224cc0d8a94a875dc744",
-   "hash": "9ca7dc73265319ff0dfc224cc0d8a94a875dc744",
-   "lastmod": "2026-11-05"
+   "exact": "a2aa96e75292ead124aab472d6244a3609681e91",
+   "hash": "a2aa96e75292ead124aab472d6244a3609681e91",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/simon-tatham-putty.html": {
    "exact": "8c0584af4ab2ab91ab3db339cba21c537f6ea1bd",
@@ -55315,9 +55637,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/smartsoft-ltd-smartftp-client.html": {
-   "exact": "4da6ad588f81a10ac51b7ba96cdf17aa109fa65c",
-   "hash": "4da6ad588f81a10ac51b7ba96cdf17aa109fa65c",
-   "lastmod": "2026-12-15"
+   "exact": "0c4d767981638a9a38d13a521c4ca05ed78eb565",
+   "hash": "0c4d767981638a9a38d13a521c4ca05ed78eb565",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/smath-llc-smath-studio.html": {
    "exact": "e5ef1a587312791d5812ba25eb63419db635139a",
@@ -55355,9 +55677,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/softfever-orcaslicer.html": {
-   "exact": "c3b0fa0d0f7372e44e0810f9cc424fe6051713c8",
-   "hash": "c3b0fa0d0f7372e44e0810f9cc424fe6051713c8",
-   "lastmod": "2026-12-02"
+   "exact": "ce40076cbe603e10304b6072b880892f0c22f4eb",
+   "hash": "ce40076cbe603e10304b6072b880892f0c22f4eb",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/softland-dopdf.html": {
    "exact": "8ebfa7402dad7eb0fe1b0ab4eb87d7653d157471",
@@ -55520,9 +55842,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/tailscale-inc-tailscale.html": {
-   "exact": "ac30bf781a49905d75f44d1fabbd45bb9e74cd9a",
-   "hash": "ac30bf781a49905d75f44d1fabbd45bb9e74cd9a",
-   "lastmod": "2026-12-15"
+   "exact": "c6bcc3d3926d46510074e885768e5f55f557051c",
+   "hash": "c6bcc3d3926d46510074e885768e5f55f557051c",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/talkdesk-inc-talkdesk.html": {
    "exact": "89cf37915ed63a07005f9e5a4aee792a6194f382",
@@ -55645,14 +55967,14 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/the-anylogic-company-anylogic-professional.html": {
-   "exact": "8a84da5fd196dee7b93bb0e21170c2c29c81fd95",
-   "hash": "8a84da5fd196dee7b93bb0e21170c2c29c81fd95",
-   "lastmod": "2026-11-05"
+   "exact": "85187da49f1ec2925cc532687fd7e81a42a3e7fe",
+   "hash": "85187da49f1ec2925cc532687fd7e81a42a3e7fe",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/the-anylogic-company-anylogic-university.html": {
-   "exact": "d8f6d0142e55295acda6ecb575685c03119d4b21",
-   "hash": "d8f6d0142e55295acda6ecb575685c03119d4b21",
-   "lastmod": "2026-11-05"
+   "exact": "2e4108154fdec0f60c634592b0e6a2060203c990",
+   "hash": "2e4108154fdec0f60c634592b0e6a2060203c990",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/the-document-foundation-libreoffice-24-help-pack.html": {
    "exact": "8fee76d1d8c6ff75c3beec500fd58ee6bfe4786c",
@@ -55880,9 +56202,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/vim-developers-vim.html": {
-   "exact": "278dd82c9cc1f2e467c6799c831deb6075d4ede2",
-   "hash": "278dd82c9cc1f2e467c6799c831deb6075d4ede2",
-   "lastmod": "2026-12-10"
+   "exact": "dd68fd4c42f61eaeb1d54524afe4f49d7cec1c4e",
+   "hash": "dd68fd4c42f61eaeb1d54524afe4f49d7cec1c4e",
+   "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/visual-paradigm-international-ltd-visual-paradigm-project-viewer.html": {
    "exact": "60f3f86f009f641d5847e402998bfaf05fab82cd",
