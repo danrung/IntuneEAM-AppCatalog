@@ -120,7 +120,7 @@
   "boris-eyrich-software-artweaver-free": "2025-12-07",
   "botkind-inc-allway-sync": "2025-12-07",
   "box-cli": "2025-12-07",
-  "box-drive": "2025-12-07",
+  "box-inc-box-drive": "2026-12-17",
   "box-tools": "2026-06-19",
   "brady-corporation-brady-workstation": "2025-12-07",
   "brave-software-inc-brave-browser": "2026-05-21",
@@ -314,7 +314,7 @@
   "github-inc-github-cli": "2025-12-07",
   "glavsoft-llc-remote-ripple": "2025-12-07",
   "glueckkanja-gab-ag-konnekt": "2025-12-07",
-  "gn-audio-as-jabra-direct": "2025-12-07",
+  "gn-audio-a-s-jabra-direct": "2026-12-17",
   "google-ads-editor": "2025-12-07",
   "google-backup-and-sync": "2025-12-07",
   "google-chrome-remote-desktop-host": "2025-12-07",
@@ -487,16 +487,18 @@
   "microsoft-azure-storage-explorer": "2025-12-07",
   "microsoft-bot-framework-composer": "2025-12-07",
   "microsoft-bot-framework-emulator": "2025-12-07",
+  "microsoft-corporation-microsoft-edge-webview2-runtime": "2026-12-17",
+  "microsoft-corporation-microsoft-onedrive": "2026-12-17",
+  "microsoft-corporation-microsoft-power-bi-desktop": "2026-12-17",
   "microsoft-corporation-microsoft-purview-information-protection-client": "2026-12-16",
   "microsoft-corporation-microsoft-visual-c-2015-2022-redistributable": "2025-12-07",
   "microsoft-corporation-microsoft-visual-studio-code": "2026-12-16",
   "microsoft-corporation-remote-help": "2025-12-07",
   "microsoft-defender-for-endpoint-plug-in-for-wsl": "2025-12-07",
   "microsoft-deployment-toolkit-8456": "2025-12-07",
+  "microsoft-edge": "2026-12-17",
   "microsoft-edge-beta": "2025-12-07",
   "microsoft-edge-dev": "2026-05-20",
-  "microsoft-edge-for-business": "2026-05-19",
-  "microsoft-edge-webview2-runtime": "2026-07-15",
   "microsoft-enterprise-mode-site-list-manager": "2025-12-07",
   "microsoft-fuzzy-lookup-add-in-for-excel": "2025-12-07",
   "microsoft-hanword-hwp-document-converter-for-microsoft-word-2016": "2025-12-07",
@@ -512,13 +514,11 @@
   "microsoft-odbc-driver-18-for-sql-server": "2026-06-19",
   "microsoft-ole-db-driver-18-for-sql-server": "2025-12-07",
   "microsoft-on-premises-data-gateway": "2025-12-07",
-  "microsoft-onedrive": "2026-06-19",
   "microsoft-onenote": "2025-12-07",
   "microsoft-openjdk": "2025-12-07",
   "microsoft-openjdk-11": "2025-12-07",
   "microsoft-openjdk-16": "2025-12-07",
   "microsoft-openjdk-17": "2025-12-07",
-  "microsoft-power-bi-desktop": "2025-12-07",
   "microsoft-powershell-core": "2025-12-07",
   "microsoft-powertoys": "2025-12-07",
   "microsoft-remote-desktop-webrtc-redirector": "2025-12-07",
@@ -2919,6 +2919,19 @@
      [
       "1.2.835.0",
       "1.2.896.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.2.896.0",
+      "1.2.936.0",
       1
      ]
     ]
@@ -7302,6 +7315,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.1.7.4304",
+      "8.1.8.4479",
+      1
+     ]
+    ]
    }
   ],
   "box-cli": [
@@ -7436,110 +7462,21 @@
     ]
    }
   ],
-  "box-drive": [
+  "box-inc-box-drive": [
    {
     "added": 0,
-    "date": "2026-04-15",
-    "fields": [],
+    "date": "2026-12-17",
+    "fields": [
+     "Branch",
+     "Publisher",
+     "Auto-Update",
+     "Install command",
+     "Uninstall command",
+     "Detection rules",
+     "Description"
+    ],
     "removed": 0,
-    "versions": [
-     [
-      "2.48.250",
-      "2.49.257",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-05-15",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.49.257",
-      "2.51.234",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-07-14",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.51.234",
-      "2.52.315",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-13",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.52.315",
-      "2.53.223",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-24",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.53.223",
-      "2.54.169",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-15",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.54.169",
-      "2.55.140",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-24",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.55.140",
-      "2.55.145",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-12-09",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.55.145",
-      "2.56.275",
-      1
-     ]
-    ]
+    "versions": []
    }
   ],
   "box-tools": [
@@ -11413,6 +11350,18 @@
       1
      ]
     ]
+   },
+   {
+    "added": 1,
+    "branches_added": [
+     "Kelvin (EXE)"
+    ],
+    "date": "2026-12-17",
+    "fields": [
+     "Branch"
+    ],
+    "removed": 0,
+    "versions": []
    }
   ],
   "creative-force-triad": [
@@ -11454,6 +11403,20 @@
       1
      ]
     ]
+   },
+   {
+    "added": 1,
+    "branches_added": [
+     "Triad (MSI)"
+    ],
+    "date": "2026-12-17",
+    "fields": [
+     "Branch",
+     "Install command",
+     "Uninstall command"
+    ],
+    "removed": 0,
+    "versions": []
    }
   ],
   "crestron-electronics-inc-crestron-airmedia-app": [
@@ -12035,6 +11998,19 @@
      [
       "7.86.0",
       "7.86.1",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.86.1",
+      "7.86.2",
       1
      ]
     ]
@@ -20190,83 +20166,21 @@
     ]
    }
   ],
-  "gn-audio-as-jabra-direct": [
+  "gn-audio-a-s-jabra-direct": [
    {
     "added": 0,
-    "date": "2026-04-15",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "6.26.32801",
-      "6.27.03702",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "archs_removed": [
-     "x86"
-    ],
-    "date": "2026-05-28",
+    "date": "2026-12-17",
     "fields": [
-     "Architecture"
+     "Branch",
+     "Publisher",
+     "Auto-Update",
+     "Installer type",
+     "Uninstall command",
+     "Detection rules",
+     "Description"
     ],
     "removed": 0,
     "versions": []
-   },
-   {
-    "added": 0,
-    "date": "2026-08-25",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "6.27.03702",
-      "8.2.23201",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-01",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "8.2.23201",
-      "8.3.26701",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-05",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "8.3.26701",
-      "8.4.30601",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-26",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "8.4.30601",
-      "8.5.32302",
-      1
-     ]
-    ]
    }
   ],
   "google-ads-editor": [
@@ -27391,6 +27305,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "6.4.2",
+      "6.4.3",
+      1
+     ]
+    ]
    }
   ],
   "maxima-software-pty-ltd-maxcut": [
@@ -28522,6 +28449,118 @@
     ]
    }
   ],
+  "microsoft-corporation-microsoft-edge-webview2-runtime": [
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [
+     "Branch",
+     "Publisher",
+     "Auto-Update",
+     "Installer type",
+     "Uninstall command",
+     "Detection rules",
+     "Return codes",
+     "Description"
+    ],
+    "removed": 0,
+    "versions": [
+     [
+      "152.0.4191.66",
+      "159.0.4402.55",
+      1
+     ]
+    ]
+   }
+  ],
+  "microsoft-corporation-microsoft-onedrive": [
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [
+     "Branch",
+     "Publisher",
+     "Auto-Update",
+     "Installer type",
+     "Uninstall command",
+     "Detection rules",
+     "Return codes",
+     "Description"
+    ],
+    "removed": 0,
+    "versions": []
+   }
+  ],
+  "microsoft-corporation-microsoft-power-bi-desktop": [
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [
+     "Branch",
+     "Publisher",
+     "Auto-Update",
+     "Locales",
+     "Install command",
+     "Uninstall command",
+     "Detection rules",
+     "MSI product code",
+     "MSI upgrade code",
+     "Return codes",
+     "Installer file",
+     "Installer size",
+     "Description"
+    ],
+    "locales_added": [
+     "bg-BG",
+     "ca-ES",
+     "cs-CZ",
+     "da-DK",
+     "de-DE",
+     "el-GR",
+     "en-US",
+     "es-ES",
+     "et-EE",
+     "eu-ES",
+     "fi-FI",
+     "fr-FR",
+     "gl-ES",
+     "hi-IN",
+     "hr-HR",
+     "hu-HU",
+     "id-ID",
+     "it-IT",
+     "ja-JP",
+     "kk-KZ",
+     "ko-KR",
+     "lt-LT",
+     "lv-LV",
+     "ms-MY",
+     "nb-NO",
+     "nl-NL",
+     "pl-PL",
+     "pt-BR",
+     "pt-PT",
+     "ro-RO",
+     "ru-RU",
+     "sk-SK",
+     "sl-SI",
+     "sr-Cyrl-RS",
+     "sr-Latn-RS",
+     "sv-SE",
+     "th-TH",
+     "tr-TR",
+     "uk-UA",
+     "vi-VN",
+     "zh-CN",
+     "zh-TW"
+    ],
+    "locales_removed": [
+     "mul"
+    ],
+    "removed": 0,
+    "versions": []
+   }
+  ],
   "microsoft-corporation-microsoft-purview-information-protection-client": [
    {
     "added": 0,
@@ -28764,6 +28803,26 @@
      [
       "2.26.921.1",
       "2.26.1102.1",
+      1
+     ]
+    ]
+   }
+  ],
+  "microsoft-edge": [
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [
+     "App Name",
+     "Branch",
+     "Uninstall command",
+     "Description"
+    ],
+    "removed": 0,
+    "versions": [
+     [
+      "149.0.4022.96",
+      "159.0.4402.55",
       1
      ]
     ]
@@ -30007,92 +30066,16 @@
       1
      ]
     ]
-   }
-  ],
-  "microsoft-edge-for-business": [
-   {
-    "added": 1,
-    "branches_added": [
-     "Microsoft Edge for Business (x64)"
-    ],
-    "date": "2026-05-19",
-    "fields": [],
-    "removed": 0,
-    "versions": []
    },
    {
     "added": 0,
-    "date": "2026-06-20",
+    "date": "2026-12-17",
     "fields": [],
     "removed": 0,
     "versions": [
      [
-      "148.0.3967.54",
-      "149.0.4022.69",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-06-28",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "149.0.4022.69",
-      "149.0.4022.96",
-      1
-     ]
-    ]
-   }
-  ],
-  "microsoft-edge-webview2-runtime": [
-   {
-    "added": 1,
-    "branches_added": [
-     "Microsoft Edge WebView2 Runtime (x64)"
-    ],
-    "date": "2026-07-15",
-    "fields": [],
-    "removed": 0,
-    "versions": []
-   },
-   {
-    "added": 0,
-    "date": "2026-08-22",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "150.0.4078.65",
-      "151.0.4129.93",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-27",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "151.0.4129.93",
-      "151.0.4129.107",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-16",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "151.0.4129.107",
-      "152.0.4191.66",
+      "161.0.4451.0",
+      "161.0.4465.0",
       1
      ]
     ]
@@ -30716,343 +30699,6 @@
     ]
    }
   ],
-  "microsoft-onedrive": [
-   {
-    "added": 1,
-    "branches_added": [
-     "OneDrive (x64)"
-    ],
-    "date": "2026-06-19",
-    "fields": [],
-    "removed": 0,
-    "versions": []
-   },
-   {
-    "added": 0,
-    "date": "2026-06-22",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.095.0519.0003",
-      "26.098.0524.0004",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-06-30",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.098.0524.0004",
-      "26.106.0603.0003",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-07-06",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.106.0603.0003",
-      "26.108.0607.0002",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-07-11",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.108.0607.0002",
-      "26.113.0614.0004",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-07-27",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.113.0614.0004",
-      "26.123.0628.0001",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-04",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.123.0628.0001",
-      "26.129.0706.0003",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-07",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.129.0706.0003",
-      "26.129.0706.0004",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-11",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.129.0706.0004",
-      "26.134.0713.0007",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-18",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.134.0713.0007",
-      "26.139.0720.0007",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-25",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.139.0720.0007",
-      "26.145.0728.0011",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-31",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.145.0728.0011",
-      "26.150.0804.0011",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-05",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.150.0804.0011",
-      "26.153.0809.0004",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-14",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.153.0809.0004",
-      "26.158.0816.0003",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-21",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.158.0816.0003",
-      "26.163.0823.0004",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-28",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.163.0823.0004",
-      "26.168.0830.0006",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-03",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.168.0830.0006",
-      "26.173.0906.0008",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-12",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.173.0906.0008",
-      "26.178.0913.0007",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-19",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.178.0913.0007",
-      "26.183.0920.0005",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-27",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.183.0920.0005",
-      "26.189.0928.0009",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-03",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.189.0928.0009",
-      "26.195.1006.0007",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-09",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.195.1006.0007",
-      "26.198.1011.0006",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-16",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.198.1011.0006",
-      "26.204.1019.0009",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-23",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.204.1019.0009",
-      "26.212.1029.0006",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-12-08",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.212.1029.0006",
-      "26.213.1101.0009",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-12-15",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "26.213.1101.0009",
-      "26.218.1108.0006",
-      1
-     ]
-    ]
-   }
-  ],
   "microsoft-openjdk": [
    {
     "added": 0,
@@ -31313,217 +30959,6 @@
      [
       "17.0.21.0",
       "17.0.21.1",
-      1
-     ]
-    ]
-   }
-  ],
-  "microsoft-power-bi-desktop": [
-   {
-    "added": 0,
-    "date": "2026-04-15",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.149.1252.0",
-      "2.152.1279.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-04-21",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.152.1279.0",
-      "2.153.910.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-05-06",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.153.910.0",
-      "2.153.1206.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-05-21",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.153.1206.0",
-      "2.154.956.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-06-24",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.154.956.0",
-      "2.155.332.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-07-23",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.155.332.0",
-      "2.156.951.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-21",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.156.951.0",
-      "2.157.879.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-04",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.157.879.0",
-      "2.157.1354.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-30",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.157.1354.0",
-      "2.158.1177.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-08",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.158.1177.0",
-      "2.158.1304.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-10-17",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.158.1304.0",
-      "2.159.883.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-03",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.159.883.0",
-      "2.159.1231.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-24",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.159.1231.0",
-      "2.160.1151.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-12-04",
-    "fields": [],
-    "removed": 0,
-    "repack_fields": [
-     "Uninstall command",
-     "Detection rules",
-     "MSI product code",
-     "Installer size"
-    ],
-    "repackaged": 1,
-    "versions": []
-   },
-   {
-    "added": 0,
-    "date": "2026-12-10",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.160.1151.0",
-      "2.160.1233.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-12-16",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "2.160.1233.0",
-      "2.161.732.0",
       1
      ]
     ]
@@ -32019,6 +31454,19 @@
      [
       "22.12.1",
       "22.13.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "22.13.0",
+      "22.13.2",
       1
      ]
     ]
@@ -40440,6 +39888,16 @@
       1
      ]
     ]
+   },
+   {
+    "added": 1,
+    "branches_added": [
+     "QNAP Qsync (x64)"
+    ],
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": []
    }
   ],
   "r-core-team-r-for-windows": [
@@ -40869,6 +40327,19 @@
       "7.23",
       "7.30",
       7
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.23",
+      "7.30",
+      2
      ]
     ]
    }
@@ -41980,6 +41451,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.161.16",
+      "2.162.7",
+      1
+     ]
+    ]
    }
   ],
   "sandisk-corporation-sandisk-dashboard": [
@@ -42161,6 +41645,21 @@
      [
       "5.2.7.32913",
       "5.2.8.33052",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [
+     "Branch"
+    ],
+    "removed": 0,
+    "versions": [
+     [
+      "4.4.0.25886",
+      "4.4.7.28397",
       1
      ]
     ]
@@ -46708,6 +46207,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.33.1.841",
+      "1.34.1.871",
+      1
+     ]
+    ]
    }
   ],
   "turbo-net-desktop": [
@@ -47386,6 +46898,19 @@
      [
       "26.4.1290",
       "26.12.1292",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "26.12.1292",
+      "26.61.1299",
       1
      ]
     ]
@@ -49164,6 +48689,21 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [
+     "Detection rules"
+    ],
+    "removed": 0,
+    "versions": [
+     [
+      "4.14.11",
+      "5.0.0",
+      1
+     ]
+    ]
    }
   ],
   "wftpserver-com-ftp-rush-v3": [
@@ -49459,6 +48999,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "repack_fields": [
+     "Uninstall command",
+     "Detection rules",
+     "MSI product code"
+    ],
+    "repackaged": 1,
+    "versions": []
    }
   ],
   "wireguard-llc-wireguard": [
@@ -51357,7 +50910,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261216_205927_AppCatalog.json",
+ "history_through": "20261217_053034_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -51366,9 +50919,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "c1af48b781b953777b6e893d5b43b1d158869433",
-   "hash": "d6265066f80c3540f24534917e7fa6c336cd6c97",
-   "lastmod": "2026-12-16"
+   "exact": "9565219120bd000fc3d03b8b6881f0d76d2ef7ac",
+   "hash": "741c4b2898f3e693bb99d19ed8287a5dcc5e3162",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "7ad778eb550085f9e1eee5fe4606b5da49e6a7db",
@@ -51531,9 +51084,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/amazon-web-services-aws-session-manager-plugin.html": {
-   "exact": "71cb24b9a077beb64cfa8b43a6675a301bbba236",
-   "hash": "71cb24b9a077beb64cfa8b43a6675a301bbba236",
-   "lastmod": "2026-11-05"
+   "exact": "f42628dbc305f041e5dbabebf6d0c1da3e6e5ce0",
+   "hash": "f42628dbc305f041e5dbabebf6d0c1da3e6e5ce0",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/amazon-web-services-developer-relations-amazon-aws-command-line-interface.html": {
    "exact": "2b4849d96763f72c39197d95a6a31699d1d54baf",
@@ -51956,9 +51509,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/boris-eyrich-software-artweaver-free.html": {
-   "exact": "c6f7dd33cd44fbf9bb0938c27345fed7c98fbcf5",
-   "hash": "c6f7dd33cd44fbf9bb0938c27345fed7c98fbcf5",
-   "lastmod": "2026-11-05"
+   "exact": "af0b5dff9e99c51b2f554aec3c355e3e40e357ac",
+   "hash": "af0b5dff9e99c51b2f554aec3c355e3e40e357ac",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/botkind-inc-allway-sync.html": {
    "exact": "119019a6652b091d26d9691796f35a4eb65be72a",
@@ -51966,19 +51519,19 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/box-cli.html": {
-   "exact": "1827ad59e503dcd73e8a251f6334d7ed484ee1e4",
-   "hash": "1827ad59e503dcd73e8a251f6334d7ed484ee1e4",
-   "lastmod": "2026-12-08"
+   "exact": "06d7ce49c655d225fca8289accd495e97ff919ba",
+   "hash": "06d7ce49c655d225fca8289accd495e97ff919ba",
+   "lastmod": "2026-12-17"
   },
-  "https://eam.drung.dev/apps/box-drive.html": {
-   "exact": "f5f39712a07db5372cfd2a25fe3a96044e9dcc2a",
-   "hash": "f5f39712a07db5372cfd2a25fe3a96044e9dcc2a",
-   "lastmod": "2026-12-09"
+  "https://eam.drung.dev/apps/box-inc-box-drive.html": {
+   "exact": "6f49b43874952c273604f713729bb272ffe194f7",
+   "hash": "6f49b43874952c273604f713729bb272ffe194f7",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/box-tools.html": {
-   "exact": "e1b2115d43882d768e93aca471329539119f3cae",
-   "hash": "e1b2115d43882d768e93aca471329539119f3cae",
-   "lastmod": "2026-11-05"
+   "exact": "9307872849771cf4fb06fe53520f679f1adbd76d",
+   "hash": "9307872849771cf4fb06fe53520f679f1adbd76d",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/brady-corporation-brady-workstation.html": {
    "exact": "ced2d5f6e6b6761aba60f3785a29ced3a497d27c",
@@ -52266,14 +51819,14 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/creative-force-kelvin.html": {
-   "exact": "c153ce17ff945d4606cdc714f527306402cb9b25",
-   "hash": "c153ce17ff945d4606cdc714f527306402cb9b25",
-   "lastmod": "2026-12-16"
+   "exact": "3fef5d3f479b8907dabd5c01ad1b968106e91e69",
+   "hash": "3fef5d3f479b8907dabd5c01ad1b968106e91e69",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/creative-force-triad.html": {
-   "exact": "63c0bd6b9fa0601e53f796299a8f05a4f9131723",
-   "hash": "63c0bd6b9fa0601e53f796299a8f05a4f9131723",
-   "lastmod": "2026-12-16"
+   "exact": "ea5f9497bf09a454cedafc4cfe44c06b68b00163",
+   "hash": "ea5f9497bf09a454cedafc4cfe44c06b68b00163",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/crestron-electronics-inc-crestron-airmedia-app.html": {
    "exact": "4cfb3859816980ae932b7862780d2263cebb2f3f",
@@ -52306,9 +51859,9 @@
    "lastmod": "2026-12-15"
   },
   "https://eam.drung.dev/apps/datadog-agent.html": {
-   "exact": "399cd13e2babd5dea403acc68f665099a3548cb4",
-   "hash": "399cd13e2babd5dea403acc68f665099a3548cb4",
-   "lastmod": "2026-12-10"
+   "exact": "d51f5c35ff8279e5f45cd33d4564798ce02407e6",
+   "hash": "d51f5c35ff8279e5f45cd33d4564798ce02407e6",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/david-kocher-cyberduck.html": {
    "exact": "8d4f748a73631da20996a496b978a3bf27af373a",
@@ -52940,10 +52493,10 @@
    "hash": "a1d706df6670a5d369a2d0ea9c42dc400fbeb9ee",
    "lastmod": "2026-11-05"
   },
-  "https://eam.drung.dev/apps/gn-audio-as-jabra-direct.html": {
-   "exact": "486c6852f5894c8c604bde3eb8e0e2ad0190f92f",
-   "hash": "486c6852f5894c8c604bde3eb8e0e2ad0190f92f",
-   "lastmod": "2026-11-26"
+  "https://eam.drung.dev/apps/gn-audio-a-s-jabra-direct.html": {
+   "exact": "17f33410f60ce834f727c0d8fef30de3477b5800",
+   "hash": "17f33410f60ce834f727c0d8fef30de3477b5800",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/google-ads-editor.html": {
    "exact": "33d03720a7a9a1f1e833c6b3cee8fc37bacf6e14",
@@ -53661,9 +53214,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/mattermost-inc-mattermost-desktop.html": {
-   "exact": "e794a7402cf2e91f8c27ecbf88dd6f900c78e093",
-   "hash": "e794a7402cf2e91f8c27ecbf88dd6f900c78e093",
-   "lastmod": "2026-12-15"
+   "exact": "02308403c19065d5551763a95e0f98fd8f0fe915",
+   "hash": "02308403c19065d5551763a95e0f98fd8f0fe915",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/maxima-software-pty-ltd-maxcut.html": {
    "exact": "5f259b8664419df9791f6fc7907d228e079894cd",
@@ -53716,454 +53269,454 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/microsoft-access-database-engine-2016.html": {
-   "exact": "9298d2527f0dff2c90a3ea97553bebd94e7d1499",
-   "hash": "9298d2527f0dff2c90a3ea97553bebd94e7d1499",
-   "lastmod": "2026-12-16"
+   "exact": "19330781dccd7686a917406a13fd0f9407f55d73",
+   "hash": "19330781dccd7686a917406a13fd0f9407f55d73",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-active-directory-rights-management-service-client.html": {
-   "exact": "422e449bdf4c3c5dde3554fa4a330130a700cae9",
-   "hash": "422e449bdf4c3c5dde3554fa4a330130a700cae9",
-   "lastmod": "2026-12-16"
+   "exact": "8c7592164431dd902bdba5826e2c795872b46357",
+   "hash": "8c7592164431dd902bdba5826e2c795872b46357",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-administrative-templates-admx-for-windows-10.html": {
-   "exact": "dd540f9d5505a5a49aedbc5b9f318d44d25067f2",
-   "hash": "dd540f9d5505a5a49aedbc5b9f318d44d25067f2",
-   "lastmod": "2026-12-16"
+   "exact": "39772496d1cf1b4e2d583237fe92dfdf777a727d",
+   "hash": "39772496d1cf1b4e2d583237fe92dfdf777a727d",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-analysis-management-objects.html": {
-   "exact": "f763bdcbdc72cc51cade3e53c8eb8f891db8c380",
-   "hash": "f763bdcbdc72cc51cade3e53c8eb8f891db8c380",
-   "lastmod": "2026-12-16"
+   "exact": "9e603bc64cbb5c0887b64a18e5cd244b0a8e8cfd",
+   "hash": "9e603bc64cbb5c0887b64a18e5cd244b0a8e8cfd",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-analysis-services-adomd-net.html": {
-   "exact": "bf659b803fe4e42823bc5a528412cad2908509e0",
-   "hash": "bf659b803fe4e42823bc5a528412cad2908509e0",
-   "lastmod": "2026-12-16"
+   "exact": "0e9be3587a6f784c551851ee5d563c2542854199",
+   "hash": "0e9be3587a6f784c551851ee5d563c2542854199",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-analysis-services-ole-db-provider.html": {
-   "exact": "604762e6c07fc67b7f6d27bce8ac2fc28a93b5a1",
-   "hash": "604762e6c07fc67b7f6d27bce8ac2fc28a93b5a1",
-   "lastmod": "2026-12-16"
+   "exact": "862c89aef7c014267bbe814c08b8c513b7456336",
+   "hash": "862c89aef7c014267bbe814c08b8c513b7456336",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-asp-net-core-runtime-5-0.html": {
-   "exact": "50019b6f25f17d11bea294b101ec0bd1a74ba25c",
-   "hash": "50019b6f25f17d11bea294b101ec0bd1a74ba25c",
-   "lastmod": "2026-12-16"
+   "exact": "00f180451f6e97d66fac0b9c4857c8bbce371070",
+   "hash": "00f180451f6e97d66fac0b9c4857c8bbce371070",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-asp-net-core-runtime-6-0.html": {
-   "exact": "a99fa8908634a6c139dc312a5df2b4fd41753ecf",
-   "hash": "a99fa8908634a6c139dc312a5df2b4fd41753ecf",
-   "lastmod": "2026-12-16"
+   "exact": "9d06093332724a5f301115e2a19302768f655feb",
+   "hash": "9d06093332724a5f301115e2a19302768f655feb",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-asp-net-core-runtime-7-0.html": {
-   "exact": "72378d6435a949c463445e4d95c6f765118573bd",
-   "hash": "72378d6435a949c463445e4d95c6f765118573bd",
-   "lastmod": "2026-12-16"
+   "exact": "e33e17342beeb8243c2d1da0e4f5080c9043bef8",
+   "hash": "e33e17342beeb8243c2d1da0e4f5080c9043bef8",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-azure-cli.html": {
-   "exact": "2552f86763ec20ac99076f7d67b017d64286c4de",
-   "hash": "2552f86763ec20ac99076f7d67b017d64286c4de",
-   "lastmod": "2026-12-16"
+   "exact": "7cdffc81c234c2b25bfef58b4069b1017873284b",
+   "hash": "7cdffc81c234c2b25bfef58b4069b1017873284b",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-azure-connected-machine-agent.html": {
-   "exact": "adc470c6e7ee66abc7981b472b0880d5588ac52d",
-   "hash": "adc470c6e7ee66abc7981b472b0880d5588ac52d",
-   "lastmod": "2026-12-16"
+   "exact": "e3f090995bc0cb5b0f86d4a1f546e4b6f798f415",
+   "hash": "e3f090995bc0cb5b0f86d4a1f546e4b6f798f415",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-azure-data-cli.html": {
-   "exact": "cbf61ad803c20e4d405e4e5aa5c74e3a1cd46a31",
-   "hash": "cbf61ad803c20e4d405e4e5aa5c74e3a1cd46a31",
-   "lastmod": "2026-12-16"
+   "exact": "b26670a42b935ab5e4913b7e7708c1db4ac8c0b7",
+   "hash": "b26670a42b935ab5e4913b7e7708c1db4ac8c0b7",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-azure-data-studio.html": {
-   "exact": "fa06deef31080a43e31503fe7e9c8200f3214de0",
-   "hash": "fa06deef31080a43e31503fe7e9c8200f3214de0",
-   "lastmod": "2026-12-16"
+   "exact": "661bf05af77f80767037002828a8d98a647d3577",
+   "hash": "661bf05af77f80767037002828a8d98a647d3577",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-azure-functions-core-tools.html": {
-   "exact": "173c47ff7ff60605840d895079552f752210d122",
-   "hash": "173c47ff7ff60605840d895079552f752210d122",
-   "lastmod": "2026-12-16"
+   "exact": "ee5be948d3e20cb193fb6b3a4aa18dad258879ac",
+   "hash": "ee5be948d3e20cb193fb6b3a4aa18dad258879ac",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-azure-powershell.html": {
-   "exact": "776d61000344e2afa7ec55d6ca87bc9806e0e470",
-   "hash": "776d61000344e2afa7ec55d6ca87bc9806e0e470",
-   "lastmod": "2026-12-16"
+   "exact": "dafa655ee8212d3bbde5cfb66716056fbc11a2c8",
+   "hash": "dafa655ee8212d3bbde5cfb66716056fbc11a2c8",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-azure-storage-explorer.html": {
-   "exact": "948b3add74009d2d0782b29e91d242958d859594",
-   "hash": "948b3add74009d2d0782b29e91d242958d859594",
-   "lastmod": "2026-12-16"
+   "exact": "04e6a34e3e8bdde30d2a06b9d518df5127488b20",
+   "hash": "04e6a34e3e8bdde30d2a06b9d518df5127488b20",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-bot-framework-composer.html": {
-   "exact": "6bff63e5e6c72523b1c89d2b0210f741516f3924",
-   "hash": "6bff63e5e6c72523b1c89d2b0210f741516f3924",
-   "lastmod": "2026-12-16"
+   "exact": "e98c3048bd47328f60e74b1e3dd722cc27c66b35",
+   "hash": "e98c3048bd47328f60e74b1e3dd722cc27c66b35",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-bot-framework-emulator.html": {
-   "exact": "ba35242acbda08f578d97ed7dc1b40016f61ffbe",
-   "hash": "ba35242acbda08f578d97ed7dc1b40016f61ffbe",
-   "lastmod": "2026-12-16"
+   "exact": "62ac7ae0b8dbdba4cef6351ab38c7ccf57d54621",
+   "hash": "62ac7ae0b8dbdba4cef6351ab38c7ccf57d54621",
+   "lastmod": "2026-12-17"
+  },
+  "https://eam.drung.dev/apps/microsoft-corporation-microsoft-edge-webview2-runtime.html": {
+   "exact": "1f9d129c3974b2e5e2a2a2441addae96fd57d2c4",
+   "hash": "1f9d129c3974b2e5e2a2a2441addae96fd57d2c4",
+   "lastmod": "2026-12-17"
+  },
+  "https://eam.drung.dev/apps/microsoft-corporation-microsoft-onedrive.html": {
+   "exact": "78b24d16bb2f3be52f5f15e98993e64219f43e0f",
+   "hash": "78b24d16bb2f3be52f5f15e98993e64219f43e0f",
+   "lastmod": "2026-12-17"
+  },
+  "https://eam.drung.dev/apps/microsoft-corporation-microsoft-power-bi-desktop.html": {
+   "exact": "d175b8114beef3142ea144e6094cebf429a76d17",
+   "hash": "d175b8114beef3142ea144e6094cebf429a76d17",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-corporation-microsoft-purview-information-protection-client.html": {
-   "exact": "709824fe26d67720a1872671a113c00f7df6461d",
-   "hash": "709824fe26d67720a1872671a113c00f7df6461d",
-   "lastmod": "2026-12-16"
+   "exact": "c141c8abf78f28ebd1202e83845b08e214f1f740",
+   "hash": "c141c8abf78f28ebd1202e83845b08e214f1f740",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-corporation-microsoft-visual-c-2015-2022-redistributable.html": {
-   "exact": "e8a83c940cf9d0f65b46687fcd43f9a66f1bf7f4",
-   "hash": "e8a83c940cf9d0f65b46687fcd43f9a66f1bf7f4",
-   "lastmod": "2026-12-16"
+   "exact": "159aa4180bc1947676dd2751f35aa30021614126",
+   "hash": "159aa4180bc1947676dd2751f35aa30021614126",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-corporation-microsoft-visual-studio-code.html": {
-   "exact": "f823a1a5f1dd51de0a499e63b6b9c17a74c27d77",
-   "hash": "f823a1a5f1dd51de0a499e63b6b9c17a74c27d77",
-   "lastmod": "2026-12-16"
+   "exact": "e249b6f48cae63dc48315fab7686d8589f956086",
+   "hash": "e249b6f48cae63dc48315fab7686d8589f956086",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-corporation-remote-help.html": {
-   "exact": "754cec72b2553e15016faf607a05c07c5a2dc264",
-   "hash": "754cec72b2553e15016faf607a05c07c5a2dc264",
-   "lastmod": "2026-12-16"
+   "exact": "f597561815839a6f1f0a3e8bf4fbf8988103470c",
+   "hash": "f597561815839a6f1f0a3e8bf4fbf8988103470c",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-defender-for-endpoint-plug-in-for-wsl.html": {
-   "exact": "f170699eb77899d5b4124091ce487e0c2098c236",
-   "hash": "f170699eb77899d5b4124091ce487e0c2098c236",
-   "lastmod": "2026-12-16"
+   "exact": "daa4b78540b9efd396fa44c8cdcbfd441cbf2063",
+   "hash": "daa4b78540b9efd396fa44c8cdcbfd441cbf2063",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-deployment-toolkit-8456.html": {
-   "exact": "c756bb359b3c2a1bffb9fff34378b0806bdb1a2f",
-   "hash": "c756bb359b3c2a1bffb9fff34378b0806bdb1a2f",
-   "lastmod": "2026-12-16"
+   "exact": "28952bc4ae6758343c4954e3aae3874b891d1cdd",
+   "hash": "28952bc4ae6758343c4954e3aae3874b891d1cdd",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-edge-beta.html": {
-   "exact": "fbebfc5f15787b815c56aff0b707d6637615a49c",
-   "hash": "fbebfc5f15787b815c56aff0b707d6637615a49c",
-   "lastmod": "2026-12-16"
+   "exact": "8c5fa8283c8fe9c18ce1d4419a820664492b2c37",
+   "hash": "8c5fa8283c8fe9c18ce1d4419a820664492b2c37",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-edge-dev.html": {
-   "exact": "0218737ad0a03f3804ec64f284c6ab87dffec4a0",
-   "hash": "0218737ad0a03f3804ec64f284c6ab87dffec4a0",
-   "lastmod": "2026-12-16"
+   "exact": "a996ba6ce2aacf697bd9d25c477bf6a24710e552",
+   "hash": "a996ba6ce2aacf697bd9d25c477bf6a24710e552",
+   "lastmod": "2026-12-17"
   },
-  "https://eam.drung.dev/apps/microsoft-edge-for-business.html": {
-   "exact": "178e0f458b1feb7fc68b42b73ac98e2e6f9d74dc",
-   "hash": "178e0f458b1feb7fc68b42b73ac98e2e6f9d74dc",
-   "lastmod": "2026-12-16"
-  },
-  "https://eam.drung.dev/apps/microsoft-edge-webview2-runtime.html": {
-   "exact": "dc021f3aa473a9b53a1b3447d6f4bc403cea8df3",
-   "hash": "dc021f3aa473a9b53a1b3447d6f4bc403cea8df3",
-   "lastmod": "2026-12-16"
+  "https://eam.drung.dev/apps/microsoft-edge.html": {
+   "exact": "a57cf6c0f9d21a4dfab8b6278ec400f5a2ce7e67",
+   "hash": "a57cf6c0f9d21a4dfab8b6278ec400f5a2ce7e67",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-enterprise-mode-site-list-manager.html": {
-   "exact": "393670e7c62c4957ac7ebade7bfa7c9c31969b86",
-   "hash": "393670e7c62c4957ac7ebade7bfa7c9c31969b86",
-   "lastmod": "2026-12-16"
+   "exact": "ec038a6b1c1d4fc4458419221aad2b51fe7d5704",
+   "hash": "ec038a6b1c1d4fc4458419221aad2b51fe7d5704",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-fuzzy-lookup-add-in-for-excel.html": {
-   "exact": "e8dfe775a216bd1062e90256c725eb5c422f0c8e",
-   "hash": "e8dfe775a216bd1062e90256c725eb5c422f0c8e",
-   "lastmod": "2026-12-16"
+   "exact": "f3e9f88eb7501b3590c65a94f1fdd68ba51b66ee",
+   "hash": "f3e9f88eb7501b3590c65a94f1fdd68ba51b66ee",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-hanword-hwp-document-converter-for-microsoft-word-2016.html": {
-   "exact": "80cd1c592495c05fe6383cc11a507d6b85d44cef",
-   "hash": "80cd1c592495c05fe6383cc11a507d6b85d44cef",
-   "lastmod": "2026-12-16"
+   "exact": "94869b5d78fd0c2138abd919aedd9b3a6997be84",
+   "hash": "94869b5d78fd0c2138abd919aedd9b3a6997be84",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-local-administrator-password-solution.html": {
-   "exact": "cbdc1df15ed6fa892c3a2dd92f81ac96a87f3160",
-   "hash": "cbdc1df15ed6fa892c3a2dd92f81ac96a87f3160",
-   "lastmod": "2026-12-16"
+   "exact": "8c1dc205acc90ff30ca06a71bd77fc3d9b56fb47",
+   "hash": "8c1dc205acc90ff30ca06a71bd77fc3d9b56fb47",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-msix-core.html": {
-   "exact": "6af51c1915eae228acfafb2993c36404ba58abdd",
-   "hash": "6af51c1915eae228acfafb2993c36404ba58abdd",
-   "lastmod": "2026-12-16"
+   "exact": "910e2a3ada86854b5359ce2ef05d024584ab9070",
+   "hash": "910e2a3ada86854b5359ce2ef05d024584ab9070",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-net-core-2-2.html": {
-   "exact": "158812602e253a111df2477e5ed01e8f366a6435",
-   "hash": "158812602e253a111df2477e5ed01e8f366a6435",
-   "lastmod": "2026-12-16"
+   "exact": "454d1ae19a473fc02b5a106f9371faa4bf34dd71",
+   "hash": "454d1ae19a473fc02b5a106f9371faa4bf34dd71",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-net-runtime-6-0.html": {
-   "exact": "03fe2c82512dcbe628e014df78ae4927761be3f1",
-   "hash": "03fe2c82512dcbe628e014df78ae4927761be3f1",
-   "lastmod": "2026-12-16"
+   "exact": "8b60c32d8a58868d1047c9d82ab0ec7d4776ff56",
+   "hash": "8b60c32d8a58868d1047c9d82ab0ec7d4776ff56",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-net-runtime-7-0.html": {
-   "exact": "83bd6ba707f580f6177cc0f2ba3ebacf1318e2dd",
-   "hash": "83bd6ba707f580f6177cc0f2ba3ebacf1318e2dd",
-   "lastmod": "2026-12-16"
+   "exact": "c4875e21b5441c1b10bb6bf8b1b0712afc8a5169",
+   "hash": "c4875e21b5441c1b10bb6bf8b1b0712afc8a5169",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-net-sdk-8-0.html": {
-   "exact": "67a86c11e084ed1cec2bcbfb9e04fc09b7591034",
-   "hash": "67a86c11e084ed1cec2bcbfb9e04fc09b7591034",
-   "lastmod": "2026-12-16"
+   "exact": "78f745502c3055231f21aceee88d3aa76eb04508",
+   "hash": "78f745502c3055231f21aceee88d3aa76eb04508",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-net-sdk-9-0.html": {
-   "exact": "cab704ece1dde0c1ef30d1cbd35d771d6c2b080b",
-   "hash": "cab704ece1dde0c1ef30d1cbd35d771d6c2b080b",
-   "lastmod": "2026-12-16"
+   "exact": "c4539341bcf11b56107a936e9e4258a6269c3173",
+   "hash": "c4539341bcf11b56107a936e9e4258a6269c3173",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-odbc-driver-13-for-sql-server.html": {
-   "exact": "91cd9642f3eda9e18cc646e6204b8d3d39370a31",
-   "hash": "91cd9642f3eda9e18cc646e6204b8d3d39370a31",
-   "lastmod": "2026-12-16"
+   "exact": "26009ade1983974f07ea03db4f58e2964a53f89a",
+   "hash": "26009ade1983974f07ea03db4f58e2964a53f89a",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-odbc-driver-17-for-sql-server.html": {
-   "exact": "b16a5728b9eddc84c8a398c0b59ea07dc2e495c8",
-   "hash": "b16a5728b9eddc84c8a398c0b59ea07dc2e495c8",
-   "lastmod": "2026-12-16"
+   "exact": "c4e5477c781e2b51a3f32dd9d565295a345a4621",
+   "hash": "c4e5477c781e2b51a3f32dd9d565295a345a4621",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-odbc-driver-18-for-sql-server.html": {
-   "exact": "354c898a567deb8ad0987ce9eb4246646c78cbe0",
-   "hash": "354c898a567deb8ad0987ce9eb4246646c78cbe0",
-   "lastmod": "2026-12-16"
+   "exact": "38a83559869fa7d3a1234745abd307ebd9899b54",
+   "hash": "38a83559869fa7d3a1234745abd307ebd9899b54",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-ole-db-driver-18-for-sql-server.html": {
-   "exact": "6f26a4abeaadd6f344d48ee29d26b6e1589ff7b6",
-   "hash": "6f26a4abeaadd6f344d48ee29d26b6e1589ff7b6",
-   "lastmod": "2026-12-16"
+   "exact": "587e97cababda8315965ca67f1d7739806d2cd43",
+   "hash": "587e97cababda8315965ca67f1d7739806d2cd43",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-on-premises-data-gateway.html": {
-   "exact": "89b50595fdd02df4320fa3f1f9a23fcc79913641",
-   "hash": "89b50595fdd02df4320fa3f1f9a23fcc79913641",
-   "lastmod": "2026-12-16"
-  },
-  "https://eam.drung.dev/apps/microsoft-onedrive.html": {
-   "exact": "1e390f6175bd9ce092496e762977bda113eb0914",
-   "hash": "1e390f6175bd9ce092496e762977bda113eb0914",
-   "lastmod": "2026-12-16"
+   "exact": "db27e541d0210a72986be99fff995fd2a9f6a0c1",
+   "hash": "db27e541d0210a72986be99fff995fd2a9f6a0c1",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-onenote.html": {
-   "exact": "1513f1ada68f8516c6df59ec148580b5e957b2a9",
-   "hash": "1513f1ada68f8516c6df59ec148580b5e957b2a9",
-   "lastmod": "2026-12-16"
+   "exact": "7f8abcd80247e625945829cfc23709be44327b50",
+   "hash": "7f8abcd80247e625945829cfc23709be44327b50",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-openjdk-11.html": {
-   "exact": "7c0bcc50f337a3c594c8b6e770015167907c620f",
-   "hash": "7c0bcc50f337a3c594c8b6e770015167907c620f",
-   "lastmod": "2026-12-16"
+   "exact": "5988d2925d833ef692a37b1a46c218c9be2f68b4",
+   "hash": "5988d2925d833ef692a37b1a46c218c9be2f68b4",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-openjdk-16.html": {
-   "exact": "4a7b470886f802e5885ebdd36c786726e2f2c2b8",
-   "hash": "4a7b470886f802e5885ebdd36c786726e2f2c2b8",
-   "lastmod": "2026-12-16"
+   "exact": "dd04dee10ed6f4ab028e438c5288abde97c8c6a3",
+   "hash": "dd04dee10ed6f4ab028e438c5288abde97c8c6a3",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-openjdk-17.html": {
-   "exact": "28e23f94b916ed012ea0f1887c7f752b2cec18a2",
-   "hash": "28e23f94b916ed012ea0f1887c7f752b2cec18a2",
-   "lastmod": "2026-12-16"
+   "exact": "eaf21024905aaffaaaa2be4da0cbdfe21181efc8",
+   "hash": "eaf21024905aaffaaaa2be4da0cbdfe21181efc8",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-openjdk.html": {
-   "exact": "ed4ecfcb0892ce35de5a2136d3ef1907cb408c0e",
-   "hash": "ed4ecfcb0892ce35de5a2136d3ef1907cb408c0e",
-   "lastmod": "2026-12-16"
-  },
-  "https://eam.drung.dev/apps/microsoft-power-bi-desktop.html": {
-   "exact": "6deb2714a81f3802ed21ab007a7071cafddd47ad",
-   "hash": "6deb2714a81f3802ed21ab007a7071cafddd47ad",
-   "lastmod": "2026-12-16"
+   "exact": "775cb58c940a53e958d89ceaa3a3f36841b33f27",
+   "hash": "775cb58c940a53e958d89ceaa3a3f36841b33f27",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-powershell-core.html": {
-   "exact": "67e3ad1c2f45dd6b15bc0d78001f97fcb3ac95b8",
-   "hash": "67e3ad1c2f45dd6b15bc0d78001f97fcb3ac95b8",
-   "lastmod": "2026-12-16"
+   "exact": "e97f70d39249f00cd3237b0efc30007e9033a8c3",
+   "hash": "e97f70d39249f00cd3237b0efc30007e9033a8c3",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-powertoys.html": {
-   "exact": "49285cb8789debb3335257c25ab6364e4fa1f14b",
-   "hash": "49285cb8789debb3335257c25ab6364e4fa1f14b",
-   "lastmod": "2026-12-16"
+   "exact": "35984e53cc355d5c16255ae01b9572669b194327",
+   "hash": "35984e53cc355d5c16255ae01b9572669b194327",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-remote-desktop-webrtc-redirector.html": {
-   "exact": "03eaf3da64d53705871d4631334f73cbc43e159c",
-   "hash": "03eaf3da64d53705871d4631334f73cbc43e159c",
-   "lastmod": "2026-12-16"
+   "exact": "0bf5daeec7cbc3c2e0c38207e09698c830b86a73",
+   "hash": "0bf5daeec7cbc3c2e0c38207e09698c830b86a73",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-sharepoint-online-management-shell.html": {
-   "exact": "48a00bae39dda4747866d4467dc6bed16a3cfe0f",
-   "hash": "48a00bae39dda4747866d4467dc6bed16a3cfe0f",
-   "lastmod": "2026-12-16"
+   "exact": "2959d00446e4caf5285beff3b3ca27472c4fd455",
+   "hash": "2959d00446e4caf5285beff3b3ca27472c4fd455",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-skype-for-desktop.html": {
-   "exact": "3482708050b8139ec45d44bedec991f0e1a7d6b4",
-   "hash": "3482708050b8139ec45d44bedec991f0e1a7d6b4",
-   "lastmod": "2026-12-16"
+   "exact": "515fcb984f65d29f2031b3ac17c750089b1ace34",
+   "hash": "515fcb984f65d29f2031b3ac17c750089b1ace34",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-skype-tx.html": {
-   "exact": "a076e9539f9e15f44cc2f0370dec7871d75cb403",
-   "hash": "a076e9539f9e15f44cc2f0370dec7871d75cb403",
-   "lastmod": "2026-12-16"
+   "exact": "a2c917106359621e1a7b871e7bb956c25ddb0033",
+   "hash": "a2c917106359621e1a7b871e7bb956c25ddb0033",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-sql-server-2012-express-with-advanced-services.html": {
-   "exact": "1121ee19cc23562375b044e6f2dd4c47a5a36d99",
-   "hash": "1121ee19cc23562375b044e6f2dd4c47a5a36d99",
-   "lastmod": "2026-12-16"
+   "exact": "2c20eb2e06747ac6e3fbb78b4b8b6a03ba5c0455",
+   "hash": "2c20eb2e06747ac6e3fbb78b4b8b6a03ba5c0455",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-sql-server-2012-native-client.html": {
-   "exact": "eff9ad0cb4fe5f69700fb963d2351b6a1346586e",
-   "hash": "eff9ad0cb4fe5f69700fb963d2351b6a1346586e",
-   "lastmod": "2026-12-16"
+   "exact": "34dc0d0afa4505949dc10fe69b29f28f2569b506",
+   "hash": "34dc0d0afa4505949dc10fe69b29f28f2569b506",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-sql-server-2014-express-localdb.html": {
-   "exact": "a72e71e19c1c024e76592806d83a30bfbc50dc2c",
-   "hash": "a72e71e19c1c024e76592806d83a30bfbc50dc2c",
-   "lastmod": "2026-12-16"
+   "exact": "f724fc98cf9b52268bdceda9b3483e96b2452839",
+   "hash": "f724fc98cf9b52268bdceda9b3483e96b2452839",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-sql-server-2016-report-builder.html": {
-   "exact": "16655b85e43fb972ea957485adf47b7a6be0c226",
-   "hash": "16655b85e43fb972ea957485adf47b7a6be0c226",
-   "lastmod": "2026-12-16"
+   "exact": "d87778046b5036bce13e97dbe953a0aed81ab30f",
+   "hash": "d87778046b5036bce13e97dbe953a0aed81ab30f",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-sql-server-2017-express-advanced-edition.html": {
-   "exact": "a1546eb94d043c778514080949e84d4ba52a246c",
-   "hash": "a1546eb94d043c778514080949e84d4ba52a246c",
-   "lastmod": "2026-12-16"
+   "exact": "b96d742ee7ebe772624504b5968cf4c024fc71d7",
+   "hash": "b96d742ee7ebe772624504b5968cf4c024fc71d7",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-sql-server-2017-for-microsoft-windows-latest-cumulative-update.html": {
-   "exact": "be5322418ece8b2013420d2af4d3c4ee75e9c868",
-   "hash": "be5322418ece8b2013420d2af4d3c4ee75e9c868",
-   "lastmod": "2026-12-16"
+   "exact": "63d8bee4d5d5c5b40d6529d420f0932c4312c9c3",
+   "hash": "63d8bee4d5d5c5b40d6529d420f0932c4312c9c3",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-sql-server-2017-reporting-services.html": {
-   "exact": "7bc7c2e22c519b15b64570bbee5105e954c6bee0",
-   "hash": "7bc7c2e22c519b15b64570bbee5105e954c6bee0",
-   "lastmod": "2026-12-16"
+   "exact": "0d1e0a53e2e195b115d0c7a5415162a52766918f",
+   "hash": "0d1e0a53e2e195b115d0c7a5415162a52766918f",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-sql-server-2022-express-edition.html": {
-   "exact": "ca37704f5ae3b59ee2c0f9aedc364a2606806e10",
-   "hash": "ca37704f5ae3b59ee2c0f9aedc364a2606806e10",
-   "lastmod": "2026-12-16"
+   "exact": "584894668a5fc51ea00aecd69ffc6798f8ddb708",
+   "hash": "584894668a5fc51ea00aecd69ffc6798f8ddb708",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-sql-server-management-studio-20.html": {
-   "exact": "e3fe8af746b5c175d7fd087f993828176889d484",
-   "hash": "e3fe8af746b5c175d7fd087f993828176889d484",
-   "lastmod": "2026-12-16"
+   "exact": "e59ce8f053251bc7bac64857844a9d4b2aa99ef8",
+   "hash": "e59ce8f053251bc7bac64857844a9d4b2aa99ef8",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-sql-server-management-studio-22.html": {
-   "exact": "65ed25bd597b56a1b14c3d5aadd3762bfd5a0926",
-   "hash": "65ed25bd597b56a1b14c3d5aadd3762bfd5a0926",
-   "lastmod": "2026-12-16"
+   "exact": "2dd861ae3bb4ec476d50aeaf2d3d1918a3b88f1c",
+   "hash": "2dd861ae3bb4ec476d50aeaf2d3d1918a3b88f1c",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-surface-data-eraser.html": {
-   "exact": "6fc98ecdcc6d1a932386388f8bd75f94f24e5b14",
-   "hash": "6fc98ecdcc6d1a932386388f8bd75f94f24e5b14",
-   "lastmod": "2026-12-16"
+   "exact": "7d353c3fd4c35d639ab521adaea7403a696f23b7",
+   "hash": "7d353c3fd4c35d639ab521adaea7403a696f23b7",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-surface-diagnostic-toolkit-for-business.html": {
-   "exact": "be3a1b781b7f0737591c073e2bc6ee6351c06f80",
-   "hash": "be3a1b781b7f0737591c073e2bc6ee6351c06f80",
-   "lastmod": "2026-12-16"
+   "exact": "5feeca2b5081324a3ff755a72f28c3a52c249390",
+   "hash": "5feeca2b5081324a3ff755a72f28c3a52c249390",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-system-clr-types-for-sql-server-2014.html": {
-   "exact": "5ea72b0a541e97b207f45e3d8cb73f7fdbae83ec",
-   "hash": "5ea72b0a541e97b207f45e3d8cb73f7fdbae83ec",
-   "lastmod": "2026-12-16"
+   "exact": "0761deb620aeddf5627ab89c36a33f5c05358dae",
+   "hash": "0761deb620aeddf5627ab89c36a33f5c05358dae",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-universal-print-connector.html": {
-   "exact": "cdc245093dd03bae37a0a709d01af9064f60cf8e",
-   "hash": "cdc245093dd03bae37a0a709d01af9064f60cf8e",
-   "lastmod": "2026-12-16"
+   "exact": "b4055d9a5d686e66e7a87406616e7ec68a146a34",
+   "hash": "b4055d9a5d686e66e7a87406616e7ec68a146a34",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-visio-2016-viewer.html": {
-   "exact": "6392909ef08227af14b7eef9bd78d5a71e4e9cf6",
-   "hash": "6392909ef08227af14b7eef9bd78d5a71e4e9cf6",
-   "lastmod": "2026-12-16"
+   "exact": "1185e311239a0e59d98239f9174590b182b4f39c",
+   "hash": "1185e311239a0e59d98239f9174590b182b4f39c",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-visual-c-2005-redistributable.html": {
-   "exact": "43c0b69ba559a065d76359aac68aff5ebfe6b2a2",
-   "hash": "43c0b69ba559a065d76359aac68aff5ebfe6b2a2",
-   "lastmod": "2026-12-16"
+   "exact": "790b6202aabca9bc8cd793e866e180f6a6922267",
+   "hash": "790b6202aabca9bc8cd793e866e180f6a6922267",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-visual-c-2008-redistributable.html": {
-   "exact": "cbfd5fbcfbe8a61af7cd0c924da6236d2a8793f8",
-   "hash": "cbfd5fbcfbe8a61af7cd0c924da6236d2a8793f8",
-   "lastmod": "2026-12-16"
+   "exact": "f5ac2710728ad48a584b99f7f7ffe69768ab6584",
+   "hash": "f5ac2710728ad48a584b99f7f7ffe69768ab6584",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-visual-c-2012-redistributable.html": {
-   "exact": "4fb27a67ca8ea8e480949d96b21ef12e72bbcc5c",
-   "hash": "4fb27a67ca8ea8e480949d96b21ef12e72bbcc5c",
-   "lastmod": "2026-12-16"
+   "exact": "49b55b850aa89b00e001056aaaf5e2ab18e0dc57",
+   "hash": "49b55b850aa89b00e001056aaaf5e2ab18e0dc57",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2010-tools-for-office-runtime.html": {
-   "exact": "7fe05d5631670396cf683e7e8cfb9874ff65cc65",
-   "hash": "7fe05d5631670396cf683e7e8cfb9874ff65cc65",
-   "lastmod": "2026-12-16"
+   "exact": "63a55d3bef4e0de93b1a2939cb3fbc9ba2116c31",
+   "hash": "63a55d3bef4e0de93b1a2939cb3fbc9ba2116c31",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2022-community.html": {
-   "exact": "a8d5ea042c8bd01dca995c578d148cfdc64583e3",
-   "hash": "a8d5ea042c8bd01dca995c578d148cfdc64583e3",
-   "lastmod": "2026-12-16"
+   "exact": "a5ca3e9754f390b0988723ae1054884acae0b7b6",
+   "hash": "a5ca3e9754f390b0988723ae1054884acae0b7b6",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2022-enterprise.html": {
-   "exact": "9a743fee5f7f2be752427203f927b6f9170f6e32",
-   "hash": "9a743fee5f7f2be752427203f927b6f9170f6e32",
-   "lastmod": "2026-12-16"
+   "exact": "83f5967f4856bfd3e0f48077d6f8cb23d2823712",
+   "hash": "83f5967f4856bfd3e0f48077d6f8cb23d2823712",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2022-professional.html": {
-   "exact": "dab58e5ed39255a26cd873b212c8e4e4caa439a7",
-   "hash": "dab58e5ed39255a26cd873b212c8e4e4caa439a7",
-   "lastmod": "2026-12-16"
+   "exact": "f892e39fac1b9f08e02bc1e2c62eb05bdfa342bb",
+   "hash": "f892e39fac1b9f08e02bc1e2c62eb05bdfa342bb",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-2026-professional.html": {
-   "exact": "c07a9e946da2f1c214243e252fa9eaf22db0f521",
-   "hash": "c07a9e946da2f1c214243e252fa9eaf22db0f521",
-   "lastmod": "2026-12-16"
+   "exact": "588bdd568282d53cb49b96cd4a69f7dac0f3d54d",
+   "hash": "588bdd568282d53cb49b96cd4a69f7dac0f3d54d",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-visual-studio-team-explorer-2022.html": {
-   "exact": "afe957bc445126283b0295ea0cd209d14e6cfbfb",
-   "hash": "afe957bc445126283b0295ea0cd209d14e6cfbfb",
-   "lastmod": "2026-12-16"
+   "exact": "b3795348122f7deeefacee3174972763419a9ce3",
+   "hash": "b3795348122f7deeefacee3174972763419a9ce3",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-windows-admin-center.html": {
-   "exact": "098eb7272c0e993a28599133f1204f60dff8241b",
-   "hash": "098eb7272c0e993a28599133f1204f60dff8241b",
-   "lastmod": "2026-12-16"
+   "exact": "7c36619cd38bb401f41ab7cfe610e3b6bfd5f8b4",
+   "hash": "7c36619cd38bb401f41ab7cfe610e3b6bfd5f8b4",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-windows-assessment-and-deployment-kit-adk-for-windows-10-update-1607.html": {
-   "exact": "3dd5ea00298e98668c9c68ef321ef639704c1b36",
-   "hash": "3dd5ea00298e98668c9c68ef321ef639704c1b36",
-   "lastmod": "2026-12-16"
+   "exact": "2f57aa8ab67a7ab8e254bb841a280a02dbd5df80",
+   "hash": "2f57aa8ab67a7ab8e254bb841a280a02dbd5df80",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-windows-assessment-and-deployment-kit-adk-for-windows-10-update-1803.html": {
-   "exact": "c1897c7b87cc19108a1976d20c2b388bbf123ab8",
-   "hash": "c1897c7b87cc19108a1976d20c2b388bbf123ab8",
-   "lastmod": "2026-12-16"
+   "exact": "80aeca4013ee68034001044ba02dfa189d77cc9c",
+   "hash": "80aeca4013ee68034001044ba02dfa189d77cc9c",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-windows-assessment-and-deployment-kit-adk-for-windows-10-update-1809.html": {
-   "exact": "e95894474d3eadd80636bab4aabc73fb7b94ebfb",
-   "hash": "e95894474d3eadd80636bab4aabc73fb7b94ebfb",
-   "lastmod": "2026-12-16"
+   "exact": "6dda850c35d4473b54abb8e9a1131f13024ef410",
+   "hash": "6dda850c35d4473b54abb8e9a1131f13024ef410",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-windows-assessment-and-deployment-kit-adk-for-windows-10-update-1903.html": {
-   "exact": "be8cfbc3844f5851c208b35c5632d872617fb109",
-   "hash": "be8cfbc3844f5851c208b35c5632d872617fb109",
-   "lastmod": "2026-12-16"
+   "exact": "11dcee4d3ae15b8f30d0ee7e6d10e109a691fb2c",
+   "hash": "11dcee4d3ae15b8f30d0ee7e6d10e109a691fb2c",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-windows-assessment-and-deployment-kit-adk-for-windows-10-update-2004.html": {
-   "exact": "59cdbb5728b2ccdb67ed5de6586384206be8913a",
-   "hash": "59cdbb5728b2ccdb67ed5de6586384206be8913a",
-   "lastmod": "2026-12-16"
+   "exact": "1301873d147028237298cd3c3cefeecba67bf81d",
+   "hash": "1301873d147028237298cd3c3cefeecba67bf81d",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-windows-assessment-and-deployment-kit-adk-for-windows-11.html": {
-   "exact": "d532161c0239c7644ae99ea84789c5a3a859e10c",
-   "hash": "d532161c0239c7644ae99ea84789c5a3a859e10c",
-   "lastmod": "2026-12-16"
+   "exact": "6bb366ab1614112a1a79b377206974d1cb7f9051",
+   "hash": "6bb366ab1614112a1a79b377206974d1cb7f9051",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-windows-desktop-runtime-6-0.html": {
-   "exact": "a74fee9630b3f292cff041f23e9c1badb16196b7",
-   "hash": "a74fee9630b3f292cff041f23e9c1badb16196b7",
-   "lastmod": "2026-12-16"
+   "exact": "fb3232923288636e600b893e0c3f3dfef92db5fc",
+   "hash": "fb3232923288636e600b893e0c3f3dfef92db5fc",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-windows-desktop-runtime-7-0.html": {
-   "exact": "2de1a672fa457a8e23a4412b5264342f5fd88d13",
-   "hash": "2de1a672fa457a8e23a4412b5264342f5fd88d13",
-   "lastmod": "2026-12-16"
+   "exact": "5fe637eea50679aed383142de6150d7790cd1772",
+   "hash": "5fe637eea50679aed383142de6150d7790cd1772",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-windows-pe-add-on-for-adk-for-windows-11.html": {
-   "exact": "967ad5f4d68568250922c32dd3ad296979cc371a",
-   "hash": "967ad5f4d68568250922c32dd3ad296979cc371a",
-   "lastmod": "2026-12-16"
+   "exact": "dd0f66b27b553fbebbfebcbd53e81b83effb3d25",
+   "hash": "dd0f66b27b553fbebbfebcbd53e81b83effb3d25",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/mirantis-inc-lens-desktop.html": {
    "exact": "8f0fe0c9aca417a3241fc3c538bbbd73f8b06a85",
@@ -54796,9 +54349,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/qnap-qsync.html": {
-   "exact": "942eee142e7f004a25c71256c1bc4c89c814168c",
-   "hash": "942eee142e7f004a25c71256c1bc4c89c814168c",
-   "lastmod": "2026-11-06"
+   "exact": "c129475b051f03e97cd46c357e3bfaf30126efd0",
+   "hash": "c129475b051f03e97cd46c357e3bfaf30126efd0",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/qoppa-software-pdf-studio-viewer.html": {
    "exact": "576d9956908d5dd35598ddddd3ec43ffb88fa07b",
@@ -54811,9 +54364,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "cd6b9c3fa3474fc5bed98557f08e3f33cb1d0fc6",
-   "hash": "fc60de7ebdb78e4b4bf134282893f645b77c48df",
-   "lastmod": "2026-12-16"
+   "exact": "1588a2afad4396b359e6012d675702b32f247348",
+   "hash": "e94d6646a7870d6441a389ce66bd1848ef459b78",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -54841,9 +54394,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/rarlab-winrar.html": {
-   "exact": "ee5cac43f058d921ee1a6031011341f347dd7ccb",
-   "hash": "ee5cac43f058d921ee1a6031011341f347dd7ccb",
-   "lastmod": "2026-12-16"
+   "exact": "5e5aa64861823ee8355ffbc3603e49ec92f09435",
+   "hash": "5e5aa64861823ee8355ffbc3603e49ec92f09435",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/raspberry-pi-ltd-raspberry-pi-imager.html": {
    "exact": "b8e786d9dbf6d5997b7c96d036568843be1403e4",
@@ -54931,9 +54484,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/salesforce-cli-sf-v2.html": {
-   "exact": "dbedc3100d69249a0a0b4cc80ea0ad6d9f6ff960",
-   "hash": "dbedc3100d69249a0a0b4cc80ea0ad6d9f6ff960",
-   "lastmod": "2026-12-10"
+   "exact": "e6190f62a579cc24831bc2415332fc4cf62e6cb4",
+   "hash": "e6190f62a579cc24831bc2415332fc4cf62e6cb4",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/samsung-smart-switch.html": {
    "exact": "bef0348cb26fb53a44316cd7edc074b5c2e12f23",
@@ -54956,9 +54509,9 @@
    "lastmod": "2026-11-06"
   },
   "https://eam.drung.dev/apps/scooter-software-inc-beyond-compare.html": {
-   "exact": "ed9cdb220101125c84f0381242478a963b6ee919",
-   "hash": "ed9cdb220101125c84f0381242478a963b6ee919",
-   "lastmod": "2026-11-12"
+   "exact": "db1d20cab934d50a6d5847e9cd79b47552f64a54",
+   "hash": "db1d20cab934d50a6d5847e9cd79b47552f64a54",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/screenbeam-inc-screenbeam-conference.html": {
    "exact": "cf62a7d959d5ab56459092ae892996e91721f91e",
@@ -55621,9 +55174,9 @@
    "lastmod": "2026-12-01"
   },
   "https://eam.drung.dev/apps/trimble-solutions-corporation-trimble-connect.html": {
-   "exact": "11c697aa7c86443f3cf149f7fa2594cc10ff30c8",
-   "hash": "11c697aa7c86443f3cf149f7fa2594cc10ff30c8",
-   "lastmod": "2026-11-05"
+   "exact": "5e0cc1da8ee84073046ed83a14b54bd8e46d015a",
+   "hash": "5e0cc1da8ee84073046ed83a14b54bd8e46d015a",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/turbo-net-desktop.html": {
    "exact": "347948eec230dfb531f6f84060be273b2e83fb67",
@@ -55686,9 +55239,9 @@
    "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/viewer-central-project-viewer-365.html": {
-   "exact": "4239b38630fce4879c3ef34626ace646de64eedc",
-   "hash": "4239b38630fce4879c3ef34626ace646de64eedc",
-   "lastmod": "2026-11-05"
+   "exact": "c46a042692589e977e866530e3b2c156c9e2d2d7",
+   "hash": "c46a042692589e977e866530e3b2c156c9e2d2d7",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/vijua-kotobee-author.html": {
    "exact": "08ad301f4c7d0cdebe61b412435171cb84960eee",
@@ -55816,9 +55369,9 @@
    "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/wazuh-inc-wazuh-agent.html": {
-   "exact": "0ecd5114614cd3eff3f811066c3f19af31f427fd",
-   "hash": "0ecd5114614cd3eff3f811066c3f19af31f427fd",
-   "lastmod": "2026-11-26"
+   "exact": "81d651b626f92d401b97e9791eca368443d20340",
+   "hash": "81d651b626f92d401b97e9791eca368443d20340",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/webprofusion-pty-ltd-certify-the-web.html": {
    "exact": "b55ad756f3a55a4d939ef9a0d7d5a6e4cd776608",
@@ -55841,9 +55394,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/wind-information-co-ltd-wind-financial-terminal.html": {
-   "exact": "d53508cd881a6138dd28a15e4c2e109f71c42e47",
-   "hash": "d53508cd881a6138dd28a15e4c2e109f71c42e47",
-   "lastmod": "2026-12-15"
+   "exact": "6d976e2a9f9716c8dfc5c63f06fe1bc8e8aec18e",
+   "hash": "6d976e2a9f9716c8dfc5c63f06fe1bc8e8aec18e",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/windirstat-team-windirstat.html": {
    "exact": "1dca1dfee01cf1f7dfca01eaf921ce6b04778bc3",
