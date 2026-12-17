@@ -1,9 +1,9 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261217_053034_AppCatalog.json` (exported 2026-12-17 05:30:34)  
-> **vs:** `20261116_215502_AppCatalog.json` (exported 2026-11-16 21:55:02)  
+> **Comparing:** `20261217_175335_AppCatalog.json` (exported 2026-12-17 17:53:35)  
+> **vs:** `20261117_073436_AppCatalog.json` (exported 2026-11-17 07:34:36)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-17 05:31 UTC
+> **Generated:** 2026-12-17 17:54 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 19 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 429 |
+| 🔄 Updated | 436 |
 | 🧩 Repackaged | 3 |
 
-> 119 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 116 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (19 packages)
 
@@ -33,17 +33,20 @@
 | QNAP | QNAP Qsync | QNAP Qsync (x64) | `6.2.01203` | x64 |
 | RStudio | Rstudio | RStudio 2026.11 | `2026.11.0.0` | x64 |
 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2025 | `2025.0.660` | x64 |
-| Wireshark Foundation | Wireshark | Wireshark 5.0 (x64) (EXE) | `5.0.0` | x64 |
+| Wireshark Foundation | Wireshark | Wireshark 5.0 (x64) (EXE) | `5.0.1` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.5 (x64) | `4.5.0.508` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.6 (x64) | `4.6.0.486` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.7 (x64) | `4.7.0.409` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.540` | x64 |
 
-## 🔄 Updated (429 packages)
+## 🔄 Updated (436 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
+| 2BrightSparks Ptd Ltd | CMake | CMake 4.2 (x64) | `4.2.8` | `4.2.9` | Version |
+| 2BrightSparks Ptd Ltd | CMake | CMake 4.3 (x64) | `4.3.6` | `4.3.7` | Version |
+| 2BrightSparks Ptd Ltd | CMake | CMake 4.4 (x64) | `4.4.5` | `4.4.6` | Version |
 | 3Dconnexion UK | 3DxWare 10 | 3DxWare 10 | `10.9.15.753` | `10.9.16.13` | Version |
 | 3Dflow srl | 3DF Zephyr Free | 3DF Zephyr Free version | `9.500` | `9.505` | Version |
 | 8x8 Inc. | 8x8 Work | 8x8 Work (x64) | `8.38.5.1` | `8.39.3.1` | Version |
@@ -102,6 +105,7 @@
 | ClockAssist | ClockAssist | ClockAssist | `1.1.9666.14975` | `1.1.9831.25089` | Version |
 | Cloud Software Group, Inc. | XenCenter | XenCenter | `2026.6.0` | `2026.7.0` | Version |
 | Cloudflare, Inc. | Cloudflare One Client | Cloudflare One Client | `26.8.2115.0` | `26.9.4083.0` | Version |
+| code4ward.net e.U. | Royal TS | Royal TS (x64) | `7.04.51113.0` | `26.0.1000.0` | Version, App Name, Branch, Detection rules, MSI upgrade code |
 | CoolUtils | Mail Viewer | Mail Viewer | `7.1.9810.22348` | `7.1.9842.25540` | Version |
 | CPUID, Inc | CPU-Z | CPU-Z (x64) | `3.02` | `3.02.1` | Version |
 | Creative Force | Creative Force Kelvin | Kelvin (MSI) | `6.9.0` | `6.17.0` | Version, Branch |
@@ -152,7 +156,7 @@
 | General Workings, Inc. | General Workings Streamlabs OBS | Streamlabs OBS | `1.22.4` | `1.22.6` | Version |
 | Genesys | Genesys Cloud | Genesys Cloud (x64) | `2.57.942` | `2.58.945` | Version |
 | GFI Software | Kerio Connect | Kerio Connect | `10.0.9.10320` | `10.1.0.11267` | Version |
-| GitHub, Inc. | GitHub CLI | GitHub CLI (x64) | `2.104.0` | `2.107.0` | Version |
+| GitHub, Inc. | GitHub CLI | GitHub CLI (x64) | `2.104.0` | `2.108.0` | Version |
 | GN Audio A/S | Jabra Direct | Jabra Direct (x64) (exe) | `8.4.30601` | `8.5.32302` | Version, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, Description |
 | Google | Google Chrome Remote Desktop Host | Chrome Remote Desktop Host | `157.0.8103.41` | `159.0.8154.7` | Version |
 | Google | Google Drive | Google Drive | `133.0.2.0` | `135.0.1.0` | Version |
@@ -184,11 +188,11 @@
 | JetBrains | IntelliJ IDEA Community | IntelliJ IDEA Community 2025.2 (x64) | `2025.2.6.4` | `2025.2.6.5` | Version |
 | JetBrains | JetBrains dotUltimate | dotUltimate 2025.2 | `2025.2.3` | `2025.2.6.3` | Version |
 | JetBrains | JetBrains dotUltimate | dotUltimate 2026.2 | `2026.2.4.1` | `2026.2.5.1` | Version |
-| JetBrains | TeamCity | TeamCity | `2026.2.1` | `2026.2.2` | Version |
 | JetBrains | WebStorm | WebStorm 2025.2 (x64) | `2025.2.6.3` | `2025.2.6.4` | Version |
 | JetBrains | WebStorm | WebStorm 2025.3 (x64) | `2025.3.6.2` | `2025.3.6.3` | Version |
 | JetBrains | WebStorm | WebStorm 2026.1 (x64) | `2026.1.5.1` | `2026.1.5.2` | Version |
 | JetBrains | WebStorm | WebStorm 2026.2 (x64) | `2026.2.5` | `2026.2.6` | Version |
+| John MacFarlane | Pandoc | Pandoc | `3.14` | `3.15` | Version |
 | Kai Kramer | KeyStore Explorer | KeyStore Explorer | `5.7.0` | `5.7.1` | Version |
 | Kandra Labs, Inc. | Zulip | Zulip (x64) | `5.14.2` | `5.14.3` | Version |
 | KNIME AG | KNIME Analytics Platform | KNIME Analytics Platform | `5.12.0` | `5.12.1` | Version |
@@ -241,7 +245,7 @@
 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Russian) (x64) | `18.7.6` | `18.7.7` | Version |
 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Spanish) (x64) | `18.7.6` | `18.7.7` | Version |
 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Turkish) (x64) | `18.7.6` | `18.7.7` | Version |
-| Microsoft | Microsoft On-premises data gateway | On-premises data gateway | `3000.338.3` | `3000.342.6` | Version |
+| Microsoft | Microsoft On-premises data gateway | On-premises data gateway | `3000.338.3` | `3000.346.5` | Version |
 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3101.0` | `0.102.3290.0` | Version |
 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3101.0` | `0.102.3290.0` | Version |
 | Microsoft | Microsoft SQL Server Management Studio 22 | SQL Server Management Studio 22 | `22.12.0` | `22.13.2` | Version |
@@ -260,13 +264,13 @@
 | Microsoft Corporation | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) (exe) | `2.159.1231.0` | `2.161.732.0` | Version, Branch, Publisher, Auto-Update, Locales, Install command, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
 | Microsoft Corporation | Microsoft Purview Information Protection Client | Microsoft Purview Information Protection Client (x86) (msi) | `3.2.181.0` | `3.2.181.0` | App Name, Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Return codes, Description |
 | Microsoft Corporation | Microsoft Visual Studio Code | Microsoft Visual Studio Code (x64) (exe) | `1.146.0` | `1.151.0` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
-| Microsoft Corporation | PowerShell | PowerShell 7.6 (x64) (msi) | `7.6.6` | `7.6.11.0` | Version, App Name, Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
+| Microsoft Corporation | PowerShell | PowerShell 7.6 (x64) (msi) | `7.6.9` | `7.6.11.0` | Version, App Name, Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
 | Microsoft Corporation | Remote Help | Remote Help (x64) (exe) | `5.2.1210.0` | `5.2.1284.0` | Version |
 | Mirantis, Inc | Lens Desktop | Lens Desktop | `2026.11.91422` | `2026.11.261430` | Version |
 | monday.com Ltd | monday | monday | `1.0.46.0` | `1.0.47.0` | Version |
-| MongoDB Inc. | MongoDB Compass | MongoDB Compass | `1.53.2` | `1.54.0` | Version |
-| MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.53.2` | `1.54.0` | Version |
-| MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.53.2` | `1.54.0` | Version |
+| MongoDB Inc. | MongoDB Compass | MongoDB Compass | `1.53.2` | `1.54.1` | Version |
+| MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.53.2` | `1.54.1` | Version |
+| MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.53.2` | `1.54.1` | Version |
 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `160.0` | `162.0.1` | Version |
 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `160.0` | `162.0.1` | Version |
 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `160.0` | `162.0.1` | Version |
@@ -375,22 +379,24 @@
 | NV Access Limited | NV Access NVDA | NVDA | `2026.3.1` | `2026.3.2` | Version |
 | ocenaudio | ocenaudio | ocenaudio | `3.22.2` | `3.22.4` | Version |
 | openaudible.org | OpenAudible | OpenAudible | `5.2` | `5.4` | Version |
-| OpenJS Foundation | Node.js 22 | Node.js 22 (x64) (msi) | `22.23.1` | `22.24.0` | Version, App Name, Branch, Publisher, Uninstall command, Detection rules, Description |
+| OpenJS Foundation | Node.js 22 | Node.js 22 (x64) (msi) | `22.23.5` | `22.24.0` | Version, App Name, Branch, Publisher, Uninstall command, Detection rules, Description |
 | OpenShot Studios | OpenShot Video Editor | OpenShot Video Editor (x64) | `4.1.1` | `4.3.0` | Version |
 | OpenVPN Technologies, Inc. | OpenVPN | OpenVPN (x64) | `2.7.901` | `2.7.1001` | Version |
 | Oracle | Oracle Java Runtime Environment Version 8 | Java Runtime Environment Version 8 CPU (x64) | `8.0.5110.33` | `8.0.5130.04` | Version |
 | Oracle | Oracle Java Runtime Environment Version 8 | Java Runtime Environment Version 8 CPU (x86) | `8.0.5110.33` | `8.0.5130.04` | Version |
 | Oracle | Oracle Java SE Development Kit 17 | Oracle Java SE Development Kit 17 (x64) | `17.0.21.0.3` | `17.0.21.1` | Version, Detection rules |
 | Orica Limited | SHOTPlus 6 | SHOTPlus 6 | `6.27.1.0` | `6.27.2.0` | Version |
+| ownCloud | ownCloud Desktop Client | ownCloud Desktop Client (x64) | `7.1.1.19543` | `7.2.0.20063` | Version |
 | PaperCut Software Pty Ltd | PaperCut MF | PaperCut MF 25.0 | `25.0.13.76604` | `25.0.14.77097` | Version |
 | PaperCut Software Pty Ltd | PaperCut MF | PaperCut MF 26.0 | `26.0.6.76873` | `26.0.7.77045` | Version |
 | PaperCut Software Pty Ltd | PaperCut NG | PaperCut NG 25.0 | `25.0.13.76605` | `25.0.14.77098` | Version |
 | PaperCut Software Pty Ltd | PaperCut NG | PaperCut NG 26.0 | `26.0.6.76874` | `26.0.7.77046` | Version |
-| Passmark Software | PerformanceTest | PerformanceTest (x64) | `11.1.1014.0` | `12.0.17539.0` | Version, Detection rules |
+| Passmark Software | PerformanceTest | PerformanceTest (x64) | `11.1.1014.0` | `12.0.17696.0` | Version, Detection rules |
 | PDFgear | PDFgear | PDFgear | `3.0.1` | `3.0.2` | Version |
 | PeaZip srl | PeaZip | PeaZip (x64) | `11.3.0` | `11.4.0` | Version |
 | Plex | Plex Media Server | Plex Media Server (x64) | `1.43.5.11079` | `1.43.6.11212` | Version |
 | PolderValley | SelfGuide Recorder | SelfGuide Recorder | `2.203.2.0` | `2.206.0.0` | Version |
+| Poll Everywhere | Poll Everywhere | Poll Everywhere | `4.3.2` | `4.3.3` | Version |
 | PrinterLogic | PrinterLogic Printer Installer Client | Printer Installer Client | `25.1.0.1612` | `25.1.0.1778` | Version |
 | Proton AG | Proton VPN | Proton VPN (x64) | `5.1.9` | `5.1.10` | Version |
 | PURSLANE | RustDesk | RustDesk | `1.5.3` | `1.5.5` | Version |
@@ -416,6 +422,7 @@
 | Shotcut | Shotcut | Shotcut (x64) | `26.9.27` | `26.11.15` | Version |
 | Siber Systems Inc | GoodSync 12 | GoodSync 12 | `12.11.14.4` | `12.12.1.1` | Version |
 | Siber Systems Inc | GoodSync Personal | GoodSync Personal | `12.11.14.4` | `12.12.1.1` | Version |
+| SideQuest | SideQuest | SideQuest | `1.4.2` | `1.5.0` | Version |
 | Skymatic GmbH | Cryptomator | Cryptomator | `1.19.6.6588` | `1.19.7.6591` | Version |
 | Slido | Slido | Slido | `1.23.3` | `1.24.0` | Version |
 | Smart Projects | IsoBuster | IsoBuster (x64) | `5.8` | `5.9.1` | Version |
@@ -458,19 +465,19 @@
 | VideoLAN | VLC media player | VLC media player (x64) (exe) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
 | VideoLAN | VLC media player | VLC media player (x64) (msi) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Uninstall command, Detection rules, Description |
 | Viewer Central | Project Viewer 365 | Project Viewer 365 | `26.12.1292` | `26.61.1299` | Version |
-| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1345` | `9.2.1479` | Version |
-| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1351` | `9.2.1523` | Version |
+| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1345` | `9.2.1536` | Version |
+| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1351` | `9.2.1536` | Version |
 | Waterfox | Waterfox | Waterfox (x64) | `6.7.8` | `6.7.10` | Version |
 | Wazuh Inc. | Wazuh Agent | Wazuh Agent | `4.14.10` | `5.0.0` | Version, Detection rules |
 | Wildix Inc. | Wildix Collaboration | Wildix Collaboration (EXE) | `2.8.3.444` | `2.8.5.458` | Version |
 | Wildix Inc. | Wildix Collaboration | Wildix Collaboration (MSI) | `2.8.3.444` | `2.8.5.458` | Version |
 | Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.7.0` | `26.8.0` | Version |
 | Wireshark Foundation | Wireshark | Wireshark 4.4 (x64) | `4.4.19` | `4.4.20` | Version |
-| Wireshark Foundation | Wireshark | Wireshark 4.6 (x64) | `4.6.9` | `4.6.10` | Version |
+| Wireshark Foundation | Wireshark | Wireshark 4.6 (x64) | `4.6.9` | `4.6.11` | Version |
 | Wrike.com | Wrike | Wrike (x64) | `4.6.2.3052` | `4.6.3.3073` | Version |
 | XnSoft | XnSoft XnView MP | XnView MP (x64) | `1.12.3.0` | `1.12.4.0` | Version |
 | Zandar Labs SL | Aptakube | Aptakube (x64) | `1.22.3` | `1.23.2` | Version, Branch |
-| Zoom Video Communications, Inc. | Zoom Rooms | Zoom Rooms (x64) | `7.2.5` | `7.2.6` | Version |
+| Zoom Video Communications, Inc. | Zoom Rooms | Zoom Rooms (x64) | `7.2.5` | `7.2.7` | Version |
 | Zoom Video Communications, Inc. | Zoom VDI Universal Plugin | Zoom VDI Universal Plugin (x64) | `7.0.12.27080` | `7.2.10.27220` | Version |
 | Zotero | Zotero | Zotero (x64) | `10.0.8` | `10.0.10` | Version |
 

@@ -169,9 +169,9 @@
   "cloudflare-inc-cloudflare-one-client": "2025-12-07",
   "cockos-incorporated-reaper": "2025-12-07",
   "code-sector-teracopy-for-windows": "2025-12-07",
+  "code4ward-net-e-u-royal-ts": "2026-12-17",
   "code4ward-net-e-u-royal-ts-5": "2025-12-07",
   "code4ward-net-e-u-royal-ts-6": "2025-12-07",
-  "code4ward-net-e-u-royal-ts-7": "2025-12-07",
   "cole-williams-software-limited-windows-10-codec-pack": "2025-12-07",
   "comfort-software-group-free-countdown-timer": "2025-12-07",
   "componentagro-b-v-componentagro-check-pc2web": "2025-12-07",
@@ -1139,6 +1139,29 @@
      [
       "4.5.0",
       "4.5.1",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.2.8",
+      "4.2.9",
+      1
+     ],
+     [
+      "4.3.6",
+      "4.3.7",
+      1
+     ],
+     [
+      "4.4.5",
+      "4.4.6",
       1
      ]
     ]
@@ -10237,133 +10260,21 @@
     ]
    }
   ],
-  "code4ward-net-e-u-royal-ts-7": [
+  "code4ward-net-e-u-royal-ts": [
    {
     "added": 0,
-    "date": "2026-04-15",
-    "fields": [],
+    "date": "2026-12-17",
+    "fields": [
+     "App Name",
+     "Branch",
+     "Detection rules",
+     "MSI upgrade code"
+    ],
     "removed": 0,
     "versions": [
      [
-      "7.03.51009.0",
-      "7.04.50331.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-04-25",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "7.04.50331.0",
-      "7.04.50424.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-05-26",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "7.04.50424.0",
-      "7.04.50522.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-06-23",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "7.04.50522.0",
-      "7.04.50622.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-07-22",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "7.04.50622.0",
-      "7.04.50721.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-15",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "7.04.50721.0",
-      "7.04.50814.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-20",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "7.04.50814.0",
-      "7.04.50819.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-08-21",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "7.04.50819.0",
-      "7.04.50820.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-09-24",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "7.04.50820.0",
-      "7.04.50922.0",
-      1
-     ]
-    ]
-   },
-   {
-    "added": 0,
-    "date": "2026-11-16",
-    "fields": [],
-    "removed": 0,
-    "versions": [
-     [
-      "7.04.50922.0",
       "7.04.51113.0",
+      "26.0.1000.0",
       1
      ]
     ]
@@ -20149,6 +20060,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.107.0",
+      "2.108.0",
+      1
+     ]
+    ]
    }
   ],
   "glueckkanja-gab-ag-konnekt": [
@@ -25013,6 +24937,19 @@
      [
       "3.13",
       "3.14",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.14",
+      "3.15",
       1
      ]
     ]
@@ -30697,6 +30634,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3000.342.6",
+      "3000.346.5",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-openjdk": [
@@ -33309,6 +33259,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.54.0",
+      "1.54.1",
+      1
+     ]
+    ]
    }
   ],
   "mongodb-inc-mongodb-compass-isolated-edition": [
@@ -33532,6 +33495,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.54.0",
+      "1.54.1",
+      1
+     ]
+    ]
    }
   ],
   "mongodb-inc-mongodb-compass-readonly-edition": [
@@ -33752,6 +33728,19 @@
      [
       "1.53.4",
       "1.54.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.54.0",
+      "1.54.1",
       1
      ]
     ]
@@ -38173,6 +38162,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.1.1.19543",
+      "7.2.0.20063",
+      1
+     ]
+    ]
    }
   ],
   "paessler-ag-prtg-desktop": [
@@ -38638,6 +38640,19 @@
      [
       "11.1.1014.0",
       "12.0.17539.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "12.0.17539.0",
+      "12.0.17696.0",
       1
      ]
     ]
@@ -39224,6 +39239,19 @@
      [
       "4.3.1",
       "4.3.2",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.3.2",
+      "4.3.3",
       1
      ]
     ]
@@ -42702,6 +42730,19 @@
      [
       "1.4.1",
       "1.4.2",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.4.2",
+      "1.5.0",
       1
      ]
     ]
@@ -48074,6 +48115,24 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.2.1479",
+      "9.2.1536",
+      1
+     ],
+     [
+      "9.2.1523",
+      "9.2.1536",
+      1
+     ]
+    ]
    }
   ],
   "visual-paradigm-international-ltd-visual-paradigm-project-viewer": [
@@ -49254,6 +49313,24 @@
     "fields": [],
     "removed": 0,
     "versions": []
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.6.10",
+      "4.6.11",
+      1
+     ],
+     [
+      "5.0.0",
+      "5.0.1",
+      1
+     ]
+    ]
    }
   ],
   "wrike-com-wrike": [
@@ -50483,6 +50560,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-17",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.2.6",
+      "7.2.7",
+      1
+     ]
+    ]
    }
   ],
   "zoom-video-communications-inc-zoom-vdi-universal-plugin": [
@@ -50910,7 +51000,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261217_053034_AppCatalog.json",
+ "history_through": "20261217_175335_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -50919,14 +51009,14 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "9565219120bd000fc3d03b8b6881f0d76d2ef7ac",
-   "hash": "741c4b2898f3e693bb99d19ed8287a5dcc5e3162",
+   "exact": "b8726dc1f994e2581fab0e6c32d19e5bb2ed25f1",
+   "hash": "a7bf7c321175c5a8786dd43a6fb50c1fdebe9054",
    "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
-   "exact": "7ad778eb550085f9e1eee5fe4606b5da49e6a7db",
-   "hash": "7ad778eb550085f9e1eee5fe4606b5da49e6a7db",
-   "lastmod": "2026-12-03"
+   "exact": "951916d507a36d10e273824d7803a1dd0ac6713d",
+   "hash": "951916d507a36d10e273824d7803a1dd0ac6713d",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-syncbackfree.html": {
    "exact": "ae4584f7381e9ca3381342f2d6b46441e0b91f45",
@@ -51769,19 +51859,19 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/code4ward-net-e-u-royal-ts-5.html": {
-   "exact": "b7e07a25093be6d0aed634752abaf4318227c3b7",
-   "hash": "b7e07a25093be6d0aed634752abaf4318227c3b7",
-   "lastmod": "2026-11-05"
+   "exact": "71f7f8298163a1fa5690f65282d8ac3778670b7a",
+   "hash": "71f7f8298163a1fa5690f65282d8ac3778670b7a",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/code4ward-net-e-u-royal-ts-6.html": {
-   "exact": "eeac4370e314233da3ffec66e6e2cde3add10b54",
-   "hash": "eeac4370e314233da3ffec66e6e2cde3add10b54",
-   "lastmod": "2026-11-05"
+   "exact": "1a213b16b85210904ff4e837d25264f2c821f583",
+   "hash": "1a213b16b85210904ff4e837d25264f2c821f583",
+   "lastmod": "2026-12-17"
   },
-  "https://eam.drung.dev/apps/code4ward-net-e-u-royal-ts-7.html": {
-   "exact": "91792c6a58d5d11802eca1522cac622505373e89",
-   "hash": "91792c6a58d5d11802eca1522cac622505373e89",
-   "lastmod": "2026-11-16"
+  "https://eam.drung.dev/apps/code4ward-net-e-u-royal-ts.html": {
+   "exact": "c2c2ef38b01e6f201b8abdb73ff05c23752a4b1c",
+   "hash": "c2c2ef38b01e6f201b8abdb73ff05c23752a4b1c",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/cole-williams-software-limited-windows-10-codec-pack.html": {
    "exact": "3b378b0135bce519b37f7b46849c80bebf1be569",
@@ -52479,9 +52569,9 @@
    "lastmod": "2026-11-08"
   },
   "https://eam.drung.dev/apps/github-inc-github-cli.html": {
-   "exact": "b63cda1354492cf5e81c249e834b8cba90d9e40f",
-   "hash": "b63cda1354492cf5e81c249e834b8cba90d9e40f",
-   "lastmod": "2026-12-12"
+   "exact": "b857f3f045a39890c02a831b2a3ce1b1e58f8103",
+   "hash": "b857f3f045a39890c02a831b2a3ce1b1e58f8103",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/glavsoft-llc-remote-ripple.html": {
    "exact": "a34b99d21eedde73399f8409ed60505dc1c99259",
@@ -52899,9 +52989,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/john-macfarlane-pandoc.html": {
-   "exact": "59b8736c78fa3f4bcae73b2de38e9a928e06deef",
-   "hash": "59b8736c78fa3f4bcae73b2de38e9a928e06deef",
-   "lastmod": "2026-11-12"
+   "exact": "4e16c801f1d5d6ea0d652ebe08ddf46b25402c1b",
+   "hash": "4e16c801f1d5d6ea0d652ebe08ddf46b25402c1b",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/junction-networks-onsip.html": {
    "exact": "4fefead6e536d10ae1e576906703bbbb44561abc",
@@ -53489,8 +53579,8 @@
    "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-on-premises-data-gateway.html": {
-   "exact": "db27e541d0210a72986be99fff995fd2a9f6a0c1",
-   "hash": "db27e541d0210a72986be99fff995fd2a9f6a0c1",
+   "exact": "5cc305494f78674f98fbf8c691e48bfc06bab35e",
+   "hash": "5cc305494f78674f98fbf8c691e48bfc06bab35e",
    "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/microsoft-onenote.html": {
@@ -53754,19 +53844,19 @@
    "lastmod": "2026-11-17"
   },
   "https://eam.drung.dev/apps/mongodb-inc-mongodb-compass-isolated-edition.html": {
-   "exact": "51aab4f5d30ad757f3c582f7f7430262482ac986",
-   "hash": "51aab4f5d30ad757f3c582f7f7430262482ac986",
-   "lastmod": "2026-12-16"
+   "exact": "b18047124638a28e64dc56ee6aac6d4620a0b507",
+   "hash": "b18047124638a28e64dc56ee6aac6d4620a0b507",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/mongodb-inc-mongodb-compass-readonly-edition.html": {
-   "exact": "ded2ba5f13c3186ad4d525d2b3c637d62c575a36",
-   "hash": "ded2ba5f13c3186ad4d525d2b3c637d62c575a36",
-   "lastmod": "2026-12-16"
+   "exact": "e6394fdc534cdd6d3235e452660a93ec98c14253",
+   "hash": "e6394fdc534cdd6d3235e452660a93ec98c14253",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/mongodb-inc-mongodb-compass.html": {
-   "exact": "febdb7401c2b4cf8ab8edc0ec15714b6e30cb292",
-   "hash": "febdb7401c2b4cf8ab8edc0ec15714b6e30cb292",
-   "lastmod": "2026-12-16"
+   "exact": "b1a9f14d793a0cf2df1511f9613b4856ee8fbed1",
+   "hash": "b1a9f14d793a0cf2df1511f9613b4856ee8fbed1",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/moos-project-viewer.html": {
    "exact": "0d61b20e896cfb290d160fa76df94f5ceaba42dd",
@@ -54114,9 +54204,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/owncloud-desktop-client.html": {
-   "exact": "0289f57289d6f00c0e38f0fb127a612cafef18fd",
-   "hash": "0289f57289d6f00c0e38f0fb127a612cafef18fd",
-   "lastmod": "2026-11-05"
+   "exact": "e61c61ff51d75553251a79e7f607d70f29f5f383",
+   "hash": "e61c61ff51d75553251a79e7f607d70f29f5f383",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/paessler-ag-prtg-desktop.html": {
    "exact": "87baebbafc57df89e8956cfe42c77c9a6070915a",
@@ -54164,9 +54254,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/passmark-software-performancetest.html": {
-   "exact": "11b04f51483c0b60550430d5ab2f6a1fce8f71b4",
-   "hash": "11b04f51483c0b60550430d5ab2f6a1fce8f71b4",
-   "lastmod": "2026-12-03"
+   "exact": "e9220483f335b55d7e3e906edf291caa0687599a",
+   "hash": "e9220483f335b55d7e3e906edf291caa0687599a",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/password-safe-3.html": {
    "exact": "11e25e80bcf45f6b14b3de56ec1b5499bcccf46e",
@@ -54259,9 +54349,9 @@
    "lastmod": "2026-12-02"
   },
   "https://eam.drung.dev/apps/poll-everywhere.html": {
-   "exact": "55b4d039f68d477b67fd4c15d237e5b3bc9bea23",
-   "hash": "55b4d039f68d477b67fd4c15d237e5b3bc9bea23",
-   "lastmod": "2026-11-05"
+   "exact": "0c650cac006dc073bdc420abd422622190cdd55b",
+   "hash": "0c650cac006dc073bdc420abd422622190cdd55b",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/portswigger-burp-suite-community-edition.html": {
    "exact": "e2e978927778e3c0be3b1373936df3daa91bcc45",
@@ -54364,8 +54454,8 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "1588a2afad4396b359e6012d675702b32f247348",
-   "hash": "e94d6646a7870d6441a389ce66bd1848ef459b78",
+   "exact": "ee0a50fc034fdd80c6842723c6d8bb81e5e0b1e5",
+   "hash": "2d49a1b389840eab89a325e58b52fd24666fad89",
    "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
@@ -54634,9 +54724,9 @@
    "lastmod": "2026-11-13"
   },
   "https://eam.drung.dev/apps/sidequest.html": {
-   "exact": "a54b8cca7c608f78f1f2dd52baa6637234dd3d0b",
-   "hash": "a54b8cca7c608f78f1f2dd52baa6637234dd3d0b",
-   "lastmod": "2026-11-05"
+   "exact": "a363b4ebdb86318d7bb8627c21f9face08cd9e77",
+   "hash": "a363b4ebdb86318d7bb8627c21f9face08cd9e77",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/signiant-inc-signiant-app.html": {
    "exact": "6f6b85e3393a03dbc59f03ba2cc3028dabc84cb7",
@@ -55254,9 +55344,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/vim-developers-vim.html": {
-   "exact": "dd68fd4c42f61eaeb1d54524afe4f49d7cec1c4e",
-   "hash": "dd68fd4c42f61eaeb1d54524afe4f49d7cec1c4e",
-   "lastmod": "2026-12-16"
+   "exact": "d65e7cfc8e54e59df0b34ffc45fc6c5d891b4a8e",
+   "hash": "d65e7cfc8e54e59df0b34ffc45fc6c5d891b4a8e",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/visual-paradigm-international-ltd-visual-paradigm-project-viewer.html": {
    "exact": "1e41dae31d5af6a6e52272b72e12ff2ff359515c",
@@ -55409,9 +55499,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/wireshark-foundation-wireshark.html": {
-   "exact": "df064cf03b5dc3392992b40d4bff44310b21edcf",
-   "hash": "df064cf03b5dc3392992b40d4bff44310b21edcf",
-   "lastmod": "2026-12-04"
+   "exact": "5245c17b06d669f4fc1e225524f599707acacfff",
+   "hash": "5245c17b06d669f4fc1e225524f599707acacfff",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/wix-toolset-3.html": {
    "exact": "701ae448cd41327a4e95a0f5d205cd2a2035bb61",
@@ -55539,9 +55629,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/zoom-video-communications-inc-zoom-rooms.html": {
-   "exact": "c54c728c6bd4c37547aabc41bdf73acb2857bb29",
-   "hash": "c54c728c6bd4c37547aabc41bdf73acb2857bb29",
-   "lastmod": "2026-12-02"
+   "exact": "fd8a11b6ace0e8d2260ceebde350c10a256b9898",
+   "hash": "fd8a11b6ace0e8d2260ceebde350c10a256b9898",
+   "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/zoom-video-communications-inc-zoom-vdi-universal-plugin.html": {
    "exact": "df62d583a24a6718b828554e612ee2ea20115cda",

@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261217_053034_AppCatalog.json` (exported 2026-12-17 05:30:34)  
+> **Comparing:** `20261217_175335_AppCatalog.json` (exported 2026-12-17 17:53:35)  
 > **vs:** `20261210_024801_AppCatalog.json` (exported 2026-12-10 02:48:01)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-17 05:31 UTC
+> **Generated:** 2026-12-17 17:54 UTC
 
 ## Summary
 
@@ -11,7 +11,7 @@
 |--------|------:|
 | ✅ Added | 5 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 175 |
+| 🔄 Updated | 188 |
 | 🧩 Repackaged | 4 |
 
 > 130 further packages got a new package id with no change to the catalog entry or the deployment details.
@@ -26,10 +26,13 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.540` | x64 |
 
-## 🔄 Updated (175 packages)
+## 🔄 Updated (188 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
+| 2BrightSparks Ptd Ltd | CMake | CMake 4.2 (x64) | `4.2.8` | `4.2.9` | Version |
+| 2BrightSparks Ptd Ltd | CMake | CMake 4.3 (x64) | `4.3.6` | `4.3.7` | Version |
+| 2BrightSparks Ptd Ltd | CMake | CMake 4.4 (x64) | `4.4.5` | `4.4.6` | Version |
 | 8x8 Inc. | 8x8 Work | 8x8 Work (x64) | `8.38.5.1` | `8.39.3.1` | Version |
 | Amazon | AWS SAM command line interface | AWS SAM command line interface | `1.174.1` | `1.175.0` | Version |
 | Amazon Web Services | AWS Session Manager Plugin | AWS Session Manager Plugin | `1.2.896.0` | `1.2.936.0` | Version |
@@ -43,6 +46,7 @@
 | Boris Eyrich Software | Artweaver Free | Artweaver Free | `8.1.7.4304` | `8.1.8.4479` | Version |
 | Box, Inc. | Box Drive | Box Drive (x64) (msi) | `2.56.275` | `2.56.275` | Branch, Publisher, Auto-Update, Install command, Uninstall command, Detection rules, Description |
 | Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.100.62` | `1.101.63` | Version |
+| code4ward.net e.U. | Royal TS | Royal TS (x64) | `7.04.51113.0` | `26.0.1000.0` | Version, App Name, Branch, Detection rules, MSI upgrade code |
 | CoolUtils | Mail Viewer | Mail Viewer | `7.1.9831.25371` | `7.1.9842.25540` | Version |
 | Creative Force | Creative Force Kelvin | Kelvin (MSI) | `6.16.1` | `6.17.0` | Version, Branch |
 | Creative Force | Creative Force Triad | Triad (EXE) | `4.6.0` | `4.8.0` | Version, Branch, Install command, Uninstall command |
@@ -65,7 +69,7 @@
 | Foxit Software | Foxit PDF Reader | Foxit PDF Reader (Multi-Language) (x64) (MSI) | `2026.2.2.39862` | `2026.2.2.39862` | Locales |
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (EXE) | `3.82.4` | `3.84.1` | Version |
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (MSI) | `3.82.4` | `3.84.1` | Version |
-| GitHub, Inc. | GitHub CLI | GitHub CLI (x64) | `2.106.1` | `2.107.0` | Version |
+| GitHub, Inc. | GitHub CLI | GitHub CLI (x64) | `2.106.1` | `2.108.0` | Version |
 | GN Audio A/S | Jabra Direct | Jabra Direct (x64) (exe) | `8.5.32302` | `8.5.32302` | Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, Description |
 | Google | Google Chrome Remote Desktop Host | Chrome Remote Desktop Host | `157.0.8103.41` | `159.0.8154.7` | Version |
 | Google | Google Drive | Google Drive | `134.0.1.0` | `135.0.1.0` | Version |
@@ -75,6 +79,7 @@
 | Ideamerit s.r.o. | Luna Modeler | Luna Modeler | `15.0.0` | `16.0.0` | Version |
 | Inknoe | ClassPoint | ClassPoint (x64) | `2.11.32.0` | `2.11.33.0` | Version |
 | Intermedia.net, Inc. | Intermedia Unite | Intermedia Unite (x64) | `2.34.121.0` | `2.35.27.0` | Version |
+| John MacFarlane | Pandoc | Pandoc | `3.14` | `3.15` | Version |
 | Krisp | Krisp | Krisp 3.x | `3.20.5` | `3.20.9` | Version |
 | Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.10.11` | `8.11.11` | Version |
 | Mattermost Inc. | Mattermost Desktop | Mattermost Desktop (x64) | `6.4.1` | `6.4.3` | Version |
@@ -85,7 +90,7 @@
 | Microsoft | Microsoft Edge | Microsoft Edge (x64) (msi) | `149.0.4022.96` | `159.0.4402.55` | Version, App Name, Branch, Uninstall command, Description |
 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `160.0.4443.8` | `160.0.4443.21` | Version |
 | Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `161.0.4451.0` | `161.0.4465.0` | Version |
-| Microsoft | Microsoft On-premises data gateway | On-premises data gateway | `3000.342.5` | `3000.342.6` | Version |
+| Microsoft | Microsoft On-premises data gateway | On-premises data gateway | `3000.342.5` | `3000.346.5` | Version |
 | Microsoft | Microsoft SQL Server Management Studio 22 | SQL Server Management Studio 22 | `22.13.0` | `22.13.2` | Version |
 | Microsoft | Microsoft Visual Studio 2022 Community | Microsoft Visual Studio 2022 Community | `17.14.37930.15` | `17.14.38010.16` | Version |
 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (Current) | `17.14.37930.15` | `17.14.38010.16` | Version |
@@ -99,9 +104,9 @@
 | Microsoft Corporation | Microsoft Visual Studio Code | Microsoft Visual Studio Code (x64) (exe) | `1.150.0` | `1.151.0` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
 | Microsoft Corporation | PowerShell | PowerShell 7.6 (x64) (msi) | `7.6.10` | `7.6.11.0` | Version, App Name, Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
 | Microsoft Corporation | Remote Help | Remote Help (x64) (exe) | `5.2.1210.0` | `5.2.1284.0` | Version |
-| MongoDB Inc. | MongoDB Compass | MongoDB Compass | `1.53.4` | `1.54.0` | Version |
-| MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.53.4` | `1.54.0` | Version |
-| MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.53.4` | `1.54.0` | Version |
+| MongoDB Inc. | MongoDB Compass | MongoDB Compass | `1.53.4` | `1.54.1` | Version |
+| MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.53.4` | `1.54.1` | Version |
+| MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.53.4` | `1.54.1` | Version |
 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `162.0` | `162.0.1` | Version |
 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `162.0` | `162.0.1` | Version |
 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `162.0` | `162.0.1` | Version |
@@ -156,6 +161,9 @@
 | NoMachine | NoMachine Enterprise Desktop | NoMachine Enterprise Desktop (x64) | `10.2.3` | `10.3.10` | Version |
 | ocenaudio | ocenaudio | ocenaudio | `3.22.3` | `3.22.4` | Version |
 | OpenJS Foundation | Node.js 22 | Node.js 22 (x64) (msi) | `22.23.5` | `22.24.0` | Version, App Name, Branch, Publisher, Uninstall command, Detection rules, Description |
+| ownCloud | ownCloud Desktop Client | ownCloud Desktop Client (x64) | `7.1.1.19543` | `7.2.0.20063` | Version |
+| Passmark Software | PerformanceTest | PerformanceTest (x64) | `12.0.17539.0` | `12.0.17696.0` | Version |
+| Poll Everywhere | Poll Everywhere | Poll Everywhere | `4.3.2` | `4.3.3` | Version |
 | PrinterLogic | PrinterLogic Printer Installer Client | Printer Installer Client | `25.1.0.1612` | `25.1.0.1778` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Traditional) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Danish) (x64) | `7.23` | `7.30` | Version |
@@ -177,6 +185,7 @@
 | Shotcut | Shotcut | Shotcut (x64) | `26.9.27` | `26.11.15` | Version |
 | Siber Systems Inc | GoodSync 12 | GoodSync 12 | `12.11.14.4` | `12.12.1.1` | Version |
 | Siber Systems Inc | GoodSync Personal | GoodSync Personal | `12.11.14.4` | `12.12.1.1` | Version |
+| SideQuest | SideQuest | SideQuest | `1.4.2` | `1.5.0` | Version |
 | Slido | Slido | Slido | `1.23.3` | `1.24.0` | Version |
 | Smart Projects | IsoBuster | IsoBuster (x64) | `5.9` | `5.9.1` | Version |
 | SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3337.0` | `10.0.3340.0` | Version |
@@ -198,10 +207,14 @@
 | VideoLAN | VLC media player | VLC media player (x64) (exe) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
 | VideoLAN | VLC media player | VLC media player (x64) (msi) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Uninstall command, Detection rules, Description |
 | Viewer Central | Project Viewer 365 | Project Viewer 365 | `26.12.1292` | `26.61.1299` | Version |
-| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1499` | `9.2.1523` | Version |
+| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1479` | `9.2.1536` | Version |
+| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1499` | `9.2.1536` | Version |
 | Wazuh Inc. | Wazuh Agent | Wazuh Agent | `4.14.11` | `5.0.0` | Version, Detection rules |
 | Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.7.0` | `26.8.0` | Version |
+| Wireshark Foundation | Wireshark | Wireshark 4.6 (x64) | `4.6.10` | `4.6.11` | Version |
+| Wireshark Foundation | Wireshark | Wireshark 5.0 (x64) (EXE) | `5.0.0` | `5.0.1` | Version |
 | XnSoft | XnSoft XnView MP | XnView MP (x64) | `1.12.3.0` | `1.12.4.0` | Version |
+| Zoom Video Communications, Inc. | Zoom Rooms | Zoom Rooms (x64) | `7.2.6` | `7.2.7` | Version |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.5 (x64) | `4.5.0.495` | `4.5.0.508` | Version |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.6 (x64) | `4.6.0.351` | `4.6.0.486` | Version |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.7 (x64) | `4.7.0.168` | `4.7.0.409` | Version |
