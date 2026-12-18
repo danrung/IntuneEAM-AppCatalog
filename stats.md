@@ -1,18 +1,18 @@
 # App Catalog Statistics
 
-> **Source:** `20261218_045556_AppCatalog.json` (exported 2026-12-18 04:55:56)  
-> **Generated:** 2026-12-18 04:56 UTC
+> **Source:** `20261218_173802_AppCatalog.json` (exported 2026-12-18 17:38:02)  
+> **Generated:** 2026-12-18 17:39 UTC
 
 ## Summary
 
 | Metric | Value |
 |--------|------:|
-| Total Packages | **1,614** |
-| Unique Apps (Publisher + Name) | 937 |
+| Total Packages | **1,615** |
+| Unique Apps (Publisher + Name) | 938 |
 | Unique Products (by Product ID) | 935 |
-| Publishers | 503 |
+| Publishers | 505 |
 | Auto-Update Capable | 373 (23.1%) |
-| Not Auto-Update Capable | 1,241 (76.9%) |
+| Not Auto-Update Capable | 1,242 (76.9%) |
 | Available Locales | 88 |
 | Multi-Locale Packages | 1 |
 | Packages Without Architecture | 0 |
@@ -21,8 +21,8 @@
 
 | Rank | Publisher | Packages | Share |
 |-----:|-----------|--------:|------:|
-| 1 | Mozilla | 256 | 15.9% |
-| 2 | Microsoft | 177 | 11.0% |
+| 1 | Mozilla | 255 | 15.8% |
+| 2 | Microsoft | 176 | 10.9% |
 | 3 | The Document Foundation | 59 | 3.7% |
 | 4 | JetBrains | 50 | 3.1% |
 | 5 | PaperCut Software Pty Ltd | 32 | 2.0% |
@@ -36,7 +36,7 @@
 
 | Architecture | Packages | Share |
 |--------------|--------:|------:|
-| x64 | 1,304 | 80.8% |
+| x64 | 1,305 | 80.8% |
 | x86,x64 | 310 | 19.2% |
 
 ## Available Locales

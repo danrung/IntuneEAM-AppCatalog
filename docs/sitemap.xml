@@ -250,7 +250,7 @@
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/atlassian-inc-atlassian-companion.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/atlassian-inc-atlassian-confluence.html</loc>
@@ -258,7 +258,7 @@
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/atomi-systems-inc-atomi-systems-activepresenter.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/atomi-systems-inc-saola-animate.html</loc>
@@ -809,32 +809,32 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
-    <loc>https://eam.drung.dev/apps/dell-inc-dell-command-update-windows-universal-application.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <loc>https://eam.drung.dev/apps/dell-inc-dell-command-update-windows-universal.html</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/dell-inc-dell-display-manager.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/dell-inc-dell-emc-system-update.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/dell-inc-dell-peripheral-manager.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/dell-inc-dell-supportassist.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/dell-inc-displaylink-dock-driver.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/dell-inc-rvtools.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/devolutions-inc-devolutions-launcher.html</loc>
@@ -1014,7 +1014,7 @@
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/egnyte-inc-egnyte-connect-desktop-app.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/egnyte-inc-egnyte-webedit.html</loc>
@@ -1454,11 +1454,11 @@
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/international-geogebra-institute-geogebra-5.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/international-geogebra-institute-geogebra-6.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/interpromo-gmbh-4k-video-downloader.html</loc>
@@ -1546,7 +1546,7 @@
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/jetbrains-dotultimate.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/jetbrains-dotultimate-2023.html</loc>
@@ -1617,8 +1617,8 @@
     <lastmod>2026-11-16</lastmod>
   </url>
   <url>
-    <loc>https://eam.drung.dev/apps/keepassxc.html</loc>
-    <lastmod>2026-11-05</lastmod>
+    <loc>https://eam.drung.dev/apps/keepassxc-team-keepassxc.html</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/keeper.html</loc>
@@ -1646,7 +1646,7 @@
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/kovid-goyal-calibre.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/kpn-desktop-integratie.html</loc>
@@ -1965,6 +1965,10 @@
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
+    <loc>https://eam.drung.dev/apps/microsoft-corporation-microsoft-net-sdk-8-0.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://eam.drung.dev/apps/microsoft-corporation-microsoft-net-sdk-9-0.html</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
@@ -2042,10 +2046,6 @@
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/microsoft-net-runtime-7-0.html</loc>
-    <lastmod>2026-12-18</lastmod>
-  </url>
-  <url>
-    <loc>https://eam.drung.dev/apps/microsoft-net-sdk-8-0.html</loc>
     <lastmod>2026-12-18</lastmod>
   </url>
   <url>
@@ -2294,7 +2294,7 @@
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/mozilla-firefox.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/mozilla-firefox-esr-102.html</loc>
@@ -2366,7 +2366,7 @@
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/netbird-gmbh-netbird.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://eam.drung.dev/apps/netsetman-gmbh-netsetman.html</loc>

@@ -1,35 +1,41 @@
 # Catalog Changes — Latest vs Previous
 
-> **Comparing:** `20261218_045556_AppCatalog.json` (exported 2026-12-18 04:55:56)  
-> **vs:** `20261217_175335_AppCatalog.json` (exported 2026-12-17 17:53:35)  
-> **Span:** 11 hours between exports  
-> **Generated:** 2026-12-18 04:56 UTC
+> **Comparing:** `20261218_173802_AppCatalog.json` (exported 2026-12-18 17:38:02)  
+> **vs:** `20261218_045556_AppCatalog.json` (exported 2026-12-18 04:55:56)  
+> **Span:** 12 hours between exports  
+> **Generated:** 2026-12-18 17:39 UTC
 
 ## Summary
 
 | Change | Count |
 |--------|------:|
-| ✅ Added | 0 |
+| ✅ Added | 1 |
 | ❌ Removed | 0 |
 | 🔄 Updated | 10 |
 | 🧩 Repackaged | 1 |
 
-> 10 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 81 further packages got a new package id with no change to the catalog entry or the deployment details.
+
+## ✅ Added (1 packages)
+
+| Publisher | App | Branch | Version | Architecture |
+|-----------|-----|--------|---------|:------------:|
+| Egnyte, Inc. | Egnyte Connect Desktop App | Egnyte Connect Desktop App (x64) | `4.10.0.217` | x64 |
 
 ## 🔄 Updated (10 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
-| Amazon Web Services Developer Relations | Amazon AWS Command Line Interface | AWS Command Line Interface (x64) | `1.46.3` | `1.46.4` | Version |
-| Citrix Systems, Inc. | Citrix Workspace | Citrix Workspace (x64) (exe) | `26.3.20.31` | `26.10.0.31` | Version, App Name, Branch, Publisher, Architecture, Installer type, Install command, Uninstall command, Detection rules, Description |
-| ClockAssist | ClockAssist | ClockAssist | `1.1.9831.25089` | `1.1.9847.26297` | Version |
-| Dell, Inc. | Dell Command Update | Dell Command Update (x64) | `5.5.0` | `5.7.2` | Version, Install command |
-| Draftable | Draftable Desktop | Draftable Desktop (Per Machine) | `26.12.0` | `26.12.1` | Version |
-| Google LLC | Google Drive | Google Drive (x64) (exe) | `135.0.1.0` | `135.0.1.0` | Branch, Publisher, Installer type, Uninstall command, Return codes, Description |
-| Microsoft Corporation | Microsoft .NET SDK 9.0 | Microsoft .NET SDK 9.0 (x64) (exe) | `9.0.321` | `9.0.321` | Branch, Publisher, Installer type, Detection rules, Description |
-| Oracle America, Inc. | Java SE Runtime Environment 8 | Java SE Runtime Environment 8 (x64) (exe) | `8.0.5130.04` | `8.0.5130.4` | Version, App Name, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
-| Oracle America, Inc. | Java SE Runtime Environment 8 | Java SE Runtime Environment 8 (x86) (exe) | `8.0.5130.04` | `8.0.5130.4` | Version, App Name, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
-| The Git Development Community | Git | Git (x64) (exe) | `2.56.1.2` | `2.56.1.2` | Branch, Auto-Update, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
+| Atlassian Inc | Atlassian Companion | Atlassian Companion | `3.4.0` | `3.4.1` | Version |
+| Dell Inc. | Dell Command | Update (Windows Universal) | Dell Command | Update (Windows Universal) (x64) (exe) | `5.5.0` | `5.7.2` | Version, App Name, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
+| International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.938.0` | `5.4.940.0` | Version |
+| International GeoGebra Institute | GeoGebra 6 | GeoGebra 6 | `6.0.937.0` | `6.0.940.0` | Version |
+| JetBrains | JetBrains dotUltimate | dotUltimate 2026.2 | `2026.2.5.1` | `2026.2.6` | Version |
+| KeePassXC Team | KeePassXC | KeePassXC (x64) (msi) | `2.8.0` | `2.8.0` | Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
+| Kovid Goyal | Calibre | Calibre (x64) | `9.20.0` | `9.21.0` | Version |
+| Microsoft Corporation | Microsoft .NET SDK 8.0 | Microsoft .NET SDK 8.0 (x64) (exe) | `8.4.2826.52802` | `8.4.2826.52802` | Branch, Publisher, Installer type, Detection rules, Description |
+| Mozilla Foundation | Mozilla Firefox | Firefox (en-US) (x64) (exe) | `162.0.1` | `162.0.1` | Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
+| NetBird GmbH | NetBird | NetBird | `0.85.1` | `0.85.2` | Version |
 
 ## 🧩 Repackaged (1 package)
 
@@ -37,5 +43,5 @@ Same branch and version, new package, and the deployment template Intune creates
 
 | Publisher | App | Branch | Version | Changed |
 |-----------|-----|--------|:-------:|---------|
-| Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.8.0` | Uninstall command, Detection rules, MSI product code, Installer size |
+| Atomi Systems, Inc. | Atomi Systems ActivePresenter | ActivePresenter | `9.4.2` | Installer size |
 
