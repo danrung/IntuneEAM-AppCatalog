@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261218_173802_AppCatalog.json` (exported 2026-12-18 17:38:02)  
+> **Comparing:** `20261219_044739_AppCatalog.json` (exported 2026-12-19 04:47:39)  
 > **vs:** `20261211_054220_AppCatalog.json` (exported 2026-12-11 05:42:20)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-18 17:39 UTC
+> **Generated:** 2026-12-19 04:48 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 4 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 184 |
-| 🧩 Repackaged | 4 |
+| 🔄 Updated | 195 |
+| 🧩 Repackaged | 5 |
 
-> 120 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 119 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (4 packages)
 
@@ -25,7 +25,7 @@
 | Egnyte, Inc. | Egnyte Connect Desktop App | Egnyte Connect Desktop App (x64) | `4.10.0.217` | x64 |
 | QNAP | QNAP Qsync | QNAP Qsync (x64) | `6.2.01203` | x64 |
 
-## 🔄 Updated (184 packages)
+## 🔄 Updated (195 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -45,6 +45,7 @@
 | Blender Foundation | Blender | Blender 5.2 LTS (x64) | `5.2.5` | `5.2.6` | Version |
 | Boris Eyrich Software | Artweaver Free | Artweaver Free | `8.1.7.4304` | `8.1.8.4479` | Version |
 | Box, Inc. | Box Drive | Box Drive (x64) (msi) | `2.56.275` | `2.56.275` | Branch, Publisher, Auto-Update, Install command, Uninstall command, Detection rules, Description |
+| Caphyon | Caphyon Advanced Installer | Advanced Installer | `24.2.1` | `24.3` | Version |
 | Citrix Systems, Inc. | Citrix Workspace | Citrix Workspace (x64) (exe) | `26.3.20.31` | `26.10.0.31` | Version, App Name, Branch, Publisher, Architecture, Installer type, Install command, Uninstall command, Detection rules, Description |
 | ClockAssist | ClockAssist | ClockAssist | `1.1.9831.25089` | `1.1.9847.26297` | Version |
 | code4ward.net e.U. | Royal TS | Royal TS (x64) | `7.04.51113.0` | `26.0.1000.0` | Version, App Name, Branch, Detection rules, MSI upgrade code |
@@ -55,7 +56,7 @@
 | Datadog | Datadog Agent | Datadog Agent | `7.86.1` | `7.86.2` | Version |
 | Dell Inc. | Dell Command | Update (Windows Universal) | Dell Command | Update (Windows Universal) (x64) (exe) | `5.5.0` | `5.7.2` | Version, App Name, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
 | Dell, Inc. | Dell Command Update | Dell Command Update (x64) | `5.5.0` | `5.7.2` | Version, Install command |
-| Devolutions inc | Devolutions Launcher | Devolutions Launcher (MSI) | `2027.1.5.0` | `2027.1.6.0` | Version |
+| Devolutions inc | Devolutions Launcher | Devolutions Launcher (MSI) | `2027.1.5.0` | `2027.1.7.0` | Version |
 | Devolutions inc | Devolutions Remote Desktop Manager | Remote Desktop Manager (x64) | `2027.1.5.0` | `2027.1.6.0` | Version |
 | DigiDNA SARL | iMazing | iMazing | `3.7.0.0` | `3.7.1.0` | Version |
 | Draftable | Draftable Desktop | Draftable Desktop (Per Machine) | `26.12.0` | `26.12.1` | Version |
@@ -69,6 +70,7 @@
 | GitHub, Inc. | GitHub CLI | GitHub CLI (x64) | `2.106.1` | `2.108.0` | Version |
 | GN Audio A/S | Jabra Direct | Jabra Direct (x64) (exe) | `8.5.32302` | `8.5.32302` | Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, Description |
 | Google | Google Drive File Stream | Google Drive File Stream | `134.0.1.0` | `135.0.1.0` | Version |
+| Google LLC | Google Chrome | Google Chrome (x64) (msi) | `158.0.8127.108` | `159.0.8154.113` | Version |
 | Google LLC | Google Drive | Google Drive (x64) (exe) | `134.0.1.0` | `135.0.1.0` | Version, Branch, Publisher, Installer type, Uninstall command, Return codes, Description |
 | HARMAN International | Adobe AIR | Adobe AIR | `51.5.1.2` | `51.5.1.3` | Version |
 | HP Development Company, L.P. | HP Client Management Script Library | HP Client Management Script Library (x86) (exe) | `1.9.1` | `1.9.1` | Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Description |
@@ -77,7 +79,11 @@
 | Intermedia.net, Inc. | Intermedia Unite | Intermedia Unite (x64) | `2.34.121.0` | `2.35.27.0` | Version |
 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.938.0` | `5.4.940.0` | Version |
 | International GeoGebra Institute | GeoGebra 6 | GeoGebra 6 | `6.0.937.0` | `6.0.940.0` | Version |
+| JetBrains | GoLand | GoLand 2026.1 (x64) | `2026.1.5.1` | `2026.1.5.3` | Version |
+| JetBrains | GoLand | GoLand 2026.2 (x64) | `2026.2.6` | `2026.2.7` | Version |
 | JetBrains | JetBrains dotUltimate | dotUltimate 2026.2 | `2026.2.5.1` | `2026.2.6` | Version |
+| JetBrains | WebStorm | WebStorm 2026.1 (x64) | `2026.1.5.2` | `2026.1.5.3` | Version |
+| JetBrains | WebStorm | WebStorm 2026.2 (x64) | `2026.2.6` | `2026.2.7` | Version |
 | John MacFarlane | Pandoc | Pandoc | `3.14` | `3.15` | Version |
 | KeePassXC Team | KeePassXC | KeePassXC (x64) (msi) | `2.8.0` | `2.8.0` | Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
 | Kovid Goyal | Calibre | Calibre (x64) | `9.20.0` | `9.21.0` | Version |
@@ -158,8 +164,10 @@
 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.2.1` | `2.3.0` | Version |
 | Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.5.20261130` | `35.0.6.20261215` | Version |
 | NICE Software | Amazon DCV Client | Amazon DCV Client | `26.0.14158.0` | `26.0.15730.0` | Version |
+| Node.js Foundation | Node.js | Node.js 26 LTS (x64) | `26.15.0` | `26.15.1` | Version |
 | ocenaudio | ocenaudio | ocenaudio | `3.22.3` | `3.22.4` | Version |
 | OpenJS Foundation | Node.js 22 | Node.js 22 (x64) (msi) | `22.23.5` | `22.24.0` | Version, App Name, Branch, Publisher, Uninstall command, Detection rules, Description |
+| OpenVPN Technologies, Inc. | OpenVPN Connect | OpenVPN Connect (x64) | `3.9.0` | `3.9.1` | Version |
 | Oracle America, Inc. | Java SE Runtime Environment 8 | Java SE Runtime Environment 8 (x64) (exe) | `8.0.5130.04` | `8.0.5130.4` | Version, App Name, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
 | Oracle America, Inc. | Java SE Runtime Environment 8 | Java SE Runtime Environment 8 (x86) (exe) | `8.0.5130.04` | `8.0.5130.4` | Version, App Name, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
 | ownCloud | ownCloud Desktop Client | ownCloud Desktop Client (x64) | `7.1.1.19543` | `7.2.0.20063` | Version |
@@ -188,11 +196,13 @@
 | SideQuest | SideQuest | SideQuest | `1.4.2` | `1.5.0` | Version |
 | Slido | Slido | Slido | `1.23.3` | `1.24.0` | Version |
 | SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3337.0` | `10.0.3340.0` | Version |
+| SnelStart | SnelStart | SnelStart | `12.195.179` | `12.197.5` | Version |
 | SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.3` | `2.5.4` | Version |
 | Tailscale Inc. | Tailscale | Tailscale (x64) | `1.106.4` | `1.106.6` | Version |
-| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.84.7.0` | `15.84.8.0` | Version |
-| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.84.7.0` | `15.84.8.0` | Version |
-| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x86) (exe) | `15.84.7.0` | `15.84.8.0` | Version |
+| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.84.7.0` | `15.85.3.0` | Version |
+| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.84.7.0` | `15.85.3.0` | Version |
+| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x86) (exe) | `15.84.7.0` | `15.85.3.0` | Version |
+| TextExpander, Inc. | TextExpander | TextExpander (x64) | `8.6` | `8.7` | Version |
 | The AnyLogic Company | AnyLogic Professional | AnyLogic Professional | `8.9.10` | `8.9.11` | Version |
 | The AnyLogic Company | AnyLogic University | AnyLogic University | `8.9.10` | `8.9.11` | Version |
 | The Git Development Community | Git | Git (x64) (exe) | `2.56.1.2` | `2.56.1.2` | Branch, Auto-Update, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
@@ -213,8 +223,9 @@
 | Wireshark Foundation | Wireshark | Wireshark 5.0 (x64) (EXE) | `5.0.0` | `5.0.1` | Version |
 | XnSoft | XnSoft XnView MP | XnView MP (x64) | `1.12.3.0` | `1.12.4.0` | Version |
 | Zoom Video Communications, Inc. | Zoom Rooms | Zoom Rooms (x64) | `7.2.6` | `7.2.7` | Version |
+| Zotero | Zotero | Zotero (x64) | `10.0.10` | `10.0.11` | Version |
 
-## 🧩 Repackaged (4 packages)
+## 🧩 Repackaged (5 packages)
 
 Same branch and version, new package, and the deployment template Intune creates from it changed.
 
@@ -223,5 +234,6 @@ Same branch and version, new package, and the deployment template Intune creates
 | Atomi Systems, Inc. | Atomi Systems ActivePresenter | ActivePresenter | `9.4.2` | Installer size |
 | OpenShot Studios | OpenShot Video Editor | OpenShot Video Editor (x64) | `4.3.0` | Installer size |
 | Simon Tatham | PuTTY CAC | PuTTY CAC (x64) | `0.85` | Install command, Uninstall command, Detection rules, MSI product code, Installer file, Installer size |
+| SRWare | SRWare Iron | Iron (x64) | `159.0.8350.0` | Installer size |
 | Visual Paradigm International Ltd | Visual Paradigm Project Viewer | Visual Paradigm Project Viewer | `18.1.0.0` | Install command, Installer file, Installer size |
 

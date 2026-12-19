@@ -8679,6 +8679,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "24.2.1",
+      "24.3",
+      1
+     ]
+    ]
    }
   ],
   "cato-networks-cato-client": [
@@ -13249,6 +13262,19 @@
      [
       "2027.1.5.0",
       "2027.1.6.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2027.1.6.0",
+      "2027.1.7.0",
       1
      ]
     ]
@@ -21125,6 +21151,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "158.0.8127.108",
+      "159.0.8154.113",
+      1
+     ]
+    ]
    }
   ],
   "google-llc-google-drive": [
@@ -24340,6 +24379,24 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2026.1.5.1",
+      "2026.1.5.3",
+      1
+     ],
+     [
+      "2026.2.6",
+      "2026.2.7",
+      1
+     ]
+    ]
    }
   ],
   "jetbrains-intellij-idea-community": [
@@ -24755,6 +24812,24 @@
      [
       "2026.2.5.1",
       "2026.2.6",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2026.1.5.2",
+      "2026.1.5.3",
+      1
+     ],
+     [
+      "2026.2.6",
+      "2026.2.7",
       1
      ]
     ]
@@ -36024,6 +36099,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "26.15.0",
+      "26.15.1",
+      1
+     ]
+    ]
    }
   ],
   "node-js-foundation-node-js-20-lts": [
@@ -37544,6 +37632,19 @@
      [
       "3.8.0",
       "3.9.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.9.0",
+      "3.9.1",
       1
      ]
     ]
@@ -43074,6 +43175,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "12.195.179",
+      "12.197.5",
+      1
+     ]
+    ]
    }
   ],
   "sober-lemur-s-a-s-di-vacondio-andrea-pdfsam-basic": [
@@ -43735,6 +43849,17 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "repack_fields": [
+     "Installer size"
+    ],
+    "repackaged": 1,
+    "versions": []
    }
   ],
   "stefan-freischlad-filius": [
@@ -44789,6 +44914,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "15.84.8.0",
+      "15.85.3.0",
+      1
+     ]
+    ]
    }
   ],
   "teamviewer-germany-gmbh-teamviewer-host": [
@@ -44836,6 +44974,19 @@
       "15.84.7.0",
       "15.84.8.0",
       1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "15.84.8.0",
+      "15.85.3.0",
+      2
      ]
     ]
    }
@@ -45017,6 +45168,19 @@
      [
       "8.6.0",
       "8.6",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.6",
+      "8.7",
       1
      ]
     ]
@@ -50624,6 +50788,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-19",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "10.0.10",
+      "10.0.11",
+      1
+     ]
+    ]
    }
   ],
   "zscaler-client-connector": [
@@ -50697,7 +50874,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261218_173802_AppCatalog.json",
+ "history_through": "20261219_044739_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -50706,9 +50883,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "297c7541a56786615fe235a15abdcf581a398f71",
-   "hash": "e270443e9b0dfc79552e1c12dad71137e1b996a6",
-   "lastmod": "2026-12-18"
+   "exact": "56ed12bbddff740cba676f61215f9548fbd550f7",
+   "hash": "b1d5f9584c08af8fc31cca917b9c26de10b3610b",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "951916d507a36d10e273824d7803a1dd0ac6713d",
@@ -51381,9 +51558,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/caphyon-advanced-installer.html": {
-   "exact": "f5fe7bed746cd6379592678e5682d00b7c7e7f1a",
-   "hash": "f5fe7bed746cd6379592678e5682d00b7c7e7f1a",
-   "lastmod": "2026-11-13"
+   "exact": "37c2357cd86134a36f724c0c9c971c9ab5fc15c1",
+   "hash": "37c2357cd86134a36f724c0c9c971c9ab5fc15c1",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/capture-one-20.html": {
    "exact": "2d04d0679eea451529348578fbb0335613c1b3b4",
@@ -51741,9 +51918,9 @@
    "lastmod": "2026-12-18"
   },
   "https://eam.drung.dev/apps/devolutions-inc-devolutions-launcher.html": {
-   "exact": "2709f2019ad3c066e7beabacf2b11e6fb4069c97",
-   "hash": "2709f2019ad3c066e7beabacf2b11e6fb4069c97",
-   "lastmod": "2026-12-15"
+   "exact": "d4c81d5246646484398809078fa1e3476fa3060d",
+   "hash": "d4c81d5246646484398809078fa1e3476fa3060d",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/devolutions-inc-devolutions-remote-desktop-manager-agent.html": {
    "exact": "bebfd01294672c19cbea6850f7a2996962bf8222",
@@ -52351,9 +52528,9 @@
    "lastmod": "2026-12-18"
   },
   "https://eam.drung.dev/apps/google-llc-google-chrome.html": {
-   "exact": "5899c64943a0d0290c57afe7986fc01fda1684c8",
-   "hash": "5899c64943a0d0290c57afe7986fc01fda1684c8",
-   "lastmod": "2026-12-18"
+   "exact": "8c832a4f269a4c37a78aa12553c86ee3785d2c2a",
+   "hash": "8c832a4f269a4c37a78aa12553c86ee3785d2c2a",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/google-llc-google-drive.html": {
    "exact": "68fa20543f356cd6732dc58addc52681edae9aa2",
@@ -52651,9 +52828,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/jetbrains-goland.html": {
-   "exact": "f6f4b2346291d6d959832cbcb42c6b279d52c2ce",
-   "hash": "f6f4b2346291d6d959832cbcb42c6b279d52c2ce",
-   "lastmod": "2026-12-05"
+   "exact": "589ed5e337d90fe00181f231adebbad1b467e37c",
+   "hash": "589ed5e337d90fe00181f231adebbad1b467e37c",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/jetbrains-intellij-idea-community.html": {
    "exact": "abdc66434d35a92732ae29547870e3debb743d34",
@@ -52676,9 +52853,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/jetbrains-webstorm.html": {
-   "exact": "a907d7062a1101b8a6b12470078092904aeda013",
-   "hash": "a907d7062a1101b8a6b12470078092904aeda013",
-   "lastmod": "2026-12-05"
+   "exact": "31c5d65beec3f9947d5bce032b1849865a55bf21",
+   "hash": "31c5d65beec3f9947d5bce032b1849865a55bf21",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/joachim-eibl-kdiff3.html": {
    "exact": "26e15a3a922eb35eb20ab8285f5366b420cf16bd",
@@ -53571,9 +53748,9 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "0866f0e5e5b801bd8926e2f574ba21a7ab88541e",
-   "hash": "0866f0e5e5b801bd8926e2f574ba21a7ab88541e",
-   "lastmod": "2026-12-18"
+   "exact": "42c65228f7756c48e043e758d241cf13a1c11230",
+   "hash": "42c65228f7756c48e043e758d241cf13a1c11230",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
    "exact": "4012f079a1656f2d1b6a390fe3c4b39de0248bbf",
@@ -53741,9 +53918,9 @@
    "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/node-js-foundation-node-js.html": {
-   "exact": "9d5280334c8cb2c306da57e7fbeee33bf8204ce5",
-   "hash": "9d5280334c8cb2c306da57e7fbeee33bf8204ce5",
-   "lastmod": "2026-12-16"
+   "exact": "02b12a3d695715e6093d031226be921407cf9939",
+   "hash": "02b12a3d695715e6093d031226be921407cf9939",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/nomachine-enterprise-client.html": {
    "exact": "93c4cafcf03555e8cc80245426e64630ea0fbf39",
@@ -53841,9 +54018,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/openvpn-technologies-inc-openvpn-connect.html": {
-   "exact": "21af6afc9dd4d908be75214597acf53e4c34f905",
-   "hash": "21af6afc9dd4d908be75214597acf53e4c34f905",
-   "lastmod": "2026-11-05"
+   "exact": "44de8c5f350a2aa0abe22504d3eab1a8be38591b",
+   "hash": "44de8c5f350a2aa0abe22504d3eab1a8be38591b",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/openvpn-technologies-inc-openvpn.html": {
    "exact": "7ecc0c4f7dee16bd866c4d78b002eb843ddfe382",
@@ -54151,9 +54328,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "c107afe9e6976e9742724e3cd76309013cdce227",
-   "hash": "b34ae5e453815d866ebbe1c0410b6ce394f7685c",
-   "lastmod": "2026-12-18"
+   "exact": "b3428a75f5d1e262660db3e049c16fec8378aaad",
+   "hash": "1c4eec79d343c9c3374fd3b2817dd97ca7830d42",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -54491,9 +54668,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/snelstart.html": {
-   "exact": "cb3ac64f9ebeab18512d276d7a79c8993c28d1fb",
-   "hash": "cb3ac64f9ebeab18512d276d7a79c8993c28d1fb",
-   "lastmod": "2026-11-05"
+   "exact": "0b2b0f5f067b8b30aef3784898f18082cf9ff178",
+   "hash": "0b2b0f5f067b8b30aef3784898f18082cf9ff178",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/sober-lemur-s-a-s-di-vacondio-andrea-pdfsam-basic.html": {
    "exact": "8c9b63f40fead8c3fd76b1bf5d5d06a1992e4dfa",
@@ -54581,9 +54758,9 @@
    "lastmod": "2026-11-11"
   },
   "https://eam.drung.dev/apps/srware-iron.html": {
-   "exact": "e4c400e7a5742171f5beb7919384d8ef23cc677b",
-   "hash": "e4c400e7a5742171f5beb7919384d8ef23cc677b",
-   "lastmod": "2026-12-08"
+   "exact": "c72438ea533452cd9a95dc51154b915e6373291f",
+   "hash": "c72438ea533452cd9a95dc51154b915e6373291f",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/steam.html": {
    "exact": "2e49bf4a73e65991a378d31072d957a81a399d37",
@@ -54711,14 +54888,14 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/teamviewer-germany-gmbh-teamviewer-host.html": {
-   "exact": "723edbc662d0247eeb34bbe966e88e7e793c0e6b",
-   "hash": "723edbc662d0247eeb34bbe966e88e7e793c0e6b",
-   "lastmod": "2026-12-13"
+   "exact": "e32eee196d391f160bfabb7d04fcd5da5f03ae8c",
+   "hash": "e32eee196d391f160bfabb7d04fcd5da5f03ae8c",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/teamviewer-germany-gmbh-teamviewer.html": {
-   "exact": "bcbf269211d9bdfdc6a611bd723d9f907ec30c15",
-   "hash": "bcbf269211d9bdfdc6a611bd723d9f907ec30c15",
-   "lastmod": "2026-12-13"
+   "exact": "4c5b1cbb8ee3eacbccafb09cba7da981dc4d0cc9",
+   "hash": "4c5b1cbb8ee3eacbccafb09cba7da981dc4d0cc9",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/techsmith-corporation-camtasia-2018.html": {
    "exact": "1cdbd8f2878ed16d584bc35007641e7cd7dc4b3d",
@@ -54796,9 +54973,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/textexpander-inc-textexpander.html": {
-   "exact": "0fa60d42884b9195770583c03e013879ff974818",
-   "hash": "0fa60d42884b9195770583c03e013879ff974818",
-   "lastmod": "2026-12-01"
+   "exact": "be09814d21fbe54eae44baf94f21d1ea52d656d4",
+   "hash": "be09814d21fbe54eae44baf94f21d1ea52d656d4",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/tgrmn-software-bulk-rename-utility.html": {
    "exact": "ecc5db248785aa4bb8a925628906554ee8b5ac9f",
@@ -55346,9 +55523,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/zotero.html": {
-   "exact": "93cec20faeb92e92f6f27a702d46ae5c70901892",
-   "hash": "93cec20faeb92e92f6f27a702d46ae5c70901892",
-   "lastmod": "2026-12-08"
+   "exact": "9301821c6ebb11b6b5043821e1a9274347e84995",
+   "hash": "9301821c6ebb11b6b5043821e1a9274347e84995",
+   "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/zscaler-client-connector-3-6.html": {
    "exact": "82f5a8f23d7fa3b56db59f0d910b56401f7c9940",
