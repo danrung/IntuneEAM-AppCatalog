@@ -1,29 +1,27 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261219_165355_AppCatalog.json` (exported 2026-12-19 16:53:55)  
-> **vs:** `20261119_065952_AppCatalog.json` (exported 2026-11-19 06:59:52)  
+> **Comparing:** `20261220_170911_AppCatalog.json` (exported 2026-12-20 17:09:11)  
+> **vs:** `20261120_065028_AppCatalog.json` (exported 2026-11-20 06:50:28)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-19 16:54 UTC
+> **Generated:** 2026-12-20 17:10 UTC
 
 ## Summary
 
 | Change | Count |
 |--------|------:|
-| ✅ Added | 18 |
+| ✅ Added | 16 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 428 |
+| 🔄 Updated | 418 |
 | 🧩 Repackaged | 4 |
 
-> 121 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 124 further packages got a new package id with no change to the catalog entry or the deployment details.
 
-## ✅ Added (18 packages)
+## ✅ Added (16 packages)
 
 | Publisher | App | Branch | Version | Architecture |
 |-----------|-----|--------|---------|:------------:|
 | 2BrightSparks Ptd Ltd | CMake | CMake 4.5 (x64) | `4.5.1` | x64 |
 | Atlassian Inc | Atlassian Confluence | Atlassian Confluence 11.1 | `11.1.0` | x64 |
-| Citrix | Citrix Workspace app LTSR | Citrix Workspace app LTSR 25 | `25.7.3001.2` | x86,x64 |
-| Citrix | Citrix Workspace app LTSR | Citrix Workspace app LTSR 26 (Neutral) | `26.7.1.4` | x86,x64 |
 | Creative Force | Creative Force Kelvin | Kelvin (EXE) | `6.17.0` | x64 |
 | Creative Force | Creative Force Triad | Triad (MSI) | `4.8.0` | x64 |
 | Egnyte, Inc. | Egnyte Connect Desktop App | Egnyte Connect Desktop App (x64) | `4.10.0.217` | x64 |
@@ -39,7 +37,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.540` | x64 |
 
-## 🔄 Updated (428 packages)
+## 🔄 Updated (418 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -49,7 +47,6 @@
 | 3Dconnexion UK | 3DxWare 10 | 3DxWare 10 | `10.9.15.753` | `10.9.16.13` | Version |
 | 3Dflow srl | 3DF Zephyr Free | 3DF Zephyr Free version | `9.500` | `9.505` | Version |
 | 8x8 Inc. | 8x8 Work | 8x8 Work (x64) | `8.38.5.1` | `8.39.3.1` | Version |
-| Akiflow | Akiflow | Akiflow | `2.85.5` | `2.86.9` | Version |
 | alfaview Gmbh | alfaview | alfaview | `9.30.5` | `9.31.3` | Version |
 | ALLPLayer.org | ALLPlayer | ALLPlayer | `9.6` | `10.0` | Version |
 | Amazon | Amazon AWS VPN Client | AWS VPN Client | `6.2.2` | `6.3.1` | Version |
@@ -63,14 +60,12 @@
 | Atlassian Inc | Atlassian Confluence | Atlassian Confluence 10.2 | `10.2.20` | `10.2.23` | Version |
 | Atlassian Inc | Atlassian Confluence | Atlassian Confluence 9.2 (LTS) | `9.2.28` | `9.2.31` | Version |
 | Atomi Systems, Inc. | Atomi Systems ActivePresenter | ActivePresenter | `9.4.0` | `9.4.2` | Version |
-| Atomi Systems, Inc. | Saola Animate | Saola Animate | `3.1.4` | `4.1.0` | Version |
+| Atomi Systems, Inc. | Saola Animate | Saola Animate | `4.0.0` | `4.1.0` | Version |
 | Autodesk Inc. | Autodesk Identity Manager | Autodesk Identity Manager | `1.21.1.5` | `1.21.2.2` | Version |
 | Automattic | Simplenote | Simplenote (x64) | `2.27.1` | `2.27.2` | Version |
 | Bambu Lab | Bambu Studio | Bambu Studio | `2.9.1.70` | `2.9.2.65` | Version |
 | Bandisoft | BandiView | BandiView | `8.05` | `8.06` | Version |
 | Beanbag, Inc. | RBTools | RBTools | `6.0` | `7.0` | Version |
-| BellSoft Corporation | Liberica JDK | Liberica JDK 8 LTS (x64) | `8.0.513.9` | `8.0.514.5` | Version |
-| Ben Olden-Cooligan | NAPS2 | NAPS2 (x64) | `8.6.0` | `8.6.1` | Version |
 | Benthic Software | Golden 8 | Golden 8 (x64) | `8.4.0.846` | `8.4.0.849` | Version |
 | Binary Fortress Software | ClipboardFusion | ClipboardFusion | `6.3` | `6.4.2` | Version |
 | Binary Fortress Software | HashTools | HashTools | `4.8.4` | `4.8.5` | Version |
@@ -93,8 +88,9 @@
 | Cisco Systems, Inc. | Duo Desktop | Duo Desktop | `7.23.0.0` | `7.24.0.0` | Version |
 | Cisco Webex LLC | Cisco Webex Meetings | Webex Meetings (Localized) (x64) | `46.11.0.36194` | `46.12.0.36362` | Version |
 | Cisco Webex LLC | Cisco Webex Meetings | Webex Meetings (Non Localized) (x64) | `46.11.0.36194` | `46.12.0.36362` | Version |
+| Citrix | Citrix Workspace app LTSR | Citrix Workspace app LTSR 26 (Neutral) | `26.7.1.4` | `26.7.1.4` | Branch |
 | Citrix Systems, Inc. | Citrix Workspace | Citrix Workspace (x64) (exe) | `26.3.11.10` | `26.10.0.31` | Version, App Name, Branch, Publisher, Architecture, Installer type, Install command, Uninstall command, Detection rules, Description |
-| ClockAssist | ClockAssist | ClockAssist | `1.1.9666.14975` | `1.1.9847.26297` | Version |
+| ClockAssist | ClockAssist | ClockAssist | `1.1.9819.18791` | `1.1.9847.26297` | Version |
 | Cloud Software Group, Inc. | XenCenter | XenCenter | `2026.6.0` | `2026.7.0` | Version |
 | Cloudflare, Inc. | Cloudflare One Client | Cloudflare One Client | `26.8.2115.0` | `26.9.4083.0` | Version |
 | code4ward.net e.U. | Royal TS | Royal TS (x64) | `7.04.51113.0` | `26.0.1000.0` | Version, App Name, Branch, Detection rules, MSI upgrade code |
@@ -104,12 +100,12 @@
 | Creative Force | Creative Force Triad | Triad (EXE) | `4.6.0` | `4.8.0` | Version, Branch, Install command, Uninstall command |
 | CrisisGo Inc. | CrisisGo App | CrisisGo App | `6.36.2.12515` | `6.36.4.12561` | Version |
 | Daniel Girardeau-Montaut | CloudCompare | CloudCompare (x64) | `2.13.2` | `2.14.0` | Version |
-| Datadog | Datadog Agent | Datadog Agent | `7.85.4` | `7.86.2` | Version |
+| Datadog | Datadog Agent | Datadog Agent | `7.85.5` | `7.86.2` | Version |
 | DBeaver Corp | DBeaver Community | DBeaver Community (x64) | `26.2.5` | `26.3.0` | Version |
 | DBeaver Corp | DBeaver Enterprise | DBeaver Enterprise (x64) | `26.2.0.1` | `26.3.0` | Version |
 | DBeaver Corp | DBeaver Lite | DBeaver Lite (x64) | `26.2.0.1` | `26.3.0` | Version |
 | DBeaver Corp | DBeaver Ultimate | DBeaver Ultimate (x64) | `26.2.0.1` | `26.3.0` | Version |
-| DbVis Software AB | DbVisualizer | DbVisualizer with Java (x64) | `26.2.5` | `26.3.1` | Version |
+| DbVis Software AB | DbVisualizer | DbVisualizer with Java (x64) | `26.3` | `26.3.1` | Version |
 | Dell Inc. | Dell Command | Update (Windows Universal) | Dell Command | Update (Windows Universal) (x64) (exe) | `5.5.0` | `5.7.2` | Version, App Name, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
 | Dell, Inc. | Dell Command Update | Dell Command Update (x64) | `5.5.0` | `5.7.2` | Version, Install command |
 | Devolutions inc | Devolutions Launcher | Devolutions Launcher (EXE) | `2026.3.18.0` | `2027.1.1.0` | Version |
@@ -128,7 +124,6 @@
 | Eclipse Foundation | Eclipse Temurin JDK with Hotspot 21 | Eclipse Temurin JDK with Hotspot 21 (LTS) (x64) | `21.0.13.9` | `21.0.13.102` | Version |
 | Eclipse Foundation | Eclipse Temurin JRE with Hotspot 11 (LTS) | Eclipse Temurin JRE with Hotspot 11 (LTS) (x64) | `11.0.33.10` | `11.0.33.101` | Version |
 | Eclipse Foundation | Eclipse Temurin JRE with Hotspot 17 (LTS) | Eclipse Temurin JRE with Hotspot 17 (LTS) (x64) | `17.0.21.9` | `17.0.21.102` | Version |
-| Egnyte, Inc. | Egnyte Connect Desktop App | Egnyte Connect Desktop App | `4.8.2.212` | `4.9.0.213` | Version |
 | ej-technologies GmbH | Install4j | Install4j (x64) | `13.1.3` | `13.2` | Version |
 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 8 | `8.19.25` | `8.19.26` | Version |
 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 9 | `9.5.6` | `9.6.0` | Version |
@@ -154,7 +149,7 @@
 | Google | Google Chrome Remote Desktop Host | Chrome Remote Desktop Host | `157.0.8103.41` | `159.0.8154.7` | Version |
 | Google | Google Drive File Stream | Google Drive File Stream | `134.0.1.0` | `135.0.1.0` | Version |
 | Google | IAP Desktop | IAP Desktop (x64) | `2.50.1825` | `2.51.1839` | Version |
-| Google LLC | Google Chrome | Google Chrome (x64) (msi) | `157.0.8103.79` | `159.0.8154.113` | Version |
+| Google LLC | Google Chrome | Google Chrome (x64) (msi) | `158.0.8127.37` | `159.0.8154.113` | Version |
 | Google LLC | Google Drive | Google Drive (x64) (exe) | `134.0.1.0` | `135.0.1.0` | Version, Branch, Publisher, Installer type, Uninstall command, Return codes, Description |
 | GSL Biotech LLC | SnapGene Viewer | SnapGene Viewer | `9.0.0` | `9.0.1` | Version |
 | HARMAN International | Adobe AIR | Adobe AIR | `51.4.1.2` | `51.5.1.3` | Version |
@@ -162,7 +157,7 @@
 | Ideamerit s.r.o. | Luna Modeler | Luna Modeler | `15.0.0` | `16.0.0` | Version |
 | IDM Computer Solutions | UltraFTP | UltraFTP | `25.0.14` | `25.0.18` | Version |
 | Iniciativas Informáticas y de Comunicación | Air Explorer | Air Explorer | `5.11.0.0` | `6.0.0.0` | Version |
-| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.21.0` | `2.11.33.0` | Version |
+| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.22.0` | `2.11.33.0` | Version |
 | Intermedia.net, Inc. | Intermedia Unite | Intermedia Unite (x64) | `2.34.121.0` | `2.35.27.0` | Version |
 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.933.1` | `5.4.940.0` | Version |
 | International GeoGebra Institute | GeoGebra 6 | GeoGebra 6 | `6.0.936.0` | `6.0.940.0` | Version |
@@ -205,7 +200,6 @@
 | Maxon Computer GmbH | ZBrush | ZBrush (x64) | `2027.0.1` | `2027.1.0` | Version |
 | Mendeley Ltd | Mendeley Reference Manager | Mendeley Reference Manager | `2.148.0.341` | `2.154.0` | Version |
 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9 (LTS) | `9.24.45.134586` | `9.24.46.136519` | Version, Detection rules |
-| Mersive Technologies, Inc. | Mersive Solstice Client | Mersive Solstice Client (x64) | `6.3.4` | `6.3.5` | Version |
 | Microsoft | Azure Functions Core Tools | Azure Functions Core Tools (x64) | `4.16.1` | `4.17.0` | Version |
 | Microsoft | Microsoft Analysis Services OLE DB Provider | Microsoft Analysis Services OLE DB Provider (x64) | `18.0.368.0` | `18.0.392.0` | Version |
 | Microsoft | Microsoft Azure CLI | Azure CLI (x64) | `2.93.0` | `2.94.1` | Version |
@@ -214,7 +208,7 @@
 | Microsoft | Microsoft Azure Storage Explorer | Azure Storage Explorer (x64) | `1.47.1` | `1.48.0` | Version |
 | Microsoft | Microsoft Edge | Microsoft Edge (x64) (msi) | `149.0.4022.96` | `159.0.4402.55` | Version, App Name, Branch, Uninstall command, Description |
 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `158.0.4370.26` | `160.0.4443.21` | Version |
-| Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `159.0.4393.0` | `161.0.4465.0` | Version |
+| Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `160.0.4408.0` | `161.0.4465.0` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Chinese Simplified) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Chinese Traditional) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (English) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
@@ -240,7 +234,7 @@
 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Russian) (x64) | `18.7.6` | `18.7.7` | Version |
 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Spanish) (x64) | `18.7.6` | `18.7.7` | Version |
 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Turkish) (x64) | `18.7.6` | `18.7.7` | Version |
-| Microsoft | Microsoft On-premises data gateway | On-premises data gateway | `3000.338.3` | `3000.346.5` | Version |
+| Microsoft | Microsoft On-premises data gateway | On-premises data gateway | `3000.342.5` | `3000.346.5` | Version |
 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3101.0` | `0.102.3290.0` | Version |
 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3101.0` | `0.102.3290.0` | Version |
 | Microsoft | Microsoft SQL Server Management Studio 22 | SQL Server Management Studio 22 | `22.12.1` | `22.13.2` | Version |
@@ -361,7 +355,7 @@
 | NEC Platforms, Ltd. | UNIVERGE BLUE CONNECT | UNIVERGE BLUE CONNECT | `2.32.143` | `2.34.121` | Version |
 | NetBird GmbH | NetBird | NetBird | `0.83.1` | `0.85.2` | Version |
 | NETworkManager | NETworkManager | NETworkManager (x64) | `2026.11.15.0` | `2026.11.15.0` | Branch |
-| New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.1.0` | `2.3.0` | Version |
+| New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.1.1` | `2.3.0` | Version |
 | Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.3.20261104` | `35.0.6.20261215` | Version |
 | NGWIN | PicPick | PicPick | `7.6.2` | `7.7.1` | Version |
 | NICE Software | Amazon DCV Client | Amazon DCV Client | `26.0.14158.0` | `26.0.15730.0` | Version |
@@ -373,7 +367,7 @@
 | openaudible.org | OpenAudible | OpenAudible | `5.2` | `5.4` | Version |
 | OpenJS Foundation | Node.js 22 | Node.js 22 (x64) (msi) | `22.23.5` | `22.24.0` | Version, App Name, Branch, Publisher, Uninstall command, Detection rules, Description |
 | OpenShot Studios | OpenShot Video Editor | OpenShot Video Editor (x64) | `4.1.1` | `4.3.0` | Version |
-| OpenVPN Technologies, Inc. | OpenVPN | OpenVPN (x64) | `2.7.901` | `2.7.1001` | Version |
+| OpenVPN Technologies, Inc. | OpenVPN | OpenVPN (x64) | `2.7.902` | `2.7.1001` | Version |
 | OpenVPN Technologies, Inc. | OpenVPN Connect | OpenVPN Connect (x64) | `3.9.0` | `3.9.1` | Version |
 | Oracle America, Inc. | Java SE Runtime Environment 8 | Java SE Runtime Environment 8 (x64) (exe) | `8.0.5130.04` | `8.0.5130.4` | Version, App Name, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
 | Oracle America, Inc. | Java SE Runtime Environment 8 | Java SE Runtime Environment 8 (x86) (exe) | `8.0.5110.33` | `8.0.5130.4` | Version, App Name, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
@@ -413,14 +407,11 @@
 | Siber Systems Inc | GoodSync 12 | GoodSync 12 | `12.11.14.4` | `12.12.1.1` | Version |
 | Siber Systems Inc | GoodSync Personal | GoodSync Personal | `12.11.14.4` | `12.12.1.1` | Version |
 | SideQuest | SideQuest | SideQuest | `1.4.2` | `1.5.0` | Version |
-| Skymatic GmbH | Cryptomator | Cryptomator | `1.19.6.6588` | `1.19.7.6591` | Version |
 | Slido | Slido | Slido | `1.23.3` | `1.24.0` | Version |
 | Smart Projects | IsoBuster | IsoBuster (x64) | `5.8` | `5.9.1` | Version |
 | SmartBear Software | SoapUI | SoapUI (x64) | `5.10.0` | `5.10.1` | Version |
 | SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3334.0` | `10.0.3340.0` | Version |
 | SnelStart | SnelStart | SnelStart | `12.195.179` | `12.197.5` | Version |
-| Sober Lemur S.a.s. di Vacondio Andrea | PDFsam Basic | PDFsam Basic | `6.0.10` | `6.0.11` | Version |
-| Sober Lemur S.a.s. di Vacondio Andrea | PDFsam Visual | PDFsam Visual (x64) | `7.2.0` | `7.2.1` | Version |
 | SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.1` | `2.5.4` | Version |
 | Softland | Softland doPDF | doPDF | `11.9.532` | `11.9.534` | Version |
 | SRWare | SRWare Iron | Iron (x64) | `154.0.8100.0` | `159.0.8350.0` | Version |
@@ -442,7 +433,7 @@
 | Thycotic Software, LLC | Thycotic Directory Services Agent | Thycotic Directory Services Agent (x64) (MSI) | `12.0.5041` | `12.0.5041` | Branch |
 | Tidio | Tidio | Tidio | `5.11.0` | `5.13.0` | Version |
 | TightVNC | TightVNC | TightVNC 2 (x64) | `2.8.90.0` | `2.8.91` | Version |
-| TortoiseGit | TortoiseGit | TortoiseGit (x64) | `2.19.1.0` | `2.19.3.0` | Version |
+| TortoiseGit | TortoiseGit | TortoiseGit (x64) | `2.19.2.0` | `2.19.3.0` | Version |
 | TortoiseHg | TortoiseHg | TortoiseHg (x64) | `7.0.1` | `7.2.6` | Version |
 | Trimble Solutions Corporation | Trimble Connect | Trimble Connect | `1.33.1.841` | `1.34.1.871` | Version |
 | Turbo | Turbo Studio | Turbo Studio | `26.4.4.515` | `26.12.3.1446` | Version |
@@ -456,15 +447,12 @@
 | VideoLAN | VLC media player | VLC media player (x64) (exe) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
 | VideoLAN | VLC media player | VLC media player (x64) (msi) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Uninstall command, Detection rules, Description |
 | Viewer Central | Project Viewer 365 | Project Viewer 365 | `26.12.1292` | `26.61.1299` | Version |
-| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1345` | `9.2.1536` | Version |
-| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1364` | `9.2.1536` | Version |
+| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1373` | `9.2.1536` | Version |
+| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1373` | `9.2.1536` | Version |
 | Waterfox | Waterfox | Waterfox (x64) | `6.7.8` | `6.7.10` | Version |
 | Wazuh Inc. | Wazuh Agent | Wazuh Agent | `4.14.10` | `5.0.0` | Version, Detection rules |
-| Wildix Inc. | Wildix Collaboration | Wildix Collaboration (EXE) | `2.8.4.454` | `2.8.5.458` | Version |
-| Wildix Inc. | Wildix Collaboration | Wildix Collaboration (MSI) | `2.8.4.454` | `2.8.5.458` | Version |
 | Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.7.0` | `26.8.0` | Version |
-| Wireshark Foundation | Wireshark | Wireshark 4.4 (x64) | `4.4.19` | `4.4.20` | Version |
-| Wireshark Foundation | Wireshark | Wireshark 4.6 (x64) | `4.6.9` | `4.6.11` | Version |
+| Wireshark Foundation | Wireshark | Wireshark 4.6 (x64) | `4.6.10` | `4.6.11` | Version |
 | Wrike.com | Wrike | Wrike (x64) | `4.6.2.3052` | `4.6.3.3073` | Version |
 | XnSoft | XnSoft XnView MP | XnView MP (x64) | `1.12.3.0` | `1.12.4.0` | Version |
 | Zandar Labs SL | Aptakube | Aptakube (x64) | `1.23.0` | `1.23.2` | Version, Branch |

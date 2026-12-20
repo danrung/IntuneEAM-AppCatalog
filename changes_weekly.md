@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261219_165355_AppCatalog.json` (exported 2026-12-19 16:53:55)  
-> **vs:** `20261212_054212_AppCatalog.json` (exported 2026-12-12 05:42:12)  
+> **Comparing:** `20261220_170911_AppCatalog.json` (exported 2026-12-20 17:09:11)  
+> **vs:** `20261213_041346_AppCatalog.json` (exported 2026-12-13 04:13:46)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-19 16:54 UTC
+> **Generated:** 2026-12-20 17:10 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 4 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 187 |
+| 🔄 Updated | 186 |
 | 🧩 Repackaged | 5 |
 
-> 118 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 120 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (4 packages)
 
@@ -25,7 +25,7 @@
 | Egnyte, Inc. | Egnyte Connect Desktop App | Egnyte Connect Desktop App (x64) | `4.10.0.217` | x64 |
 | QNAP | QNAP Qsync | QNAP Qsync (x64) | `6.2.01203` | x64 |
 
-## 🔄 Updated (187 packages)
+## 🔄 Updated (186 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -85,7 +85,6 @@
 | Kovid Goyal | Calibre | Calibre (x64) | `9.20.0` | `9.21.0` | Version |
 | Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.10.11` | `8.11.11` | Version |
 | Mattermost Inc. | Mattermost Desktop | Mattermost Desktop (x64) | `6.4.1` | `6.4.3` | Version |
-| Mendeley Ltd | Mendeley Reference Manager | Mendeley Reference Manager | `2.148.0.341` | `2.154.0` | Version |
 | Microsoft | Microsoft Azure Storage Explorer | Azure Storage Explorer (x64) | `1.47.1` | `1.48.0` | Version |
 | Microsoft | Microsoft Edge | Microsoft Edge (x64) (msi) | `149.0.4022.96` | `159.0.4402.55` | Version, App Name, Branch, Uninstall command, Description |
 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `160.0.4443.8` | `160.0.4443.21` | Version |
@@ -195,8 +194,8 @@
 | SnelStart | SnelStart | SnelStart | `12.195.179` | `12.197.5` | Version |
 | SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.3` | `2.5.4` | Version |
 | Tailscale Inc. | Tailscale | Tailscale (x64) | `1.106.4` | `1.106.6` | Version |
-| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.84.7.0` | `15.85.3.0` | Version |
-| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.84.7.0` | `15.85.3.0` | Version |
+| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.84.8.0` | `15.85.3.0` | Version |
+| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.84.8.0` | `15.85.3.0` | Version |
 | TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x86) (exe) | `15.84.8.0` | `15.85.3.0` | Version |
 | TextExpander, Inc. | TextExpander | TextExpander (x64) | `8.6` | `8.7` | Version |
 | The AnyLogic Company | AnyLogic Professional | AnyLogic Professional | `8.9.10` | `8.9.11` | Version |
