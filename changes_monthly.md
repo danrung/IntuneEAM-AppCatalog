@@ -1,22 +1,22 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261220_170911_AppCatalog.json` (exported 2026-12-20 17:09:11)  
-> **vs:** `20261120_065028_AppCatalog.json` (exported 2026-11-20 06:50:28)  
+> **Comparing:** `20261221_050232_AppCatalog.json` (exported 2026-12-21 05:02:32)  
+> **vs:** `20261120_195535_AppCatalog.json` (exported 2026-11-20 19:55:35)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-20 17:10 UTC
+> **Generated:** 2026-12-21 05:03 UTC
 
 ## Summary
 
 | Change | Count |
 |--------|------:|
-| ✅ Added | 16 |
+| ✅ Added | 15 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 418 |
+| 🔄 Updated | 417 |
 | 🧩 Repackaged | 4 |
 
-> 124 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 122 further packages got a new package id with no change to the catalog entry or the deployment details.
 
-## ✅ Added (16 packages)
+## ✅ Added (15 packages)
 
 | Publisher | App | Branch | Version | Architecture |
 |-----------|-----|--------|---------|:------------:|
@@ -25,7 +25,6 @@
 | Creative Force | Creative Force Kelvin | Kelvin (EXE) | `6.17.0` | x64 |
 | Creative Force | Creative Force Triad | Triad (MSI) | `4.8.0` | x64 |
 | Egnyte, Inc. | Egnyte Connect Desktop App | Egnyte Connect Desktop App (x64) | `4.10.0.217` | x64 |
-| JetBrains | JetBrains dotUltimate 2023 | dotUltimate 2023.1 | `2023.1.7` | x86,x64 |
 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.20 | `9.20.0.58427` | x64 |
 | QNAP | QNAP Qsync | QNAP Qsync (x64) | `6.2.01203` | x64 |
 | RStudio | Rstudio | RStudio 2026.11 | `2026.11.0.0` | x64 |
@@ -37,7 +36,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.540` | x64 |
 
-## 🔄 Updated (418 packages)
+## 🔄 Updated (417 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -50,13 +49,13 @@
 | alfaview Gmbh | alfaview | alfaview | `9.30.5` | `9.31.3` | Version |
 | ALLPLayer.org | ALLPlayer | ALLPlayer | `9.6` | `10.0` | Version |
 | Amazon | Amazon AWS VPN Client | AWS VPN Client | `6.2.2` | `6.3.1` | Version |
-| Amazon | AWS SAM command line interface | AWS SAM command line interface | `1.173.0` | `1.175.0` | Version |
+| Amazon | AWS SAM command line interface | AWS SAM command line interface | `1.174.0` | `1.175.0` | Version |
 | Amazon Web Services | AWS Session Manager Plugin | AWS Session Manager Plugin | `1.2.896.0` | `1.2.936.0` | Version |
 | Amazon Web Services Developer Relations | Amazon AWS Command Line Interface | AWS Command Line Interface (x64) | `1.46.3` | `1.46.4` | Version |
 | Amazon Web Services, Inc | Amazon Redshift ODBC driver | Amazon Redshift ODBC driver | `2.3.0.0` | `2.3.1.0` | Version |
 | Ansgar Becker | HeidiSQL | HeidiSQL | `12.22.0.7382` | `12.23.0.7453` | Version |
 | Articulate | Articulate 360 | Articulate 360 (EXE) | `1.130.39111.0` | `1.132.39598.0` | Version |
-| Atlassian Inc | Atlassian Companion | Atlassian Companion | `3.3.0` | `3.4.1` | Version |
+| Atlassian Inc | Atlassian Companion | Atlassian Companion | `3.4.0` | `3.4.1` | Version |
 | Atlassian Inc | Atlassian Confluence | Atlassian Confluence 10.2 | `10.2.20` | `10.2.23` | Version |
 | Atlassian Inc | Atlassian Confluence | Atlassian Confluence 9.2 (LTS) | `9.2.28` | `9.2.31` | Version |
 | Atomi Systems, Inc. | Atomi Systems ActivePresenter | ActivePresenter | `9.4.0` | `9.4.2` | Version |
@@ -89,7 +88,7 @@
 | Cisco Webex LLC | Cisco Webex Meetings | Webex Meetings (Localized) (x64) | `46.11.0.36194` | `46.12.0.36362` | Version |
 | Cisco Webex LLC | Cisco Webex Meetings | Webex Meetings (Non Localized) (x64) | `46.11.0.36194` | `46.12.0.36362` | Version |
 | Citrix | Citrix Workspace app LTSR | Citrix Workspace app LTSR 26 (Neutral) | `26.7.1.4` | `26.7.1.4` | Branch |
-| Citrix Systems, Inc. | Citrix Workspace | Citrix Workspace (x64) (exe) | `26.3.11.10` | `26.10.0.31` | Version, App Name, Branch, Publisher, Architecture, Installer type, Install command, Uninstall command, Detection rules, Description |
+| Citrix Systems, Inc. | Citrix Workspace | Citrix Workspace (x64) (exe) | `26.3.20.31` | `26.10.0.31` | Version, App Name, Branch, Publisher, Architecture, Installer type, Install command, Uninstall command, Detection rules, Description |
 | ClockAssist | ClockAssist | ClockAssist | `1.1.9819.18791` | `1.1.9847.26297` | Version |
 | Cloud Software Group, Inc. | XenCenter | XenCenter | `2026.6.0` | `2026.7.0` | Version |
 | Cloudflare, Inc. | Cloudflare One Client | Cloudflare One Client | `26.8.2115.0` | `26.9.4083.0` | Version |
@@ -108,9 +107,8 @@
 | DbVis Software AB | DbVisualizer | DbVisualizer with Java (x64) | `26.3` | `26.3.1` | Version |
 | Dell Inc. | Dell Command | Update (Windows Universal) | Dell Command | Update (Windows Universal) (x64) (exe) | `5.5.0` | `5.7.2` | Version, App Name, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
 | Dell, Inc. | Dell Command Update | Dell Command Update (x64) | `5.5.0` | `5.7.2` | Version, Install command |
-| Devolutions inc | Devolutions Launcher | Devolutions Launcher (EXE) | `2026.3.18.0` | `2027.1.1.0` | Version |
-| Devolutions inc | Devolutions Launcher | Devolutions Launcher (MSI) | `2027.1.0.0` | `2027.1.7.0` | Version |
-| Devolutions inc | Devolutions Remote Desktop Manager | Remote Desktop Manager (x64) | `2027.1.0.0` | `2027.1.7.0` | Version |
+| Devolutions inc | Devolutions Launcher | Devolutions Launcher (MSI) | `2027.1.1.0` | `2027.1.7.0` | Version |
+| Devolutions inc | Devolutions Remote Desktop Manager | Remote Desktop Manager (x64) | `2027.1.1.0` | `2027.1.7.0` | Version |
 | DigiDNA SARL | iMazing | iMazing | `3.6.5.0` | `3.7.1.0` | Version |
 | DiRoots, LDA | DiRoots ProSheets | DiRoots ProSheets | `2.5.0` | `2.6.0` | Version |
 | dnGrep | dnGrep | dnGrep (x64) | `5.0.80.0` | `5.1.15.0` | Version |
@@ -190,7 +188,7 @@
 | Krisp | Krisp | Krisp 3.x | `3.19.7` | `3.20.9` | Version |
 | Krita Foundation | Krita | Krita (x64) | `5.3.4.1` | `5.3.5` | Version |
 | Lansweeper | Lansweeper | Lansweeper | `13.1.0.5` | `13.1.1.3` | Version |
-| Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.5.12` | `8.11.11` | Version |
+| Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.6.18` | `8.11.11` | Version |
 | LiquidFiles Pty Ltd | LiquidFiles Outlook Plugin | LiquidFiles Outlook Plugin (Admin) | `3.0.51` | `3.0.57` | Version |
 | LogMeIn | LogMeIn Client | LogMeIn Client | `1.3.5714` | `1.3.5721` | Version |
 | LogMeIn | LogMeIn Hamachi | LogMeIn Hamachi | `2.4.0.79` | `2.4.0.87` | Version |
@@ -207,7 +205,7 @@
 | Microsoft | Microsoft Azure PowerShell | Azure PowerShell (x64) | `17.0.0.41393` | `17.1.0.41426` | Version |
 | Microsoft | Microsoft Azure Storage Explorer | Azure Storage Explorer (x64) | `1.47.1` | `1.48.0` | Version |
 | Microsoft | Microsoft Edge | Microsoft Edge (x64) (msi) | `149.0.4022.96` | `159.0.4402.55` | Version, App Name, Branch, Uninstall command, Description |
-| Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `158.0.4370.26` | `160.0.4443.21` | Version |
+| Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `159.0.4402.7` | `160.0.4443.21` | Version |
 | Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `160.0.4408.0` | `161.0.4465.0` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Chinese Simplified) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Chinese Traditional) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
