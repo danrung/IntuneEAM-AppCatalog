@@ -1,9 +1,9 @@
 # Catalog Changes — Daily (≥1 day apart)
 
-> **Comparing:** `20261222_062119_AppCatalog.json` (exported 2026-12-22 06:21:19)  
+> **Comparing:** `20261222_190430_AppCatalog.json` (exported 2026-12-22 19:04:30)  
 > **vs:** `20261221_050232_AppCatalog.json` (exported 2026-12-21 05:02:32)  
 > **Span:** 1 day between exports  
-> **Generated:** 2026-12-22 06:22 UTC
+> **Generated:** 2026-12-22 19:05 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 2 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 40 |
+| 🔄 Updated | 41 |
 | 🧩 Repackaged | 1 |
 
-> 76 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 98 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (2 packages)
 
@@ -23,7 +23,7 @@
 | Logitech | Logitech Logi Options+ | Logitech Logi Options+ (Offline Installer) | `3.0.1033036` | x64 |
 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2027 | `2027.0.300` | x64 |
 
-## 🔄 Updated (40 packages)
+## 🔄 Updated (41 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -35,6 +35,7 @@
 | Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.101.63` | `1.101.67` | Version |
 | BrowserStack | BrowserStackLocal | BrowserStackLocal | `3.7.8` | `3.7.9` | Version |
 | Citrix Systems, Inc. | Citrix Workspace | Citrix Workspace (x64) (exe) | `26.10.0.31` | `27.1.0.183` | Version |
+| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9842.25540` | `7.1.0.2` | Version |
 | Datadog | Datadog Agent | Datadog Agent | `7.86.2` | `7.86.3` | Version |
 | David Kocher | David Kocher Cyberduck | Cyberduck | `9.6.0.46406` | `9.7.0.46636` | Version |
 | DBeaver Corp | DBeaver Community | DBeaver Community (x64) | `26.3.0` | `26.3.1` | Version |
@@ -42,7 +43,7 @@
 | Dropbox | Dropbox | Dropbox (x64) (EXE) | `283.4.6223` | `283.4.6250` | Version |
 | Dropbox | Dropbox | Dropbox (x64) (MSI) | `283.4.6223` | `283.4.6250` | Version |
 | Dương Diệu Pháp | ImageGlass | ImageGlass 10 (x64) | `10.0.6.906` | `10.1.0.1221` | Version |
-| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.33.0` | `2.11.34.0` | Version |
+| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.33.0` | `2.12.0.0` | Version |
 | InterPromo GMBH | 4K Video Downloader+ | 4K Video Downloader+ (x64) | `26.4.1` | `26.4.2` | Version |
 | JetBrains | DataGrip | DataGrip 2026.1 (x64) | `2026.1.4.2` | `2026.1.4.3` | Version |
 | JetBrains | DataGrip | DataGrip 2026.2 (x64) | `2026.2.8` | `2026.2.9` | Version |

@@ -1,7 +1,7 @@
 # App Catalog — Full Package List
 
-> **Source:** `20261222_062119_AppCatalog.json` (exported 2026-12-22 06:21:19)  
-> **Generated:** 2026-12-22 06:22 UTC  
+> **Source:** `20261222_190430_AppCatalog.json` (exported 2026-12-22 19:04:30)  
+> **Generated:** 2026-12-22 19:05 UTC  
 > **Total:** 1,617 packages · 936 unique products
 
 | # | Publisher | App Name | Branch | Version | Architecture | Auto-Update | Locales |
@@ -258,7 +258,7 @@
 | 250 | Cole Williams Software Limited | Windows 10 Codec Pack | Windows 10 Codec Pack | `2.2.0` | x86,x64 | ❌ | en-US |
 | 251 | Comfort Software Group | Free Countdown Timer | Free Countdown Timer | `5.3.1.0` | x86,x64 | ❌ | en-US |
 | 252 | ComponentAgro B.V. | ComponentAgro CHECK PC2Web | CHECK PC2Web | `7.44.0.0` | x86,x64 | ❌ | nl |
-| 253 | CoolUtils | Mail Viewer | Mail Viewer | `7.1.9842.25540` | x86,x64 | ❌ | en-US |
+| 253 | CoolUtils | Mail Viewer | Mail Viewer | `7.1.0.2` | x86,x64 | ❌ | en-US |
 | 254 | CounterPath Corporation | Bria Enterprise | Bria Enterprise | `6.5.1.108821` | x86,x64 | ❌ | en-US |
 | 255 | CPUID, Inc | CPU-Z | CPU-Z (x64) | `3.02.1` | x64 | ❌ | en-US |
 | 256 | CPUID, Inc | HWMonitor | HWMonitor | `1.68` | x64 | ❌ | en-US |
@@ -475,7 +475,7 @@
 | 467 | Igor Pavlov | 7-Zip | 7-Zip (x64) (msi) | `26.06` | x64 | ❌ | en-US |
 | 468 | Informatiepunt Leefomgeving | Geomilieu | Geomilieu | `2024.0.0` | x64 | ❌ | nl-NL |
 | 469 | Iniciativas Informáticas y de Comunicación | Air Explorer | Air Explorer | `6.0.0.0` | x64 | ❌ | en-US |
-| 470 | Inknoe | ClassPoint | ClassPoint (x64) | `2.11.34.0` | x64 | ❌ | en-US |
+| 470 | Inknoe | ClassPoint | ClassPoint (x64) | `2.12.0.0` | x64 | ❌ | en-US |
 | 471 | Inkscape | Inkscape | Inkscape (x64) | `1.4` | x64 | ❌ | en-US |
 | 472 | Inmatrix | Zoom Player | Zoom Player | `22.5` | x86,x64 | ❌ | en-US |
 | 473 | Inmatrix | Zoom Player Max | Zoom Player Max | `22.5` | x86,x64 | ❌ | en-US |
@@ -685,8 +685,8 @@
 | 677 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Portuguese Brazil) (x64) | `17.12.1.1` | x64 | ❌ | pt-BR |
 | 678 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Chinese Simplified) (x64) | `17.12.1.1` | x64 | ❌ | zh-CN |
 | 679 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (French) (x64) | `17.12.1.1` | x64 | ❌ | fr-FR |
-| 680 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Spanish) (x64) | `17.12.1.1` | x64 | ❌ | es-ES |
-| 681 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (English) (x64) | `17.12.1.1` | x64 | ❌ | en-US |
+| 680 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (English) (x64) | `17.12.1.1` | x64 | ❌ | en-US |
+| 681 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Spanish) (x64) | `17.12.1.1` | x64 | ❌ | es-ES |
 | 682 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Chinese Traditional) (x64) | `17.12.1.1` | x64 | ❌ | zh-TW |
 | 683 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Japanese) (x64) | `17.12.1.1` | x64 | ❌ | ja-JP |
 | 684 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Italian) (x64) | `17.12.1.1` | x64 | ❌ | it-IT |
@@ -774,8 +774,8 @@
 | 766 | Microsoft | Microsoft Visual C++ 2012 Redistributable | Microsoft Visual C++ 2012 Redistributable (x64) | `11.0.61030.0` | x64 | ❌ | en-US |
 | 767 | Microsoft | Microsoft Visual Studio 2010 Tools for Office Runtime | Visual Studio 2010 Tools for Office Runtime (x64) | `10.0.60917.00` | x64 | ❌ | en-US |
 | 768 | Microsoft | Microsoft Visual Studio 2022 Community | Microsoft Visual Studio 2022 Community | `17.14.38010.16` | x64 | ❌ | en-US |
-| 769 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.2) | `17.2.34408.132` | x64 | ❌ | en-US |
-| 770 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (Current) | `17.14.38010.16` | x64 | ❌ | en-US |
+| 769 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (Current) | `17.14.38010.16` | x64 | ❌ | en-US |
+| 770 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.2) | `17.2.34408.132` | x64 | ❌ | en-US |
 | 771 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.10) | `17.10.36631.13` | x64 | ❌ | en-US |
 | 772 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.12) | `17.12.37502.7` | x64 | ❌ | en-US |
 | 773 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.8) | `17.8.36227.8` | x64 | ❌ | en-US |
@@ -784,11 +784,11 @@
 | 776 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.4) | `17.4.35026.314` | x64 | ❌ | en-US |
 | 777 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.8) | `17.8.36227.8` | x64 | ❌ | en-US |
 | 778 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.6) | `17.6.35707.66` | x64 | ❌ | en-US |
-| 779 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (Current) | `17.14.38010.16` | x64 | ❌ | en-US |
-| 780 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.4) | `17.4.35026.314` | x64 | ❌ | en-US |
-| 781 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.0) | `17.0.33829.163` | x64 | ❌ | en-US |
-| 782 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.10) | `17.10.36428.16` | x64 | ❌ | en-US |
-| 783 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.12) | `17.12.37502.7` | x64 | ❌ | en-US |
+| 779 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.4) | `17.4.35026.314` | x64 | ❌ | en-US |
+| 780 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.0) | `17.0.33829.163` | x64 | ❌ | en-US |
+| 781 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.10) | `17.10.36428.16` | x64 | ❌ | en-US |
+| 782 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.12) | `17.12.37502.7` | x64 | ❌ | en-US |
+| 783 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (Current) | `17.14.38010.16` | x64 | ❌ | en-US |
 | 784 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.2) | `17.2.34408.132` | x64 | ❌ | en-US |
 | 785 | Microsoft | Microsoft Visual Studio 2026 Professional | Microsoft Visual Studio 2026 Professional (Current) | `18.13.12514.329` | x64 | ❌ | en-US |
 | 786 | Microsoft | Microsoft Visual Studio Team Explorer 2022 | Microsoft Visual Studio Team Explorer 2022 | `17.14.38010.16` | x64 | ❌ | en-US |
@@ -834,52 +834,52 @@
 | 826 | MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.54.1` | x64 | ❌ | en-US |
 | 827 | MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.54.1` | x64 | ❌ | en-US |
 | 828 | MOOS Project Viewer | MOOS Project Viewer | MOOS Project Viewer | `4.4.0` | x86,x64 | ❌ | en-US |
-| 829 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `162.0.1` | x64 | ✅ | ar |
-| 830 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `162.0.1` | x64 | ✅ | es-MX |
-| 831 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `162.0.1` | x64 | ✅ | bg |
-| 832 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `162.0.1` | x64 | ✅ | zh-CN |
+| 829 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `162.0.1` | x64 | ✅ | tr |
+| 830 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `162.0.1` | x64 | ✅ | ar |
+| 831 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `162.0.1` | x64 | ✅ | es-MX |
+| 832 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `162.0.1` | x64 | ✅ | bg |
 | 833 | Mozilla | Mozilla Firefox | Firefox (French) (x64) | `162.0.1` | x64 | ✅ | fr |
-| 834 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `162.0.1` | x64 | ✅ | zh-TW |
+| 834 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `162.0.1` | x64 | ✅ | nb-NO |
 | 835 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `162.0.1` | x64 | ✅ | ru |
 | 836 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `162.0.1` | x64 | ✅ | lv |
-| 837 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `162.0.1` | x64 | ✅ | ko |
-| 838 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `162.0.1` | x64 | ✅ | pl |
-| 839 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `162.0.1` | x64 | ✅ | nn-NO |
-| 840 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `162.0.1` | x64 | ✅ | it |
-| 841 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `162.0.1` | x64 | ✅ | hi-IN |
-| 842 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `162.0.1` | x64 | ✅ | hu |
-| 843 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `162.0.1` | x64 | ✅ | de |
-| 844 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `162.0.1` | x64 | ✅ | cs |
-| 845 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `162.0.1` | x64 | ✅ | eu |
-| 846 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `162.0.1` | x64 | ✅ | et |
-| 847 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `162.0.1` | x64 | ✅ | lt |
-| 848 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `162.0.1` | x64 | ✅ | tr |
-| 849 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `162.0.1` | x64 | ✅ | ja |
-| 850 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `162.0.1` | x64 | ✅ | pt-PT |
-| 851 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `162.0.1` | x64 | ✅ | uk |
-| 852 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `162.0.1` | x64 | ✅ | es-ES |
-| 853 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `162.0.1` | x64 | ✅ | fi |
-| 854 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `162.0.1` | x64 | ✅ | nl |
-| 855 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `162.0.1` | x64 | ✅ | th |
-| 856 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `162.0.1` | x64 | ✅ | en-GB |
-| 857 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `162.0.1` | x64 | ✅ | af |
-| 858 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `162.0.1` | x64 | ✅ | he |
-| 859 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `162.0.1` | x64 | ✅ | nb-NO |
-| 860 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `162.0.1` | x64 | ✅ | kk |
-| 861 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `162.0.1` | x64 | ✅ | gl |
-| 862 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `162.0.1` | x64 | ✅ | en-CA |
-| 863 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `162.0.1` | x64 | ✅ | sk |
-| 864 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `162.0.1` | x64 | ✅ | ro |
-| 865 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `162.0.1` | x64 | ✅ | sv-SE |
-| 866 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `162.0.1` | x64 | ✅ | ms |
-| 867 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `162.0.1` | x64 | ✅ | vi |
-| 868 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `162.0.1` | x64 | ✅ | pt-BR |
-| 869 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `162.0.1` | x64 | ✅ | da |
-| 870 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `162.0.1` | x64 | ✅ | sl |
-| 871 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `162.0.1` | x64 | ✅ | el |
-| 872 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `162.0.1` | x64 | ✅ | sr |
-| 873 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `162.0.1` | x64 | ✅ | id |
-| 874 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `162.0.1` | x64 | ✅ | hr |
+| 837 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `162.0.1` | x64 | ✅ | sv-SE |
+| 838 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `162.0.1` | x64 | ✅ | nn-NO |
+| 839 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `162.0.1` | x64 | ✅ | hi-IN |
+| 840 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `162.0.1` | x64 | ✅ | hu |
+| 841 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `162.0.1` | x64 | ✅ | it |
+| 842 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `162.0.1` | x64 | ✅ | eu |
+| 843 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `162.0.1` | x64 | ✅ | et |
+| 844 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `162.0.1` | x64 | ✅ | lt |
+| 845 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `162.0.1` | x64 | ✅ | sr |
+| 846 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `162.0.1` | x64 | ✅ | pt-PT |
+| 847 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `162.0.1` | x64 | ✅ | es-ES |
+| 848 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `162.0.1` | x64 | ✅ | nl |
+| 849 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `162.0.1` | x64 | ✅ | ko |
+| 850 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `162.0.1` | x64 | ✅ | th |
+| 851 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `162.0.1` | x64 | ✅ | af |
+| 852 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `162.0.1` | x64 | ✅ | he |
+| 853 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `162.0.1` | x64 | ✅ | zh-CN |
+| 854 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `162.0.1` | x64 | ✅ | kk |
+| 855 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `162.0.1` | x64 | ✅ | pl |
+| 856 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `162.0.1` | x64 | ✅ | gl |
+| 857 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `162.0.1` | x64 | ✅ | sk |
+| 858 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `162.0.1` | x64 | ✅ | en-CA |
+| 859 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `162.0.1` | x64 | ✅ | fi |
+| 860 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `162.0.1` | x64 | ✅ | ro |
+| 861 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `162.0.1` | x64 | ✅ | ms |
+| 862 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `162.0.1` | x64 | ✅ | vi |
+| 863 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `162.0.1` | x64 | ✅ | zh-TW |
+| 864 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `162.0.1` | x64 | ✅ | ja |
+| 865 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `162.0.1` | x64 | ✅ | hr |
+| 866 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `162.0.1` | x64 | ✅ | pt-BR |
+| 867 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `162.0.1` | x64 | ✅ | de |
+| 868 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `162.0.1` | x64 | ✅ | da |
+| 869 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `162.0.1` | x64 | ✅ | sl |
+| 870 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `162.0.1` | x64 | ✅ | el |
+| 871 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `162.0.1` | x64 | ✅ | id |
+| 872 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `162.0.1` | x64 | ✅ | uk |
+| 873 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `162.0.1` | x64 | ✅ | cs |
+| 874 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `162.0.1` | x64 | ✅ | en-GB |
 | 875 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Portuguese Brazilian) (x64) | `102.15.1` | x64 | ✅ | pt-BR |
 | 876 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Greek) (x64) | `102.15.1` | x64 | ✅ | el |
 | 877 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Lithuanian) (x64) | `102.15.1` | x64 | ✅ | lt |
@@ -1249,33 +1249,33 @@
 | 1241 | Raising the Floor – US inc. | Morphic | Morphic | `1.10.25153.2` | x64 | ❌ | en-US |
 | 1242 | Rakuten Kobo Inc. | Kobo | Kobo | `4.38.23483` | x86,x64 | ❌ | en-US |
 | 1243 | Rarlab | Rarlab WinRAR | WinRAR (Italian) (x64) | `7.23` | x64 | ❌ | it |
-| 1244 | Rarlab | Rarlab WinRAR | WinRAR (Czech) (x64) | `7.23` | x64 | ❌ | cs |
-| 1245 | Rarlab | Rarlab WinRAR | WinRAR (Hungarian) (x64) | `7.30` | x64 | ❌ | hu |
-| 1246 | Rarlab | Rarlab WinRAR | WinRAR (Swedish) (x64) | `7.23` | x64 | ❌ | sv |
-| 1247 | Rarlab | Rarlab WinRAR | WinRAR (Bulgarian) (x64) | `7.23` | x64 | ❌ | bg |
-| 1248 | Rarlab | Rarlab WinRAR | WinRAR (Serbian Cyrillic) (x64) | `7.23` | x64 | ❌ | sr |
-| 1249 | Rarlab | Rarlab WinRAR | WinRAR (Vietnamese) (x64) | `7.30` | x64 | ❌ | vi |
-| 1250 | Rarlab | Rarlab WinRAR | WinRAR (Portuguese Brazilian) (x64) | `7.30` | x64 | ❌ | pt-BR |
-| 1251 | Rarlab | Rarlab WinRAR | WinRAR (Finnish) (x64) | `7.23` | x64 | ❌ | fi |
-| 1252 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Traditional) (x64) | `7.30` | x64 | ❌ | zh-TW |
-| 1253 | Rarlab | Rarlab WinRAR | WinRAR (Dutch) (x64) | `7.23` | x64 | ❌ | nl |
-| 1254 | Rarlab | Rarlab WinRAR | WinRAR (Slovenian) (x64) | `7.30` | x64 | ❌ | sl |
-| 1255 | Rarlab | Rarlab WinRAR | WinRAR (Romanian) (x64) | `7.22` | x64 | ❌ | ro |
-| 1256 | Rarlab | Rarlab WinRAR | WinRAR (Hebrew) (x64) | `6.24` | x64 | ❌ | he |
-| 1257 | Rarlab | Rarlab WinRAR | WinRAR (Ukrainian) (x64) | `7.30` | x64 | ❌ | uk |
-| 1258 | Rarlab | Rarlab WinRAR | WinRAR (English) (x64) | `7.30` | x64 | ❌ | en-US |
-| 1259 | Rarlab | Rarlab WinRAR | WinRAR (Spanish) (x64) | `7.30` | x64 | ❌ | es |
+| 1244 | Rarlab | Rarlab WinRAR | WinRAR (Spanish) (x64) | `7.30` | x64 | ❌ | es |
+| 1245 | Rarlab | Rarlab WinRAR | WinRAR (Czech) (x64) | `7.23` | x64 | ❌ | cs |
+| 1246 | Rarlab | Rarlab WinRAR | WinRAR (Hungarian) (x64) | `7.30` | x64 | ❌ | hu |
+| 1247 | Rarlab | Rarlab WinRAR | WinRAR (Swedish) (x64) | `7.23` | x64 | ❌ | sv |
+| 1248 | Rarlab | Rarlab WinRAR | WinRAR (Bulgarian) (x64) | `7.23` | x64 | ❌ | bg |
+| 1249 | Rarlab | Rarlab WinRAR | WinRAR (Serbian Cyrillic) (x64) | `7.23` | x64 | ❌ | sr |
+| 1250 | Rarlab | Rarlab WinRAR | WinRAR (Vietnamese) (x64) | `7.30` | x64 | ❌ | vi |
+| 1251 | Rarlab | Rarlab WinRAR | WinRAR (Portuguese Brazilian) (x64) | `7.30` | x64 | ❌ | pt-BR |
+| 1252 | Rarlab | Rarlab WinRAR | WinRAR (Finnish) (x64) | `7.23` | x64 | ❌ | fi |
+| 1253 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Traditional) (x64) | `7.30` | x64 | ❌ | zh-TW |
+| 1254 | Rarlab | Rarlab WinRAR | WinRAR (Dutch) (x64) | `7.23` | x64 | ❌ | nl |
+| 1255 | Rarlab | Rarlab WinRAR | WinRAR (Slovenian) (x64) | `7.30` | x64 | ❌ | sl |
+| 1256 | Rarlab | Rarlab WinRAR | WinRAR (Romanian) (x64) | `7.22` | x64 | ❌ | ro |
+| 1257 | Rarlab | Rarlab WinRAR | WinRAR (Hebrew) (x64) | `6.24` | x64 | ❌ | he |
+| 1258 | Rarlab | Rarlab WinRAR | WinRAR (Ukrainian) (x64) | `7.30` | x64 | ❌ | uk |
+| 1259 | Rarlab | Rarlab WinRAR | WinRAR (English) (x64) | `7.30` | x64 | ❌ | en-US |
 | 1260 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Simplified) (x64) | `7.23` | x64 | ❌ | zh-CN |
 | 1261 | Rarlab | Rarlab WinRAR | WinRAR (Arabic) (x64) | `7.23` | x64 | ❌ | ar |
 | 1262 | Rarlab | Rarlab WinRAR | WinRAR (Portuguese) (x64) | `7.30` | x64 | ❌ | pt |
 | 1263 | Rarlab | Rarlab WinRAR | WinRAR (French) (x64) | `7.23` | x64 | ❌ | fr |
 | 1264 | Rarlab | Rarlab WinRAR | WinRAR (Polish) (x64) | `7.23` | x64 | ❌ | pl |
-| 1265 | Rarlab | Rarlab WinRAR | WinRAR (Norwegian) (x64) | `7.01` | x64 | ❌ | nb |
-| 1266 | Rarlab | Rarlab WinRAR | WinRAR (Japanese) (x64) | `7.22` | x64 | ❌ | ja |
-| 1267 | Rarlab | Rarlab WinRAR | WinRAR (Danish) (x64) | `7.30` | x64 | ❌ | da |
-| 1268 | Rarlab | Rarlab WinRAR | WinRAR (Slovak) (x64) | `7.23` | x64 | ❌ | sk |
-| 1269 | Rarlab | Rarlab WinRAR | WinRAR (Thai) (x64) | `7.30` | x64 | ❌ | th |
-| 1270 | Rarlab | Rarlab WinRAR | WinRAR (German) (x64) | `7.30` | x64 | ❌ | de |
+| 1265 | Rarlab | Rarlab WinRAR | WinRAR (German) (x64) | `7.30` | x64 | ❌ | de |
+| 1266 | Rarlab | Rarlab WinRAR | WinRAR (Norwegian) (x64) | `7.01` | x64 | ❌ | nb |
+| 1267 | Rarlab | Rarlab WinRAR | WinRAR (Japanese) (x64) | `7.22` | x64 | ❌ | ja |
+| 1268 | Rarlab | Rarlab WinRAR | WinRAR (Danish) (x64) | `7.30` | x64 | ❌ | da |
+| 1269 | Rarlab | Rarlab WinRAR | WinRAR (Slovak) (x64) | `7.23` | x64 | ❌ | sk |
+| 1270 | Rarlab | Rarlab WinRAR | WinRAR (Thai) (x64) | `7.30` | x64 | ❌ | th |
 | 1271 | Rarlab | Rarlab WinRAR | WinRAR (Russian) (x64) | `7.30` | x64 | ❌ | ru |
 | 1272 | Rarlab | Rarlab WinRAR | WinRAR (Korean) (x64) | `7.30` | x64 | ❌ | ko |
 | 1273 | Raspberry Pi Ltd | Raspberry Pi Imager | Raspberry Pi Imager | `2.1` | x64 | ❌ | en-US |

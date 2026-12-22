@@ -1,9 +1,9 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261222_062119_AppCatalog.json` (exported 2026-12-22 06:21:19)  
+> **Comparing:** `20261222_190430_AppCatalog.json` (exported 2026-12-22 19:04:30)  
 > **vs:** `20261122_061444_AppCatalog.json` (exported 2026-11-22 06:14:44)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-22 06:22 UTC
+> **Generated:** 2026-12-22 19:05 UTC
 
 ## Summary
 
@@ -98,7 +98,7 @@
 | Cloud Software Group, Inc. | XenCenter | XenCenter | `2026.6.0` | `2026.7.0` | Version |
 | Cloudflare, Inc. | Cloudflare One Client | Cloudflare One Client | `26.8.2115.0` | `26.9.4083.0` | Version |
 | code4ward.net e.U. | Royal TS | Royal TS (x64) | `7.04.51113.0` | `26.0.1000.0` | Version, App Name, Branch, Detection rules, MSI upgrade code |
-| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9820.32758` | `7.1.9842.25540` | Version |
+| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9820.32758` | `7.1.0.2` | Version |
 | CPUID, Inc | CPU-Z | CPU-Z (x64) | `3.02` | `3.02.1` | Version |
 | Creative Force | Creative Force Kelvin | Kelvin (MSI) | `6.9.0` | `6.17.0` | Version, Branch |
 | Creative Force | Creative Force Triad | Triad (EXE) | `4.6.0` | `4.8.0` | Version, Branch, Install command, Uninstall command |
@@ -158,7 +158,7 @@
 | HP Development Company, L.P. | HP Client Management Script Library | HP Client Management Script Library (x86) (exe) | `1.9.0` | `1.9.1` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Description |
 | Ideamerit s.r.o. | Luna Modeler | Luna Modeler | `15.0.0` | `16.0.0` | Version |
 | IDM Computer Solutions | UltraFTP | UltraFTP | `25.0.14` | `25.0.18` | Version |
-| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.22.0` | `2.11.34.0` | Version |
+| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.22.0` | `2.12.0.0` | Version |
 | Intermedia.net, Inc. | Intermedia Unite | Intermedia Unite (x64) | `2.34.121.0` | `2.35.27.0` | Version |
 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.933.1` | `5.4.940.0` | Version |
 | International GeoGebra Institute | GeoGebra 6 | GeoGebra 6 | `6.0.936.0` | `6.0.940.0` | Version |

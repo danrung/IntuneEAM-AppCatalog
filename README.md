@@ -59,7 +59,7 @@ Items are table-based HTML with inline styles only, so they render in Outlook's 
 | Publishers | 505 |
 | Auto-Update Capable | 373 (23.1%) |
 | Available Locales | 88 |
-| Last Export | 2026-12-22 06:21:19 |
+| Last Export | 2026-12-22 19:04:30 |
 <!-- CATALOG_STATS_END -->
 
 ## Data Fields

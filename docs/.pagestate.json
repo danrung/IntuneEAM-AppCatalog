@@ -10985,6 +10985,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-22",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.1.9842.25540",
+      "7.1.0.2",
+      1
+     ]
+    ]
    }
   ],
   "cpuid-inc-cpu-z": [
@@ -22741,6 +22754,19 @@
      [
       "2.11.33.0",
       "2.11.34.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-22",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.11.34.0",
+      "2.12.0.0",
       1
      ]
     ]
@@ -51412,7 +51438,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261222_062119_AppCatalog.json",
+ "history_through": "20261222_190430_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -51421,8 +51447,8 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "80a98de9f1a10ffb3a6a109c295a16ab8eb7f9ff",
-   "hash": "d87ce625aac71f1ea3e95cc8ee8d97cbcd641c0c",
+   "exact": "e94f4e668b3ede1c782517f3a0f80d7c517fe9ba",
+   "hash": "2f02107af46d2776e1e726986d0ee9d7f7df2da3",
    "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
@@ -52301,9 +52327,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/coolutils-mail-viewer.html": {
-   "exact": "11e7346c26db7c7bdca41db47b4c2606a2d014de",
-   "hash": "11e7346c26db7c7bdca41db47b4c2606a2d014de",
-   "lastmod": "2026-12-15"
+   "exact": "8bbbf7e038a02d1fac308e276007e8e1cf0f3e09",
+   "hash": "8bbbf7e038a02d1fac308e276007e8e1cf0f3e09",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/counterpath-corporation-bria-enterprise.html": {
    "exact": "4c5da268658c3994ccfc9fbb03b3ea8ab6b710ee",
@@ -53201,9 +53227,9 @@
    "lastmod": "2026-11-23"
   },
   "https://eam.drung.dev/apps/inknoe-classpoint.html": {
-   "exact": "a1631d2a652ebbed2030f8358244df69859c3002",
-   "hash": "a1631d2a652ebbed2030f8358244df69859c3002",
-   "lastmod": "2026-12-21"
+   "exact": "b5c5f9684f4eafb9ceed96105922e1f553ae5b87",
+   "hash": "b5c5f9684f4eafb9ceed96105922e1f553ae5b87",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/inkscape.html": {
    "exact": "b4352e4da9a3bd3fe0ca8e73445d1f531f6697ea",
@@ -54291,8 +54317,8 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "456ecf495f522de35bdf99ee4ef33e57e0a3acde",
-   "hash": "456ecf495f522de35bdf99ee4ef33e57e0a3acde",
+   "exact": "63086bf9ebbf2b51aeba1b1f7230ac6227f34e77",
+   "hash": "63086bf9ebbf2b51aeba1b1f7230ac6227f34e77",
    "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
@@ -54871,7 +54897,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "2a41d90f3dcdda5701c2063d70a01ee7531ce0ba",
+   "exact": "258bce148f1a19e8d2314c1dfe47a7bf351c4b42",
    "hash": "9ed6598fdb4e13fb81fe8d8f082aa0182844739d",
    "lastmod": "2026-12-22"
   },
