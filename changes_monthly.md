@@ -1,22 +1,22 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261221_210051_AppCatalog.json` (exported 2026-12-21 21:00:51)  
-> **vs:** `20261121_190137_AppCatalog.json` (exported 2026-11-21 19:01:37)  
+> **Comparing:** `20261222_062119_AppCatalog.json` (exported 2026-12-22 06:21:19)  
+> **vs:** `20261122_061444_AppCatalog.json` (exported 2026-11-22 06:14:44)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-21 21:01 UTC
+> **Generated:** 2026-12-22 06:22 UTC
 
 ## Summary
 
 | Change | Count |
 |--------|------:|
-| ✅ Added | 16 |
+| ✅ Added | 17 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 419 |
-| 🧩 Repackaged | 5 |
+| 🔄 Updated | 424 |
+| 🧩 Repackaged | 6 |
 
 > 125 further packages got a new package id with no change to the catalog entry or the deployment details.
 
-## ✅ Added (16 packages)
+## ✅ Added (17 packages)
 
 | Publisher | App | Branch | Version | Architecture |
 |-----------|-----|--------|---------|:------------:|
@@ -25,6 +25,7 @@
 | Creative Force | Creative Force Kelvin | Kelvin (EXE) | `6.17.0` | x64 |
 | Creative Force | Creative Force Triad | Triad (MSI) | `4.8.0` | x64 |
 | Egnyte, Inc. | Egnyte Connect Desktop App | Egnyte Connect Desktop App (x64) | `4.10.0.217` | x64 |
+| Logitech | Logitech Logi Options+ | Logitech Logi Options+ (Offline Installer) | `3.0.1033036` | x64 |
 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.20 | `9.20.0.58427` | x64 |
 | QNAP | QNAP Qsync | QNAP Qsync (x64) | `6.2.01203` | x64 |
 | RStudio | Rstudio | RStudio 2026.11 | `2026.11.0.0` | x64 |
@@ -37,7 +38,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.540` | x64 |
 
-## 🔄 Updated (419 packages)
+## 🔄 Updated (424 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -56,6 +57,7 @@
 | Amazon Web Services Developer Relations | Amazon AWS Command Line Interface | AWS Command Line Interface (x64) | `1.46.3` | `1.46.4` | Version |
 | Amazon Web Services, Inc | Amazon Redshift ODBC driver | Amazon Redshift ODBC driver | `2.3.1.0` | `2.3.2.0` | Version |
 | Ansgar Becker | HeidiSQL | HeidiSQL | `12.22.0.7382` | `12.23.0.7453` | Version |
+| AnyDesk Software GmbH | AnyDesk | AnyDesk (EXE) | `9.7.10` | `9.8.5` | Version |
 | Articulate | Articulate 360 | Articulate 360 (EXE) | `1.130.39111.0` | `1.132.39598.0` | Version |
 | Atlassian Inc | Atlassian Companion | Atlassian Companion | `3.4.0` | `3.4.1` | Version |
 | Atlassian Inc | Atlassian Confluence | Atlassian Confluence 10.2 | `10.2.20` | `10.2.23` | Version |
@@ -80,6 +82,7 @@
 | Box, Inc. | Box Drive | Box Drive (x64) (msi) | `2.55.145` | `2.56.275` | Version, Branch, Publisher, Auto-Update, Install command, Uninstall command, Detection rules, Description |
 | Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.99.57` | `1.101.67` | Version |
 | Brink Software B.V. | Ibis Calculeren voor Bouw | Ibis Calculeren voor Bouw | `4.3.246.0` | `4.4.363.0` | Version |
+| BrowserStack | BrowserStackLocal | BrowserStackLocal | `3.7.8` | `3.7.9` | Version |
 | Burnaware | BurnAware Free | BurnAware Free | `19.5` | `19.7` | Version |
 | Cake.com Inc. | Clockify | Clockify | `2.4.4` | `2.4.5` | Version |
 | Caphyon | Caphyon Advanced Installer | Advanced Installer | `24.2.1` | `24.3` | Version |
@@ -174,6 +177,7 @@
 | JetBrains | IntelliJ IDEA Community | IntelliJ IDEA Community 2025.2 (x64) | `2025.2.6.4` | `2025.2.6.5` | Version |
 | JetBrains | JetBrains dotUltimate | dotUltimate 2025.2 | `2025.2.3` | `2025.2.6.3` | Version |
 | JetBrains | JetBrains dotUltimate | dotUltimate 2026.2 | `2026.2.5` | `2026.2.6` | Version |
+| JetBrains | TeamCity | TeamCity | `2026.2.2` | `2026.3` | Version |
 | JetBrains | WebStorm | WebStorm 2025.2 (x64) | `2025.2.6.3` | `2025.2.6.4` | Version |
 | JetBrains | WebStorm | WebStorm 2025.3 (x64) | `2025.3.6.2` | `2025.3.6.3` | Version |
 | JetBrains | WebStorm | WebStorm 2026.1 (x64) | `2026.1.5.1` | `2026.1.5.3` | Version |
@@ -182,6 +186,7 @@
 | Kai Kramer | KeyStore Explorer | KeyStore Explorer | `5.7.0` | `5.7.1` | Version |
 | Kandra Labs, Inc. | Zulip | Zulip (x64) | `5.14.2` | `5.14.3` | Version |
 | KeePassXC Team | KeePassXC | KeePassXC (x64) (msi) | `2.8.0` | `2.8.0` | Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
+| Keeper | Keeper | Keeper | `18.6.6.0` | `18.7.0.0` | Version |
 | KNIME AG | KNIME Analytics Platform | KNIME Analytics Platform | `5.12.0` | `5.12.1` | Version |
 | Kovid Goyal | Calibre | Calibre (x64) | `9.18.0` | `9.21.0` | Version |
 | Krisp | Krisp | Krisp 3.x | `3.19.7` | `3.20.9` | Version |
@@ -203,7 +208,7 @@
 | Microsoft | Microsoft Azure Connected Machine Agent | Azure Connected Machine Agent | `1.70.03595.3521` | `1.71.03627.3635` | Version |
 | Microsoft | Microsoft Azure PowerShell | Azure PowerShell (x64) | `17.0.0.41393` | `17.1.0.41426` | Version |
 | Microsoft | Microsoft Azure Storage Explorer | Azure Storage Explorer (x64) | `1.47.1` | `1.48.0` | Version |
-| Microsoft | Microsoft Edge | Microsoft Edge (x64) (msi) | `149.0.4022.96` | `159.0.4402.55` | Version, App Name, Branch, Uninstall command, Description |
+| Microsoft | Microsoft Edge | Microsoft Edge (x64) (msi) | `149.0.4022.96` | `159.0.4402.72` | Version, App Name, Branch, Uninstall command, Description |
 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `159.0.4402.7` | `160.0.4443.27` | Version |
 | Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `160.0.4408.0` | `161.0.4465.0` | Version |
 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Chinese Simplified) (x64) | `17.11.1.1` | `17.12.1.1` | Version |
@@ -245,7 +250,7 @@
 | Microsoft Corporation | Microsoft .NET SDK 9.0 | Microsoft .NET SDK 9.0 (x64) (exe) | `9.0.321` | `9.0.321` | Branch, Publisher, Installer type, Detection rules, Description |
 | Microsoft Corporation | Microsoft Edge WebView2 Runtime | Microsoft Edge WebView2 Runtime (x64) (exe) | `152.0.4191.66` | `159.0.4402.72` | Version, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, Return codes, Description |
 | Microsoft Corporation | Microsoft OneDrive | Microsoft OneDrive (x64) (exe) | `26.204.1019.0009` | `26.218.1108.0006` | Version, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, Return codes, Description |
-| Microsoft Corporation | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) (exe) | `2.159.1231.0` | `2.161.732.0` | Version, Branch, Publisher, Auto-Update, Locales, Install command, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
+| Microsoft Corporation | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) (exe) | `2.159.1231.0` | `2.161.851.0` | Version, Branch, Publisher, Auto-Update, Locales, Install command, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
 | Microsoft Corporation | Microsoft Purview Information Protection Client | Microsoft Purview Information Protection Client (x86) (msi) | `3.2.181.0` | `3.2.181.0` | App Name, Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Return codes, Description |
 | Microsoft Corporation | Microsoft Visual Studio Code | Microsoft Visual Studio Code (x64) (exe) | `1.147.0` | `1.151.1` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
 | Microsoft Corporation | PowerShell | PowerShell 7.6 (x64) (msi) | `7.6.10` | `7.6.11.0` | Version, App Name, Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
@@ -414,6 +419,7 @@
 | SnelStart | SnelStart | SnelStart | `12.195.179` | `12.197.5` | Version |
 | SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.1` | `2.5.4` | Version |
 | Softland | Softland doPDF | doPDF | `11.9.532` | `11.9.534` | Version |
+| Splashtop Inc. | Splashtop Business | Splashtop Business | `3.8.6.1` | `3.8.6.6` | Version |
 | SRWare | SRWare Iron | Iron (x64) | `154.0.8100.0` | `159.0.8350.0` | Version |
 | Stefan Freischlad | Filius | Filius | `2.14.0` | `2.15.0` | Version |
 | TablePlus, Inc | TablePlus | TablePlus | `26.10.2` | `27.5.0` | Version |
@@ -461,12 +467,13 @@
 | Zoom Video Communications, Inc. | Zoom VDI Universal Plugin | Zoom VDI Universal Plugin (x64) | `7.0.12.27080` | `7.2.10.27220` | Version |
 | Zotero | Zotero | Zotero (x64) | `10.0.8` | `10.0.11` | Version |
 
-## 🧩 Repackaged (5 packages)
+## 🧩 Repackaged (6 packages)
 
 Same branch and version, new package, and the deployment template Intune creates from it changed.
 
 | Publisher | App | Branch | Version | Changed |
 |-----------|-----|--------|:-------:|---------|
+| Dell, Inc. | RVTools | RVTools | `4.8.2` | Installer size |
 | Iniciativas Informáticas y de Comunicación | Air Explorer | Air Explorer | `6.0.0.0` | Installer size |
 | Oracle | Oracle Java SE Development Kit 17 | Oracle Java SE Development Kit 17 (x64) | `17.0.21.1` | Detection rules |
 | Simon Tatham | PuTTY CAC | PuTTY CAC (x64) | `0.85` | Install command, Uninstall command, Detection rules, MSI product code, Installer file, Installer size |

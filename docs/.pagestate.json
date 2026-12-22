@@ -429,6 +429,7 @@
   "loft-devpod": "2025-12-07",
   "logitech-bolt": "2025-12-07",
   "logitech-camera-settings": "2025-12-07",
+  "logitech-logi-options": "2026-12-22",
   "logitech-logi-tune": "2025-12-07",
   "logitech-options": "2025-12-07",
   "logitech-presentation": "2025-12-07",
@@ -4207,6 +4208,19 @@
      [
       "9.7.2",
       "9.7.10",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-22",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.7.10",
+      "9.8.5",
       1
      ]
     ]
@@ -8338,6 +8352,19 @@
      [
       "3.7.7",
       "3.7.8",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-22",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.7.8",
+      "3.7.9",
       1
      ]
     ]
@@ -12939,6 +12966,17 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-22",
+    "fields": [],
+    "removed": 0,
+    "repack_fields": [
+     "Installer size"
+    ],
+    "repackaged": 1,
+    "versions": []
    }
   ],
   "devolutions-inc-devolutions-launcher": [
@@ -24744,6 +24782,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-22",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2026.2.2",
+      "2026.3",
+      1
+     ]
+    ]
    }
   ],
   "jetbrains-webstorm": [
@@ -25650,6 +25701,19 @@
      [
       "18.6.5.0",
       "18.6.6.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-22",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "18.6.6.0",
+      "18.7.0.0",
       1
      ]
     ]
@@ -26826,6 +26890,18 @@
       1
      ]
     ]
+   }
+  ],
+  "logitech-logi-options": [
+   {
+    "added": 1,
+    "branches_added": [
+     "Logitech Logi Options+ (Offline Installer)"
+    ],
+    "date": "2026-12-22",
+    "fields": [],
+    "removed": 0,
+    "versions": []
    }
   ],
   "logitech-logi-tune": [
@@ -28793,6 +28869,19 @@
     ],
     "removed": 0,
     "versions": []
+   },
+   {
+    "added": 0,
+    "date": "2026-12-22",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.161.732.0",
+      "2.161.851.0",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-corporation-microsoft-purview-information-protection-client": [
@@ -29070,6 +29159,19 @@
      [
       "149.0.4022.96",
       "159.0.4402.55",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-22",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "159.0.4402.55",
+      "159.0.4402.72",
       1
      ]
     ]
@@ -44123,6 +44225,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-22",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.8.6.1",
+      "3.8.6.6",
+      1
+     ]
+    ]
    }
   ],
   "squirrels-reflector-4": [
@@ -51297,7 +51412,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261221_210051_AppCatalog.json",
+ "history_through": "20261222_062119_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -51306,9 +51421,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "e6c619298b261b48252ece8afd3d611b1acbcb53",
-   "hash": "68e4397428119dc8c366d7ef861d3f87c1085d54",
-   "lastmod": "2026-12-21"
+   "exact": "80a98de9f1a10ffb3a6a109c295a16ab8eb7f9ff",
+   "hash": "d87ce625aac71f1ea3e95cc8ee8d97cbcd641c0c",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "951916d507a36d10e273824d7803a1dd0ac6713d",
@@ -51531,9 +51646,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/anydesk-software-gmbh-anydesk.html": {
-   "exact": "30668f7b774b63423e2d8fca135cbf2316901233",
-   "hash": "30668f7b774b63423e2d8fca135cbf2316901233",
-   "lastmod": "2026-11-05"
+   "exact": "5504d6567e61c1bc71ac66569e92bb08f0b10dd7",
+   "hash": "5504d6567e61c1bc71ac66569e92bb08f0b10dd7",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/anywhere365-integrator.html": {
    "exact": "2d559bfc98812dd530d8d190b1502d224ae5595e",
@@ -51946,9 +52061,9 @@
    "lastmod": "2026-11-06"
   },
   "https://eam.drung.dev/apps/browserstacklocal.html": {
-   "exact": "460f2a0f15891808efc3318e497cac8267461017",
-   "hash": "460f2a0f15891808efc3318e497cac8267461017",
-   "lastmod": "2026-11-05"
+   "exact": "ed0772cf8125419213d26152fa392340dc4bee84",
+   "hash": "ed0772cf8125419213d26152fa392340dc4bee84",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/bullzip-pdf-to-word.html": {
    "exact": "8cf503e20865e20b6228e9ba758716d59c71b361",
@@ -52336,9 +52451,9 @@
    "lastmod": "2026-12-18"
   },
   "https://eam.drung.dev/apps/dell-inc-rvtools.html": {
-   "exact": "2e71c7cb89b86d8f8b8943728abe725f654d4469",
-   "hash": "2e71c7cb89b86d8f8b8943728abe725f654d4469",
-   "lastmod": "2026-12-18"
+   "exact": "90517b0161bf5c1c6d3bd31e4caeff31a0f7a1df",
+   "hash": "90517b0161bf5c1c6d3bd31e4caeff31a0f7a1df",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/devolutions-inc-devolutions-launcher.html": {
    "exact": "d4c81d5246646484398809078fa1e3476fa3060d",
@@ -53266,9 +53381,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/jetbrains-teamcity.html": {
-   "exact": "8520e12a721229a4b6a415d6d6bc6234710c6118",
-   "hash": "8520e12a721229a4b6a415d6d6bc6234710c6118",
-   "lastmod": "2026-11-20"
+   "exact": "0367a2be13642cfe99e2fd832c06299ecf40a914",
+   "hash": "0367a2be13642cfe99e2fd832c06299ecf40a914",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/jetbrains-webstorm-2022-2.html": {
    "exact": "af4e03224778901add9cdc90b247ec42c2a174db",
@@ -53321,9 +53436,9 @@
    "lastmod": "2026-12-18"
   },
   "https://eam.drung.dev/apps/keeper.html": {
-   "exact": "e2135a39ae91e2bfe736a6520977e15840be3056",
-   "hash": "e2135a39ae91e2bfe736a6520977e15840be3056",
-   "lastmod": "2026-11-05"
+   "exact": "37b0fd39ff1b5ea8d0e047768fb751aa6fb77ec3",
+   "hash": "37b0fd39ff1b5ea8d0e047768fb751aa6fb77ec3",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/keeweb.html": {
    "exact": "e0e8cc5b704c7b31ba9ec19b6a2defadec2e3ecb",
@@ -53446,39 +53561,44 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/logitech-bolt.html": {
-   "exact": "d93ff7f8524914c814e08afdd9dcaf41fcea1574",
-   "hash": "d93ff7f8524914c814e08afdd9dcaf41fcea1574",
-   "lastmod": "2026-11-05"
+   "exact": "b8f212a419363521a62627c19f3b42e086bb00bd",
+   "hash": "b8f212a419363521a62627c19f3b42e086bb00bd",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/logitech-camera-settings.html": {
-   "exact": "ec2b73fdbb33e7bca38b74062b7e7b3bdccf4c38",
-   "hash": "ec2b73fdbb33e7bca38b74062b7e7b3bdccf4c38",
-   "lastmod": "2026-11-05"
+   "exact": "fe3a2f3c9c8a5152b54fdc3db0ed081e4d5ceb98",
+   "hash": "fe3a2f3c9c8a5152b54fdc3db0ed081e4d5ceb98",
+   "lastmod": "2026-12-22"
+  },
+  "https://eam.drung.dev/apps/logitech-logi-options.html": {
+   "exact": "f6d51b202540fd84b743eca14183faa096a324b8",
+   "hash": "f6d51b202540fd84b743eca14183faa096a324b8",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/logitech-logi-tune.html": {
-   "exact": "88416564ba8188d98cc1bb0378526d09699a7bc3",
-   "hash": "88416564ba8188d98cc1bb0378526d09699a7bc3",
-   "lastmod": "2026-11-05"
+   "exact": "61d08b790659a344c7d65a551cd6f27ddcac78ca",
+   "hash": "61d08b790659a344c7d65a551cd6f27ddcac78ca",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/logitech-options.html": {
-   "exact": "c2811f12fec88ba00579369d6677619ae0e38422",
-   "hash": "c2811f12fec88ba00579369d6677619ae0e38422",
-   "lastmod": "2026-11-05"
+   "exact": "8bd92b6247c6e522287c34cdb4e2ee84d7da666b",
+   "hash": "8bd92b6247c6e522287c34cdb4e2ee84d7da666b",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/logitech-presentation.html": {
-   "exact": "2c26551884f9ee9f7b37b54c0a495d7fd6e7f561",
-   "hash": "2c26551884f9ee9f7b37b54c0a495d7fd6e7f561",
-   "lastmod": "2026-11-05"
+   "exact": "abbc42dfe58508f50926e270eff9ad994dbc9348",
+   "hash": "abbc42dfe58508f50926e270eff9ad994dbc9348",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/logitech-setpoint.html": {
-   "exact": "9940074e64b2446a19ce7e97843e270bcd27b107",
-   "hash": "9940074e64b2446a19ce7e97843e270bcd27b107",
-   "lastmod": "2026-11-05"
+   "exact": "ed7c1f4001f23d056decfc4afe1c74060c6550de",
+   "hash": "ed7c1f4001f23d056decfc4afe1c74060c6550de",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/logitech-sync-app.html": {
-   "exact": "22b7605f1fde692b6427eebd9e405628cd8cabbe",
-   "hash": "22b7605f1fde692b6427eebd9e405628cd8cabbe",
-   "lastmod": "2026-11-06"
+   "exact": "9f07b1aaa652648478948280c0cc465f5a4a64c3",
+   "hash": "9f07b1aaa652648478948280c0cc465f5a4a64c3",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/logmein-client.html": {
    "exact": "1f3b2c9e5f941471bb768222d9861471771cbcec",
@@ -53766,9 +53886,9 @@
    "lastmod": "2026-12-18"
   },
   "https://eam.drung.dev/apps/microsoft-corporation-microsoft-power-bi-desktop.html": {
-   "exact": "3b60890705b09d7075e78283741d985569ecde05",
-   "hash": "3b60890705b09d7075e78283741d985569ecde05",
-   "lastmod": "2026-12-18"
+   "exact": "5593138129d563827fdefa48694492bd3ab156bd",
+   "hash": "5593138129d563827fdefa48694492bd3ab156bd",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/microsoft-corporation-microsoft-purview-information-protection-client.html": {
    "exact": "9623aa5e9206a77e762e2012acc0f9ec168895d3",
@@ -53811,9 +53931,9 @@
    "lastmod": "2026-12-18"
   },
   "https://eam.drung.dev/apps/microsoft-edge.html": {
-   "exact": "27c1525325e15cef91567eecef8a6afe308e7831",
-   "hash": "27c1525325e15cef91567eecef8a6afe308e7831",
-   "lastmod": "2026-12-18"
+   "exact": "1637bbd4034e3df21530f8e96854f31870a130ef",
+   "hash": "1637bbd4034e3df21530f8e96854f31870a130ef",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/microsoft-enterprise-mode-site-list-manager.html": {
    "exact": "76af52b1af52bba68703123b325f69cbaa827854",
@@ -54171,9 +54291,9 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "63086bf9ebbf2b51aeba1b1f7230ac6227f34e77",
-   "hash": "63086bf9ebbf2b51aeba1b1f7230ac6227f34e77",
-   "lastmod": "2026-12-21"
+   "exact": "456ecf495f522de35bdf99ee4ef33e57e0a3acde",
+   "hash": "456ecf495f522de35bdf99ee4ef33e57e0a3acde",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
    "exact": "4012f079a1656f2d1b6a390fe3c4b39de0248bbf",
@@ -54751,9 +54871,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "0e930c8ad6ea66897d6b9fdcb746ebb97666998b",
-   "hash": "30dca6523aeab5f9b7da0946c4fb203cac87518a",
-   "lastmod": "2026-12-21"
+   "exact": "2a41d90f3dcdda5701c2063d70a01ee7531ce0ba",
+   "hash": "9ed6598fdb4e13fb81fe8d8f082aa0182844739d",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -55156,9 +55276,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/splashtop-inc-splashtop-business.html": {
-   "exact": "ce4f652cb68a294e855e550d68733c74b7a03029",
-   "hash": "ce4f652cb68a294e855e550d68733c74b7a03029",
-   "lastmod": "2026-11-05"
+   "exact": "df053a8c0f5545ddfac1a797df37f471e62025da",
+   "hash": "df053a8c0f5545ddfac1a797df37f471e62025da",
+   "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/squirrels-airparrot-2.html": {
    "exact": "b03543734267b82d810b6a2d55ba9fd7f49f89af",

@@ -1,32 +1,33 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261221_210051_AppCatalog.json` (exported 2026-12-21 21:00:51)  
+> **Comparing:** `20261222_062119_AppCatalog.json` (exported 2026-12-22 06:21:19)  
 > **vs:** `20261214_034009_AppCatalog.json` (exported 2026-12-14 03:40:09)  
-> **Span:** 7 days between exports  
-> **Generated:** 2026-12-21 21:01 UTC
+> **Span:** 8 days between exports  
+> **Generated:** 2026-12-22 06:22 UTC
 
 ## Summary
 
 | Change | Count |
 |--------|------:|
-| ✅ Added | 5 |
+| ✅ Added | 6 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 206 |
-| 🧩 Repackaged | 5 |
+| 🔄 Updated | 211 |
+| 🧩 Repackaged | 6 |
 
-> 112 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 115 further packages got a new package id with no change to the catalog entry or the deployment details.
 
-## ✅ Added (5 packages)
+## ✅ Added (6 packages)
 
 | Publisher | App | Branch | Version | Architecture |
 |-----------|-----|--------|---------|:------------:|
 | Creative Force | Creative Force Kelvin | Kelvin (EXE) | `6.17.0` | x64 |
 | Creative Force | Creative Force Triad | Triad (MSI) | `4.8.0` | x64 |
 | Egnyte, Inc. | Egnyte Connect Desktop App | Egnyte Connect Desktop App (x64) | `4.10.0.217` | x64 |
+| Logitech | Logitech Logi Options+ | Logitech Logi Options+ (Offline Installer) | `3.0.1033036` | x64 |
 | QNAP | QNAP Qsync | QNAP Qsync (x64) | `6.2.01203` | x64 |
 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2027 | `2027.0.300` | x64 |
 
-## 🔄 Updated (206 packages)
+## 🔄 Updated (211 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -39,6 +40,7 @@
 | Amazon Web Services | AWS Session Manager Plugin | AWS Session Manager Plugin | `1.2.896.0` | `1.2.936.0` | Version |
 | Amazon Web Services Developer Relations | Amazon AWS Command Line Interface | AWS Command Line Interface (x64) | `1.46.3` | `1.46.4` | Version |
 | Amazon Web Services, Inc | Amazon Redshift ODBC driver | Amazon Redshift ODBC driver | `2.3.1.0` | `2.3.2.0` | Version |
+| AnyDesk Software GmbH | AnyDesk | AnyDesk (EXE) | `9.7.10` | `9.8.5` | Version |
 | Atlassian Inc | Atlassian Companion | Atlassian Companion | `3.4.0` | `3.4.1` | Version |
 | Atomi Systems, Inc. | Saola Animate | Saola Animate | `4.1.0` | `4.1.1` | Version |
 | Binary Fortress Software | ClipboardFusion | ClipboardFusion | `6.4.1` | `6.4.2` | Version |
@@ -49,6 +51,7 @@
 | Boris Eyrich Software | Artweaver Free | Artweaver Free | `8.1.7.4304` | `8.1.8.4479` | Version |
 | Box, Inc. | Box Drive | Box Drive (x64) (msi) | `2.56.275` | `2.56.275` | Branch, Publisher, Auto-Update, Install command, Uninstall command, Detection rules, Description |
 | Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.101.63` | `1.101.67` | Version |
+| BrowserStack | BrowserStackLocal | BrowserStackLocal | `3.7.8` | `3.7.9` | Version |
 | Caphyon | Caphyon Advanced Installer | Advanced Installer | `24.2.1` | `24.3` | Version |
 | Citrix Systems, Inc. | Citrix Workspace | Citrix Workspace (x64) (exe) | `26.3.20.31` | `27.1.0.183` | Version, App Name, Branch, Publisher, Architecture, Installer type, Install command, Uninstall command, Detection rules, Description |
 | ClockAssist | ClockAssist | ClockAssist | `1.1.9831.25089` | `1.1.9847.26297` | Version |
@@ -91,15 +94,17 @@
 | JetBrains | GoLand | GoLand 2026.1 (x64) | `2026.1.5.1` | `2026.1.5.3` | Version |
 | JetBrains | GoLand | GoLand 2026.2 (x64) | `2026.2.6` | `2026.2.7` | Version |
 | JetBrains | JetBrains dotUltimate | dotUltimate 2026.2 | `2026.2.5.1` | `2026.2.6` | Version |
+| JetBrains | TeamCity | TeamCity | `2026.2.2` | `2026.3` | Version |
 | JetBrains | WebStorm | WebStorm 2026.1 (x64) | `2026.1.5.2` | `2026.1.5.3` | Version |
 | JetBrains | WebStorm | WebStorm 2026.2 (x64) | `2026.2.6` | `2026.2.7` | Version |
 | John MacFarlane | Pandoc | Pandoc | `3.14` | `3.15` | Version |
 | KeePassXC Team | KeePassXC | KeePassXC (x64) (msi) | `2.8.0` | `2.8.0` | Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
+| Keeper | Keeper | Keeper | `18.6.6.0` | `18.7.0.0` | Version |
 | Kovid Goyal | Calibre | Calibre (x64) | `9.20.0` | `9.21.0` | Version |
 | Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.10.11` | `8.11.11` | Version |
 | Mattermost Inc. | Mattermost Desktop | Mattermost Desktop (x64) | `6.4.1` | `6.4.3` | Version |
 | Microsoft | Microsoft Azure Storage Explorer | Azure Storage Explorer (x64) | `1.47.1` | `1.48.0` | Version |
-| Microsoft | Microsoft Edge | Microsoft Edge (x64) (msi) | `149.0.4022.96` | `159.0.4402.55` | Version, App Name, Branch, Uninstall command, Description |
+| Microsoft | Microsoft Edge | Microsoft Edge (x64) (msi) | `149.0.4022.96` | `159.0.4402.72` | Version, App Name, Branch, Uninstall command, Description |
 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `160.0.4443.8` | `160.0.4443.27` | Version |
 | Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `161.0.4451.0` | `161.0.4465.0` | Version |
 | Microsoft | Microsoft On-premises data gateway | On-premises data gateway | `3000.342.5` | `3000.346.5` | Version |
@@ -113,7 +118,7 @@
 | Microsoft Corporation | Microsoft .NET SDK 9.0 | Microsoft .NET SDK 9.0 (x64) (exe) | `9.0.321` | `9.0.321` | Branch, Publisher, Installer type, Detection rules, Description |
 | Microsoft Corporation | Microsoft Edge WebView2 Runtime | Microsoft Edge WebView2 Runtime (x64) (exe) | `152.0.4191.66` | `159.0.4402.72` | Version, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, Return codes, Description |
 | Microsoft Corporation | Microsoft OneDrive | Microsoft OneDrive (x64) (exe) | `26.213.1101.0009` | `26.218.1108.0006` | Version, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, Return codes, Description |
-| Microsoft Corporation | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) (exe) | `2.160.1233.0` | `2.161.732.0` | Version, Branch, Publisher, Auto-Update, Locales, Install command, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
+| Microsoft Corporation | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) (exe) | `2.160.1233.0` | `2.161.851.0` | Version, Branch, Publisher, Auto-Update, Locales, Install command, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
 | Microsoft Corporation | Microsoft Purview Information Protection Client | Microsoft Purview Information Protection Client (x86) (msi) | `3.2.181.0` | `3.2.181.0` | App Name, Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Return codes, Description |
 | Microsoft Corporation | Microsoft Visual Studio Code | Microsoft Visual Studio Code (x64) (exe) | `1.150.0` | `1.151.1` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
 | Microsoft Corporation | PowerShell | PowerShell 7.6 (x64) (msi) | `7.6.10` | `7.6.11.0` | Version, App Name, Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
@@ -212,6 +217,7 @@
 | SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3337.0` | `10.0.3341.0` | Version |
 | SnelStart | SnelStart | SnelStart | `12.195.179` | `12.197.5` | Version |
 | SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.3` | `2.5.4` | Version |
+| Splashtop Inc. | Splashtop Business | Splashtop Business | `3.8.6.1` | `3.8.6.6` | Version |
 | Tailscale Inc. | Tailscale | Tailscale (x64) | `1.106.4` | `1.106.6` | Version |
 | TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.84.8.0` | `15.85.3.0` | Version |
 | TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.84.8.0` | `15.85.3.0` | Version |
@@ -237,13 +243,14 @@
 | Zoom Video Communications, Inc. | Zoom Rooms | Zoom Rooms (x64) | `7.2.6` | `7.2.7` | Version |
 | Zotero | Zotero | Zotero (x64) | `10.0.10` | `10.0.11` | Version |
 
-## 🧩 Repackaged (5 packages)
+## 🧩 Repackaged (6 packages)
 
 Same branch and version, new package, and the deployment template Intune creates from it changed.
 
 | Publisher | App | Branch | Version | Changed |
 |-----------|-----|--------|:-------:|---------|
 | Atomi Systems, Inc. | Atomi Systems ActivePresenter | ActivePresenter | `9.4.2` | Installer size |
+| Dell, Inc. | RVTools | RVTools | `4.8.2` | Installer size |
 | OpenShot Studios | OpenShot Video Editor | OpenShot Video Editor (x64) | `4.3.0` | Installer size |
 | Simon Tatham | PuTTY CAC | PuTTY CAC (x64) | `0.85` | Install command, Uninstall command, Detection rules, MSI product code, Installer file, Installer size |
 | SRWare | SRWare Iron | Iron (x64) | `159.0.8350.0` | Installer size |
