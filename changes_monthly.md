@@ -1,9 +1,9 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261222_190430_AppCatalog.json` (exported 2026-12-22 19:04:30)  
-> **vs:** `20261122_061444_AppCatalog.json` (exported 2026-11-22 06:14:44)  
+> **Comparing:** `20261223_054155_AppCatalog.json` (exported 2026-12-23 05:41:55)  
+> **vs:** `20261122_192348_AppCatalog.json` (exported 2026-11-22 19:23:48)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-22 19:05 UTC
+> **Generated:** 2026-12-23 05:42 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 17 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 424 |
+| 🔄 Updated | 426 |
 | 🧩 Repackaged | 6 |
 
-> 125 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 124 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (17 packages)
 
@@ -38,7 +38,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.540` | x64 |
 
-## 🔄 Updated (424 packages)
+## 🔄 Updated (426 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -46,7 +46,7 @@
 | 2BrightSparks Ptd Ltd | CMake | CMake 4.3 (x64) | `4.3.6` | `4.3.7` | Version |
 | 2BrightSparks Ptd Ltd | CMake | CMake 4.4 (x64) | `4.4.5` | `4.4.6` | Version |
 | 3Dconnexion UK | 3DxWare 10 | 3DxWare 10 | `10.9.15.753` | `10.9.17.19` | Version |
-| 3Dflow srl | 3DF Zephyr Free | 3DF Zephyr Free version | `9.500` | `9.505` | Version |
+| 3Dflow srl | 3DF Zephyr Free | 3DF Zephyr Free version | `9.500` | `9.507` | Version |
 | 8x8 Inc. | 8x8 Work | 8x8 Work (x64) | `8.38.5.1` | `8.39.3.1` | Version |
 | Akiflow | Akiflow | Akiflow | `2.86.9` | `2.88.5` | Version |
 | alfaview Gmbh | alfaview | alfaview | `9.30.5` | `9.31.3` | Version |
@@ -70,7 +70,7 @@
 | Bandisoft | BandiView | BandiView | `8.05` | `8.06` | Version |
 | Beanbag, Inc. | RBTools | RBTools | `6.0` | `7.0` | Version |
 | Benthic Software | Golden 8 | Golden 8 (x64) | `8.4.0.846` | `8.4.0.849` | Version |
-| Binary Fortress Software | ClipboardFusion | ClipboardFusion | `6.3` | `6.4.2` | Version |
+| Binary Fortress Software | ClipboardFusion | ClipboardFusion | `6.3` | `6.4.3` | Version |
 | Binary Fortress Software | HashTools | HashTools | `4.8.4` | `4.8.5` | Version |
 | Bizagi Limited | Galaxy Modeler | Galaxy Modeler | `13.7.0` | `14.0.0` | Version |
 | Bizagi Limited | Moon Modeler | Moon Modeler | `13.7.5` | `14.0.0` | Version |
@@ -84,7 +84,7 @@
 | Brink Software B.V. | Ibis Calculeren voor Bouw | Ibis Calculeren voor Bouw | `4.3.246.0` | `4.4.363.0` | Version |
 | BrowserStack | BrowserStackLocal | BrowserStackLocal | `3.7.8` | `3.7.9` | Version |
 | Burnaware | BurnAware Free | BurnAware Free | `19.5` | `19.7` | Version |
-| Cake.com Inc. | Clockify | Clockify | `2.4.4` | `2.4.5` | Version |
+| Cake.com Inc. | Clockify | Clockify | `2.4.4` | `2.4.6` | Version, Detection rules |
 | Caphyon | Caphyon Advanced Installer | Advanced Installer | `24.2.1` | `24.3` | Version |
 | Cato Networks | Cato Client | Cato Client | `6.12.6.9050` | `6.20.1.9213` | Version |
 | Cisco Systems, Inc. | Cisco Webex Teams | Webex Teams (Localized) (x64) | `46.11.0.36194` | `46.12.0.36362` | Version |
@@ -107,15 +107,15 @@
 | Datadog | Datadog Agent | Datadog Agent | `7.85.5` | `7.86.3` | Version |
 | David Kocher | David Kocher Cyberduck | Cyberduck | `9.6.0.46406` | `9.7.0.46636` | Version |
 | DBeaver Corp | DBeaver Community | DBeaver Community (x64) | `26.2.5` | `26.3.1` | Version |
-| DBeaver Corp | DBeaver Enterprise | DBeaver Enterprise (x64) | `26.2.0.1` | `26.3.0` | Version |
-| DBeaver Corp | DBeaver Lite | DBeaver Lite (x64) | `26.2.0.1` | `26.3.0` | Version |
-| DBeaver Corp | DBeaver Ultimate | DBeaver Ultimate (x64) | `26.2.0.1` | `26.3.0` | Version |
+| DBeaver Corp | DBeaver Enterprise | DBeaver Enterprise (x64) | `26.2.0.1` | `26.3.0.1` | Version |
+| DBeaver Corp | DBeaver Lite | DBeaver Lite (x64) | `26.2.0.1` | `26.3.0.1` | Version |
+| DBeaver Corp | DBeaver Ultimate | DBeaver Ultimate (x64) | `26.2.0.1` | `26.3.0.1` | Version |
 | DbVis Software AB | DbVisualizer | DbVisualizer with Java (x64) | `26.3` | `26.3.1` | Version |
 | Dell Inc. | Dell Command | Update (Windows Universal) | Dell Command | Update (Windows Universal) (x64) (exe) | `5.5.0` | `5.7.2` | Version, App Name, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
 | Dell, Inc. | Dell Command Update | Dell Command Update (x64) | `5.5.0` | `5.7.2` | Version, Install command |
 | Devolutions inc | Devolutions Launcher | Devolutions Launcher (MSI) | `2027.1.1.0` | `2027.1.7.0` | Version |
 | Devolutions inc | Devolutions Remote Desktop Manager | Remote Desktop Manager (x64) | `2027.1.1.0` | `2027.1.7.0` | Version |
-| DigiDNA SARL | iMazing | iMazing | `3.6.5.0` | `3.7.1.0` | Version |
+| DigiDNA SARL | iMazing | iMazing | `3.6.5.0` | `3.7.2.0` | Version |
 | DiRoots, LDA | DiRoots ProSheets | DiRoots ProSheets | `2.5.0` | `2.6.0` | Version |
 | dnGrep | dnGrep | dnGrep (x64) | `5.0.80.0` | `5.1.15.0` | Version |
 | Draftable | Draftable Desktop | Draftable Desktop (Per Machine) | `26.11.0` | `26.12.1` | Version |
@@ -127,7 +127,7 @@
 | Eclipse Foundation | Eclipse Temurin JDK with Hotspot 11 (LTS) | Eclipse Temurin JDK with Hotspot 11 (LTS) (x64) | `11.0.33.10` | `11.0.33.101` | Version |
 | Eclipse Foundation | Eclipse Temurin JRE with Hotspot 11 (LTS) | Eclipse Temurin JRE with Hotspot 11 (LTS) (x64) | `11.0.33.10` | `11.0.33.101` | Version |
 | ej-technologies GmbH | Install4j | Install4j (x64) | `13.1.3` | `13.2` | Version |
-| Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 8 | `8.19.25` | `8.19.26` | Version |
+| Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 8 | `8.19.25` | `8.19.27` | Version |
 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 9 | `9.5.6` | `9.6.0` | Version |
 | Elgato | Elgato Stream Deck | Elgato Stream Deck | `7.6.1.23033` | `8.0.0.24582` | Version |
 | EnterpriseDB Corporation | pgAdmin 4 | pgAdmin 4 | `9.19` | `9.20` | Version |
@@ -154,6 +154,7 @@
 | Google LLC | Google Chrome | Google Chrome (x64) (msi) | `158.0.8127.37` | `159.0.8154.113` | Version |
 | Google LLC | Google Drive | Google Drive (x64) (exe) | `134.0.1.0` | `135.0.1.0` | Version, Branch, Publisher, Installer type, Uninstall command, Return codes, Description |
 | GSL Biotech LLC | SnapGene Viewer | SnapGene Viewer | `9.0.0` | `9.0.1` | Version |
+| HandBrake Team | HandBrake | HandBrake (x64) | `1.11.2` | `1.12.0` | Version |
 | HARMAN International | Adobe AIR | Adobe AIR | `51.4.1.2` | `51.5.1.3` | Version |
 | HP Development Company, L.P. | HP Client Management Script Library | HP Client Management Script Library (x86) (exe) | `1.9.0` | `1.9.1` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Description |
 | Ideamerit s.r.o. | Luna Modeler | Luna Modeler | `15.0.0` | `16.0.0` | Version |
@@ -259,52 +260,52 @@
 | MongoDB Inc. | MongoDB Compass | MongoDB Compass | `1.53.3` | `1.54.1` | Version |
 | MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.53.3` | `1.54.1` | Version |
 | MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.53.3` | `1.54.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (African) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (French) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (German) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `160.0.1` | `162.0.1` | Version |
-| Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `160.0.1` | `162.0.1` | Version |
+| Mozilla | Mozilla Firefox | Firefox (African) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (French) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (German) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `160.0.1` | `162.0.2` | Version |
+| Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `160.0.1` | `162.0.2` | Version |
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (African) (x64) | `115.45.0` | `115.47.0` | Version |
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Arabic) (x64) | `115.45.0` | `115.47.0` | Version |
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Basque) (x64) | `115.44.0` | `115.47.0` | Version |
@@ -351,14 +352,14 @@
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Turkish) (x64) | `115.44.0` | `115.46.0` | Version |
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Ukrainian) (x64) | `115.44.0` | `115.47.0` | Version |
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Vietnamese) (x64) | `115.44.0` | `115.47.0` | Version |
-| Mozilla Foundation | Mozilla Firefox | Firefox (en-US) (x64) (exe) | `160.0.1` | `162.0.1` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
+| Mozilla Foundation | Mozilla Firefox | Firefox (en-US) (x64) (exe) | `160.0.1` | `162.0.2` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
 | MuseScore | MuseScore Studio 4 | MuseScore Studio 4 | `4.7.7.261109195` | `4.7.8.261202124` | Version |
 | Mythicsoft Ltd | Agent Ransack | Agent Ransack | `9.2.3568.1` | `9.2.3569.1` | Version |
 | NEC Platforms, Ltd. | UNIVERGE BLUE CONNECT | UNIVERGE BLUE CONNECT | `2.32.143` | `2.34.121` | Version |
 | NetBird GmbH | NetBird | NetBird | `0.83.1` | `0.85.2` | Version |
 | NETworkManager | NETworkManager | NETworkManager (x64) | `2026.11.15.0` | `2026.12.18.0` | Version, Branch |
 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.1.1` | `2.3.0` | Version |
-| Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.3.20261104` | `35.0.6.20261215` | Version |
+| Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.3.20261104` | `35.0.7.20261222` | Version |
 | NGWIN | PicPick | PicPick | `7.6.2` | `7.8.0` | Version |
 | NICE Software | Amazon DCV Client | Amazon DCV Client | `26.0.14158.0` | `26.0.15730.0` | Version |
 | Node.js Foundation | Node.js | Node.js 26 LTS (x64) | `26.13.1` | `26.15.1` | Version |
@@ -465,6 +466,7 @@
 | Zoom Video Communications, Inc. | Zoom Plugin for Microsoft Outlook | Zoom Plugin for Microsoft Outlook | `7.2.0` | `7.3.0` | Version |
 | Zoom Video Communications, Inc. | Zoom Rooms | Zoom Rooms (x64) | `7.2.5` | `7.2.7` | Version |
 | Zoom Video Communications, Inc. | Zoom VDI Universal Plugin | Zoom VDI Universal Plugin (x64) | `7.0.12.27080` | `7.2.10.27220` | Version |
+| Zoom Video Communications, Inc. | Zoom Workplace | Zoom Workplace (x64) (msi) | `7.2.51704` | `7.3.55563` | Version |
 | Zotero | Zotero | Zotero (x64) | `10.0.8` | `10.0.11` | Version |
 
 ## 🧩 Repackaged (6 packages)
