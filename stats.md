@@ -1,18 +1,18 @@
 # App Catalog Statistics
 
-> **Source:** `20261223_054155_AppCatalog.json` (exported 2026-12-23 05:41:55)  
-> **Generated:** 2026-12-23 05:42 UTC
+> **Source:** `20261223_185603_AppCatalog.json` (exported 2026-12-23 18:56:03)  
+> **Generated:** 2026-12-23 18:56 UTC
 
 ## Summary
 
 | Metric | Value |
 |--------|------:|
-| Total Packages | **1,617** |
+| Total Packages | **1,618** |
 | Unique Apps (Publisher + Name) | 939 |
 | Unique Products (by Product ID) | 936 |
 | Publishers | 505 |
 | Auto-Update Capable | 373 (23.1%) |
-| Not Auto-Update Capable | 1,244 (76.9%) |
+| Not Auto-Update Capable | 1,245 (76.9%) |
 | Available Locales | 88 |
 | Multi-Locale Packages | 1 |
 | Packages Without Architecture | 0 |
@@ -30,13 +30,13 @@
 | 7 | Blender Foundation | 24 | 1.5% |
 | 8 | Eclipse Foundation | 23 | 1.4% |
 | 9 | Azul Systems, Inc. | 21 | 1.3% |
-| 10 | Foxit Software | 20 | 1.2% |
+| 10 | RStudio | 20 | 1.2% |
 
 ## Architecture Breakdown
 
 | Architecture | Packages | Share |
 |--------------|--------:|------:|
-| x64 | 1,307 | 80.8% |
+| x64 | 1,308 | 80.8% |
 | x86,x64 | 310 | 19.2% |
 
 ## Available Locales

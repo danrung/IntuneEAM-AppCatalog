@@ -2347,6 +2347,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-23",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.175.0",
+      "1.176.0",
+      1
+     ]
+    ]
    }
   ],
   "amazon-aws-vpn-client": [
@@ -5542,6 +5555,19 @@
      [
       "2.27.1",
       "2.27.2",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-23",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.27.2",
+      "2.27.3",
       1
      ]
     ]
@@ -8943,6 +8969,19 @@
      [
       "9.4.4.92",
       "9.4.5.95",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-23",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.4.5.95",
+      "9.4.7.95",
       1
      ]
     ]
@@ -14244,6 +14283,19 @@
      [
       "2.5.1",
       "2.6.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-23",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.6.0",
+      "2.6.1",
       1
      ]
     ]
@@ -26310,6 +26362,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-23",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.20.9",
+      "3.21.4",
+      1
+     ]
+    ]
    }
   ],
   "krita-foundation-krita": [
@@ -26996,6 +27061,21 @@
     ]
    }
   ],
+  "lego-education-spike": [
+   {
+    "added": 0,
+    "date": "2026-12-23",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.6.0",
+      "3.6.2",
+      1
+     ]
+    ]
+   }
+  ],
   "liquidfiles-pty-ltd-liquidfiles-outlook-plugin": [
    {
     "added": 0,
@@ -27098,6 +27178,19 @@
      [
       "3.15.62.0",
       "3.15.80.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-23",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.15.80.0",
+      "3.16.46.0",
       1
      ]
     ]
@@ -31483,6 +31576,19 @@
      [
       "0.102.3101.0",
       "0.102.3290.0",
+      2
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-23",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "0.102.3290.0",
+      "0.103.3551.0",
       2
      ]
     ]
@@ -40754,6 +40860,24 @@
       3
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-23",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.23",
+      "7.30",
+      2
+     ],
+     [
+      "7.22",
+      "7.30",
+      1
+     ]
+    ]
    }
   ],
   "raspberry-pi-ltd-raspberry-pi-imager": [
@@ -41479,6 +41603,16 @@
      "RStudio 2026.11"
     ],
     "date": "2026-11-27",
+    "fields": [],
+    "removed": 0,
+    "versions": []
+   },
+   {
+    "added": 1,
+    "branches_added": [
+     "RStudio 2026.12"
+    ],
+    "date": "2026-12-23",
     "fields": [],
     "removed": 0,
     "versions": []
@@ -48676,6 +48810,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-23",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "9.2.1547",
+      "9.2.1571",
+      1
+     ]
+    ]
    }
   ],
   "visual-paradigm-international-ltd-visual-paradigm-project-viewer": [
@@ -49618,6 +49765,20 @@
    {
     "added": 0,
     "date": "2026-12-18",
+    "fields": [],
+    "removed": 0,
+    "repack_fields": [
+     "Uninstall command",
+     "Detection rules",
+     "MSI product code",
+     "Installer size"
+    ],
+    "repackaged": 1,
+    "versions": []
+   },
+   {
+    "added": 0,
+    "date": "2026-12-23",
     "fields": [],
     "removed": 0,
     "repack_fields": [
@@ -51523,6 +51684,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-23",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "10.0.11",
+      "11.0",
+      1
+     ]
+    ]
    }
   ],
   "zscaler-client-connector": [
@@ -51596,7 +51770,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261223_054155_AppCatalog.json",
+ "history_through": "20261223_185603_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -51605,8 +51779,8 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "2f8edcb16e4b1adea34622f4bba1eda2e99bc7ed",
-   "hash": "459528e64fc68042800c1b4eed27cee48be8fe18",
+   "exact": "91dd1618c37680d9a4d2813d27bf1c4d6522af5a",
+   "hash": "1c695c48f1144c2fd617e4924a84e58f71280a7e",
    "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
@@ -51720,9 +51894,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/amazon-aws-sam-command-line-interface.html": {
-   "exact": "4e330ca199f9e54bdb60de72036f14b3e04b8fe9",
-   "hash": "4e330ca199f9e54bdb60de72036f14b3e04b8fe9",
-   "lastmod": "2026-12-11"
+   "exact": "a6473c81a10a9afffe779856c3066eb30c7c25f9",
+   "hash": "a6473c81a10a9afffe779856c3066eb30c7c25f9",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/amazon-aws-vpn-client.html": {
    "exact": "b7dd1b78f13164f9035d503e4b2374b6e87535da",
@@ -51960,9 +52134,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/automattic-simplenote.html": {
-   "exact": "34739c609ea1d460bba083c2450571fe49798314",
-   "hash": "34739c609ea1d460bba083c2450571fe49798314",
-   "lastmod": "2026-12-03"
+   "exact": "c034e736ab0596eb58e57d4b198ef9574560504f",
+   "hash": "c034e736ab0596eb58e57d4b198ef9574560504f",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/aver-information-inc-aver-information-a-suite.html": {
    "exact": "8dad214c34f01934457b61d024060de620d96d52",
@@ -52310,9 +52484,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/certum-procertum-smartsign-simplysign-desktop.html": {
-   "exact": "91d9edbd4c919d8b3b101fb1ed87f2350a124d28",
-   "hash": "91d9edbd4c919d8b3b101fb1ed87f2350a124d28",
-   "lastmod": "2026-11-05"
+   "exact": "b534c78aaa1fa17fb3ad4d78417867b75ce35dfb",
+   "hash": "b534c78aaa1fa17fb3ad4d78417867b75ce35dfb",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/charles-lechasseur-path-copy-copy.html": {
    "exact": "3e081a99be271dca8b65541b2686486aef41dfa0",
@@ -52665,9 +52839,9 @@
    "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/diroots-lda-diroots-prosheets.html": {
-   "exact": "7e7ff94b031725615fa7e6c5e617d8a5bf0c803f",
-   "hash": "7e7ff94b031725615fa7e6c5e617d8a5bf0c803f",
-   "lastmod": "2026-12-11"
+   "exact": "14170e0c1bb22701cf6c54ce8104d5621cf4568c",
+   "hash": "14170e0c1bb22701cf6c54ce8104d5621cf4568c",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/dngrep.html": {
    "exact": "d6d255cc78bbad9d09cc6afcf74bd7994fdc3da0",
@@ -53665,9 +53839,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/krisp.html": {
-   "exact": "8e4f91a55d193be58fb95b18a352fb6243933443",
-   "hash": "8e4f91a55d193be58fb95b18a352fb6243933443",
-   "lastmod": "2026-12-11"
+   "exact": "f8fa56bb421acc632c661f400ff680b05c0b6e61",
+   "hash": "f8fa56bb421acc632c661f400ff680b05c0b6e61",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/krita-foundation-krita.html": {
    "exact": "faf50f5454050bbcafdc527ab3d0195698ff64bd",
@@ -53700,9 +53874,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/lego-education-spike.html": {
-   "exact": "614925af18f2ae6d9dbc6460712549eeda6c0a06",
-   "hash": "614925af18f2ae6d9dbc6460712549eeda6c0a06",
-   "lastmod": "2026-11-05"
+   "exact": "19002b7f5b69d02b1b85a3905aff50d15fd7181a",
+   "hash": "19002b7f5b69d02b1b85a3905aff50d15fd7181a",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/lenovo-software-lenovo-accessories-and-display-manager.html": {
    "exact": "f70e21395b63b01719c286bbff6a429926c7b016",
@@ -53760,9 +53934,9 @@
    "lastmod": "2026-12-22"
   },
   "https://eam.drung.dev/apps/logitech-logi-tune.html": {
-   "exact": "61d08b790659a344c7d65a551cd6f27ddcac78ca",
-   "hash": "61d08b790659a344c7d65a551cd6f27ddcac78ca",
-   "lastmod": "2026-12-22"
+   "exact": "30c8ff07ad4d545f95d9450ca1b33da77ea78ed9",
+   "hash": "30c8ff07ad4d545f95d9450ca1b33da77ea78ed9",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/logitech-options.html": {
    "exact": "8bd92b6247c6e522287c34cdb4e2ee84d7da666b",
@@ -54215,9 +54389,9 @@
    "lastmod": "2026-12-18"
   },
   "https://eam.drung.dev/apps/microsoft-powertoys.html": {
-   "exact": "c8283ad049c6f379c0bed02d83ee9352601d596f",
-   "hash": "c8283ad049c6f379c0bed02d83ee9352601d596f",
-   "lastmod": "2026-12-18"
+   "exact": "371d3f8e5afd86da47a12b3bb426f0885d23428b",
+   "hash": "371d3f8e5afd86da47a12b3bb426f0885d23428b",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/microsoft-remote-desktop-webrtc-redirector.html": {
    "exact": "1ae069b55654e6f81288165bb419954766cea94b",
@@ -55055,8 +55229,8 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "fa39d713efb643d62592e214eb6fe601356f26b3",
-   "hash": "3d0c5022f6dacbd1526d2230d4c8aa996a11694c",
+   "exact": "20f9f6ec5ae0442e8f3fdc8b715294043934500d",
+   "hash": "9e4f80f259b8299a932e3fe8d3f4b0ae56838f7e",
    "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
@@ -55085,9 +55259,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/rarlab-winrar.html": {
-   "exact": "220a77f0ecd03e5b1db77f94f9aaa9fc035ba149",
-   "hash": "220a77f0ecd03e5b1db77f94f9aaa9fc035ba149",
-   "lastmod": "2026-12-21"
+   "exact": "68d3073b91223354bd90a169cf8e947505dca59b",
+   "hash": "68d3073b91223354bd90a169cf8e947505dca59b",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/raspberry-pi-ltd-raspberry-pi-imager.html": {
    "exact": "b8e786d9dbf6d5997b7c96d036568843be1403e4",
@@ -55165,9 +55339,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/rstudio.html": {
-   "exact": "84c00e7c1bb00037aeb41768afa0514b02393083",
-   "hash": "84c00e7c1bb00037aeb41768afa0514b02393083",
-   "lastmod": "2026-11-27"
+   "exact": "22bf86a7ea86f7d757d66230080c7768c7d0afa4",
+   "hash": "22bf86a7ea86f7d757d66230080c7768c7d0afa4",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/rystad-energy-cube-browser.html": {
    "exact": "ad1a3eee69d70131b0e645e9a8344480fe762f17",
@@ -55945,9 +56119,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/vim-developers-vim.html": {
-   "exact": "5be87ead34118b1524eaf8bb8235704939d40f6a",
-   "hash": "5be87ead34118b1524eaf8bb8235704939d40f6a",
-   "lastmod": "2026-12-21"
+   "exact": "840950b2de037d6817373f349eb11e150a354718",
+   "hash": "840950b2de037d6817373f349eb11e150a354718",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/visual-paradigm-international-ltd-visual-paradigm-project-viewer.html": {
    "exact": "1e41dae31d5af6a6e52272b72e12ff2ff359515c",
@@ -56085,9 +56259,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/wind-information-co-ltd-wind-financial-terminal.html": {
-   "exact": "055b61c89ef22a54af93e26501561b0b42a9f8b6",
-   "hash": "055b61c89ef22a54af93e26501561b0b42a9f8b6",
-   "lastmod": "2026-12-18"
+   "exact": "8128e319edd7872a35012fdec8f6f71f215969d8",
+   "hash": "8128e319edd7872a35012fdec8f6f71f215969d8",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/windirstat-team-windirstat.html": {
    "exact": "1dca1dfee01cf1f7dfca01eaf921ce6b04778bc3",
@@ -56250,9 +56424,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/zotero.html": {
-   "exact": "9301821c6ebb11b6b5043821e1a9274347e84995",
-   "hash": "9301821c6ebb11b6b5043821e1a9274347e84995",
-   "lastmod": "2026-12-19"
+   "exact": "e347fddffa8f14501deb7a919684ea8088da846d",
+   "hash": "e347fddffa8f14501deb7a919684ea8088da846d",
+   "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/zscaler-client-connector-3-6.html": {
    "exact": "82f5a8f23d7fa3b56db59f0d910b56401f7c9940",
