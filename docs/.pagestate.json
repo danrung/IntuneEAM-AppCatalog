@@ -7705,6 +7705,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-24",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.30.0.9",
+      "4.31.1.7",
+      1
+     ]
+    ]
    }
   ],
   "brave-software-inc-brave-browser": [
@@ -11637,6 +11650,19 @@
      [
       "11.0.8.1",
       "11.0.10.1",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-24",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "11.0.10.1",
+      "11.0.11.1",
       1
      ]
     ]
@@ -17610,6 +17636,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-24",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "6.12.8.2751",
+      "6.14.0.2871",
+      1
+     ]
+    ]
    }
   ],
   "enterprisedb-corporation-pgadmin-4": [
@@ -22941,6 +22980,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-24",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.12.0.0",
+      "2.12.1.0",
+      1
+     ]
+    ]
    }
   ],
   "inmatrix-zoom-player": [
@@ -24925,6 +24977,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-24",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2025.2.6.5",
+      "2025.2.6.6",
+      1
+     ]
+    ]
    }
   ],
   "jetbrains-teamcity": [
@@ -24989,6 +25054,19 @@
      [
       "2026.2.2",
       "2026.3",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-24",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2026.3",
+      "2026.3.1",
       1
      ]
     ]
@@ -30256,6 +30334,19 @@
      [
       "160.0.4443.21",
       "160.0.4443.27",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-24",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "160.0.4443.27",
+      "160.0.4443.35",
       1
      ]
     ]
@@ -37497,6 +37588,19 @@
       "1.14.4",
       "1.15.0",
       1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-24",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "1.15.0",
+      "1.16.2",
+      2
      ]
     ]
    }
@@ -45313,6 +45417,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-24",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "27.5.0",
+      "27.6.0",
+      1
+     ]
+    ]
    }
   ],
   "tailscale-inc-tailscale": [
@@ -51770,7 +51887,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261223_185603_AppCatalog.json",
+ "history_through": "20261224_054434_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -51779,9 +51896,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "91dd1618c37680d9a4d2813d27bf1c4d6522af5a",
-   "hash": "1c695c48f1144c2fd617e4924a84e58f71280a7e",
-   "lastmod": "2026-12-23"
+   "exact": "71ded32037ad39aeef60bf2148bc4d99db1d8df3",
+   "hash": "80f8768b1f3517afdbee27f6fdb54d177046e28a",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "951916d507a36d10e273824d7803a1dd0ac6713d",
@@ -52394,9 +52511,9 @@
    "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/brady-corporation-brady-workstation.html": {
-   "exact": "ced2d5f6e6b6761aba60f3785a29ced3a497d27c",
-   "hash": "ced2d5f6e6b6761aba60f3785a29ced3a497d27c",
-   "lastmod": "2026-11-05"
+   "exact": "d0f9a8596411ec36908fc7fd729336cfe2137dd6",
+   "hash": "d0f9a8596411ec36908fc7fd729336cfe2137dd6",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/brave-software-inc-brave-browser.html": {
    "exact": "facedde0c9847100ef5120cf14fc8a83c707aa77",
@@ -52709,9 +52826,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/dane-prairie-systems-win2pdf.html": {
-   "exact": "7cd24f56fd7b6fa054e25c5ab3025808f145ae15",
-   "hash": "7cd24f56fd7b6fa054e25c5ab3025808f145ae15",
-   "lastmod": "2026-11-05"
+   "exact": "bb210b427204ccd9954561c6464d3cd0512e198f",
+   "hash": "bb210b427204ccd9954561c6464d3cd0512e198f",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/daniel-girardeau-montaut-cloudcompare.html": {
    "exact": "9a7aa30ea0ee7889828d6ebea1f792a7da17d64d",
@@ -53069,9 +53186,9 @@
    "lastmod": "2026-12-08"
   },
   "https://eam.drung.dev/apps/enpass-technologies-inc-enpass.html": {
-   "exact": "697d70acab95273a5c4f0991de2c3bec1191b657",
-   "hash": "697d70acab95273a5c4f0991de2c3bec1191b657",
-   "lastmod": "2026-11-05"
+   "exact": "77f7438c1e595390a883b0c4f0173fd9c3d689d9",
+   "hash": "77f7438c1e595390a883b0c4f0173fd9c3d689d9",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/enterprisedb-corporation-pgadmin-4.html": {
    "exact": "0b752ff0922e8050c74aa45bdeda5ec62a729434",
@@ -53559,9 +53676,9 @@
    "lastmod": "2026-11-23"
   },
   "https://eam.drung.dev/apps/inknoe-classpoint.html": {
-   "exact": "b5c5f9684f4eafb9ceed96105922e1f553ae5b87",
-   "hash": "b5c5f9684f4eafb9ceed96105922e1f553ae5b87",
-   "lastmod": "2026-12-22"
+   "exact": "7b1773b3e783db7b37ba422d2b0c3ccaffbdb636",
+   "hash": "7b1773b3e783db7b37ba422d2b0c3ccaffbdb636",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/inkscape.html": {
    "exact": "b4352e4da9a3bd3fe0ca8e73445d1f531f6697ea",
@@ -53729,9 +53846,9 @@
    "lastmod": "2026-12-19"
   },
   "https://eam.drung.dev/apps/jetbrains-intellij-idea-community.html": {
-   "exact": "abdc66434d35a92732ae29547870e3debb743d34",
-   "hash": "abdc66434d35a92732ae29547870e3debb743d34",
-   "lastmod": "2026-11-26"
+   "exact": "e7349d7116f8486fa16528a850d03cfe76350deb",
+   "hash": "e7349d7116f8486fa16528a850d03cfe76350deb",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/jetbrains-resharper-2023-1.html": {
    "exact": "d5bd68a7d29e3446424d22fd206a5ea4208eb8d6",
@@ -53739,9 +53856,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/jetbrains-teamcity.html": {
-   "exact": "0367a2be13642cfe99e2fd832c06299ecf40a914",
-   "hash": "0367a2be13642cfe99e2fd832c06299ecf40a914",
-   "lastmod": "2026-12-22"
+   "exact": "2ce5a7226e566060cbe87bcddf304d17defd8fad",
+   "hash": "2ce5a7226e566060cbe87bcddf304d17defd8fad",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/jetbrains-webstorm-2022-2.html": {
    "exact": "af4e03224778901add9cdc90b247ec42c2a174db",
@@ -54279,9 +54396,9 @@
    "lastmod": "2026-12-18"
   },
   "https://eam.drung.dev/apps/microsoft-edge-beta.html": {
-   "exact": "184e02cdee269df313608bb520862c93142c5a03",
-   "hash": "184e02cdee269df313608bb520862c93142c5a03",
-   "lastmod": "2026-12-21"
+   "exact": "c59d3759063545109b040686a61fcce0f7c28979",
+   "hash": "c59d3759063545109b040686a61fcce0f7c28979",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/microsoft-edge-dev.html": {
    "exact": "3bbd33ed7058d241a9b0d8f9692cd192abbe39a4",
@@ -54649,9 +54766,9 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "fc0986b048f7b98611b0e70e81c87b74a7a10278",
-   "hash": "fc0986b048f7b98611b0e70e81c87b74a7a10278",
-   "lastmod": "2026-12-23"
+   "exact": "43e9eb605d996e155be70f19aa732d27ba7c9d96",
+   "hash": "43e9eb605d996e155be70f19aa732d27ba7c9d96",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
    "exact": "4012f079a1656f2d1b6a390fe3c4b39de0248bbf",
@@ -54869,9 +54986,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/obsidian.html": {
-   "exact": "86ffaa352d211384f0163e90614452be920a024f",
-   "hash": "86ffaa352d211384f0163e90614452be920a024f",
-   "lastmod": "2026-11-05"
+   "exact": "57d759d8656124b67a60a17d755e49fa86422980",
+   "hash": "57d759d8656124b67a60a17d755e49fa86422980",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/ocenaudio.html": {
    "exact": "fbb825c751e4355a6bd2bf80e0d8dcb65d583399",
@@ -55229,9 +55346,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "20f9f6ec5ae0442e8f3fdc8b715294043934500d",
-   "hash": "9e4f80f259b8299a932e3fe8d3f4b0ae56838f7e",
-   "lastmod": "2026-12-23"
+   "exact": "d453ed5b250c89dbe0f516b72554a72154465c0e",
+   "hash": "8fb69756ed95e7bbc13c09f4216f871d31152f36",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
@@ -55749,9 +55866,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/tableplus-inc-tableplus.html": {
-   "exact": "4878b84be4e3ab9aceea8b1344351b625c6e8315",
-   "hash": "4878b84be4e3ab9aceea8b1344351b625c6e8315",
-   "lastmod": "2026-12-11"
+   "exact": "cecd6f27a9a197dd286696fb2ab480995a15513f",
+   "hash": "cecd6f27a9a197dd286696fb2ab480995a15513f",
+   "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/tabular-editor-aps-tabular-editor-2.html": {
    "exact": "d96bd560378cec0c8dfa40e1d01e12dd2dd501ec",
