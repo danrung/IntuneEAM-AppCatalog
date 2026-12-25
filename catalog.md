@@ -1,7 +1,7 @@
 # App Catalog — Full Package List
 
-> **Source:** `20261224_183645_AppCatalog.json` (exported 2026-12-24 18:36:45)  
-> **Generated:** 2026-12-24 18:37 UTC  
+> **Source:** `20261225_053336_AppCatalog.json` (exported 2026-12-25 05:33:36)  
+> **Generated:** 2026-12-25 05:34 UTC  
 > **Total:** 1,618 packages · 936 unique products
 
 | # | Publisher | App Name | Branch | Version | Architecture | Auto-Update | Locales |
@@ -694,14 +694,14 @@
 | 686 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Korean) (x64) | `17.12.1.1` | x64 | ❌ | ko-KR |
 | 687 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Russian) (x64) | `17.12.1.1` | x64 | ❌ | ru-RU |
 | 688 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Polish) (x64) | `18.7.1.1` | x64 | ❌ | pl-PL |
-| 689 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (English) (x64) | `18.7.1.1` | x64 | ❌ | en-US |
-| 690 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Portuguese Brazil) (x64) | `18.7.1.1` | x64 | ❌ | pt-BR |
-| 691 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Chinese Traditional) (x64) | `18.7.1.1` | x64 | ❌ | zh-TW |
-| 692 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Japanese) (x64) | `18.7.1.1` | x64 | ❌ | ja-JP |
-| 693 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Italian) (x64) | `18.7.1.1` | x64 | ❌ | it-IT |
-| 694 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Chinese Simplified) (x64) | `18.7.1.1` | x64 | ❌ | zh-CN |
-| 695 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Russian) (x64) | `18.7.1.1` | x64 | ❌ | ru-RU |
-| 696 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (German) (x64) | `18.7.1.1` | x64 | ❌ | de-DE |
+| 689 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Portuguese Brazil) (x64) | `18.7.1.1` | x64 | ❌ | pt-BR |
+| 690 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Chinese Traditional) (x64) | `18.7.1.1` | x64 | ❌ | zh-TW |
+| 691 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Japanese) (x64) | `18.7.1.1` | x64 | ❌ | ja-JP |
+| 692 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Italian) (x64) | `18.7.1.1` | x64 | ❌ | it-IT |
+| 693 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Chinese Simplified) (x64) | `18.7.1.1` | x64 | ❌ | zh-CN |
+| 694 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Russian) (x64) | `18.7.1.1` | x64 | ❌ | ru-RU |
+| 695 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (German) (x64) | `18.7.1.1` | x64 | ❌ | de-DE |
+| 696 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (English) (x64) | `18.7.1.1` | x64 | ❌ | en-US |
 | 697 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (French) (x64) | `18.7.1.1` | x64 | ❌ | fr-FR |
 | 698 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Korean) (x64) | `18.7.1.1` | x64 | ❌ | ko-KR |
 | 699 | Microsoft | Microsoft ODBC Driver 18 for SQL Server | Microsoft ODBC Driver 18 for SQL Server (Spanish) (x64) | `18.7.1.1` | x64 | ❌ | es-ES |
@@ -730,8 +730,8 @@
 | 722 | Microsoft | Microsoft PowerShell Core | PowerShell Core 7.1 (x64) | `7.1.7` | x64 | ❌ | en-US |
 | 723 | Microsoft | Microsoft PowerShell Core | PowerShell Core 6.2 (x64) | `6.2.4` | x64 | ❌ | en-US |
 | 724 | Microsoft | Microsoft PowerShell Core | PowerShell Core 7.5 (x64) | `7.5.12` | x64 | ❌ | en-US |
-| 725 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.103.3551.0` | x64 | ✅ | en-US |
-| 726 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.103.3551.0` | x64 | ✅ | en-US |
+| 725 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.103.3551.0` | x64 | ✅ | en-US |
+| 726 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.103.3551.0` | x64 | ✅ | en-US |
 | 727 | Microsoft | Microsoft Remote Desktop WebRTC Redirector | Remote Desktop WebRTC Redirector | `1.56.2603.20001` | x64 | ❌ | en-US |
 | 728 | Microsoft | Microsoft Skype for Desktop | Skype for Desktop | `8.126.0.208` | x86,x64 | ❌ | en-US |
 | 729 | Microsoft | Microsoft Skype TX | Skype TX | `2.25.424.1` | x86,x64 | ❌ | en-US |
@@ -834,52 +834,52 @@
 | 826 | MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.55.0` | x64 | ❌ | en-US |
 | 827 | MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.55.0` | x64 | ❌ | en-US |
 | 828 | MOOS Project Viewer | MOOS Project Viewer | MOOS Project Viewer | `4.4.0` | x86,x64 | ❌ | en-US |
-| 829 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `162.0.2` | x64 | ✅ | bg |
-| 830 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `162.0.2` | x64 | ✅ | et |
-| 831 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `162.0.2` | x64 | ✅ | eu |
-| 832 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `162.0.2` | x64 | ✅ | en-CA |
-| 833 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `162.0.2` | x64 | ✅ | zh-TW |
-| 834 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `162.0.2` | x64 | ✅ | lv |
-| 835 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `162.0.2` | x64 | ✅ | sv-SE |
-| 836 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `162.0.2` | x64 | ✅ | sk |
-| 837 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `162.0.2` | x64 | ✅ | ms |
-| 838 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `162.0.2` | x64 | ✅ | th |
-| 839 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `162.0.2` | x64 | ✅ | it |
-| 840 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `162.0.2` | x64 | ✅ | en-GB |
-| 841 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `162.0.2` | x64 | ✅ | de |
-| 842 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `162.0.2` | x64 | ✅ | hi-IN |
-| 843 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `162.0.2` | x64 | ✅ | ar |
-| 844 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `162.0.2` | x64 | ✅ | pt-PT |
-| 845 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `162.0.2` | x64 | ✅ | gl |
-| 846 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `162.0.2` | x64 | ✅ | ko |
-| 847 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `162.0.2` | x64 | ✅ | sl |
-| 848 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `162.0.2` | x64 | ✅ | es-MX |
-| 849 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `162.0.2` | x64 | ✅ | hu |
-| 850 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `162.0.2` | x64 | ✅ | vi |
-| 851 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `162.0.2` | x64 | ✅ | kk |
-| 852 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `162.0.2` | x64 | ✅ | zh-CN |
-| 853 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `162.0.2` | x64 | ✅ | pt-BR |
-| 854 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `162.0.2` | x64 | ✅ | el |
-| 855 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `162.0.2` | x64 | ✅ | tr |
-| 856 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `162.0.2` | x64 | ✅ | nb-NO |
+| 829 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `162.0.2` | x64 | ✅ | eu |
+| 830 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `162.0.2` | x64 | ✅ | af |
+| 831 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `162.0.2` | x64 | ✅ | tr |
+| 832 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `162.0.2` | x64 | ✅ | sl |
+| 833 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `162.0.2` | x64 | ✅ | en-CA |
+| 834 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `162.0.2` | x64 | ✅ | bg |
+| 835 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `162.0.2` | x64 | ✅ | gl |
+| 836 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `162.0.2` | x64 | ✅ | ko |
+| 837 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `162.0.2` | x64 | ✅ | fi |
+| 838 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `162.0.2` | x64 | ✅ | sk |
+| 839 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `162.0.2` | x64 | ✅ | ms |
+| 840 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `162.0.2` | x64 | ✅ | th |
+| 841 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `162.0.2` | x64 | ✅ | kk |
+| 842 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `162.0.2` | x64 | ✅ | en-GB |
+| 843 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `162.0.2` | x64 | ✅ | ro |
+| 844 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `162.0.2` | x64 | ✅ | nl |
+| 845 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `162.0.2` | x64 | ✅ | de |
+| 846 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `162.0.2` | x64 | ✅ | es-MX |
+| 847 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `162.0.2` | x64 | ✅ | hi-IN |
+| 848 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `162.0.2` | x64 | ✅ | uk |
+| 849 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `162.0.2` | x64 | ✅ | nb-NO |
+| 850 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `162.0.2` | x64 | ✅ | pt-PT |
+| 851 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `162.0.2` | x64 | ✅ | et |
+| 852 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `162.0.2` | x64 | ✅ | ar |
+| 853 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `162.0.2` | x64 | ✅ | vi |
+| 854 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `162.0.2` | x64 | ✅ | pt-BR |
+| 855 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `162.0.2` | x64 | ✅ | el |
+| 856 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `162.0.2` | x64 | ✅ | es-ES |
 | 857 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `162.0.2` | x64 | ✅ | ja |
-| 858 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `162.0.2` | x64 | ✅ | fi |
-| 859 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `162.0.2` | x64 | ✅ | ro |
-| 860 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `162.0.2` | x64 | ✅ | id |
-| 861 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `162.0.2` | x64 | ✅ | cs |
-| 862 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `162.0.2` | x64 | ✅ | da |
-| 863 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `162.0.2` | x64 | ✅ | nl |
-| 864 | Mozilla | Mozilla Firefox | Firefox (French) (x64) | `162.0.2` | x64 | ✅ | fr |
-| 865 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `162.0.2` | x64 | ✅ | sr |
-| 866 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `162.0.2` | x64 | ✅ | lt |
-| 867 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `162.0.2` | x64 | ✅ | uk |
-| 868 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `162.0.2` | x64 | ✅ | he |
-| 869 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `162.0.2` | x64 | ✅ | hr |
-| 870 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `162.0.2` | x64 | ✅ | nn-NO |
+| 858 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `162.0.2` | x64 | ✅ | hu |
+| 859 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `162.0.2` | x64 | ✅ | id |
+| 860 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `162.0.2` | x64 | ✅ | cs |
+| 861 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `162.0.2` | x64 | ✅ | sr |
+| 862 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `162.0.2` | x64 | ✅ | he |
+| 863 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `162.0.2` | x64 | ✅ | da |
+| 864 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `162.0.2` | x64 | ✅ | it |
+| 865 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `162.0.2` | x64 | ✅ | hr |
+| 866 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `162.0.2` | x64 | ✅ | ru |
+| 867 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `162.0.2` | x64 | ✅ | lt |
+| 868 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `162.0.2` | x64 | ✅ | lv |
+| 869 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `162.0.2` | x64 | ✅ | nn-NO |
+| 870 | Mozilla | Mozilla Firefox | Firefox (French) (x64) | `162.0.2` | x64 | ✅ | fr |
 | 871 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `162.0.2` | x64 | ✅ | pl |
-| 872 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `162.0.2` | x64 | ✅ | af |
-| 873 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `162.0.2` | x64 | ✅ | es-ES |
-| 874 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `162.0.2` | x64 | ✅ | ru |
+| 872 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `162.0.2` | x64 | ✅ | zh-CN |
+| 873 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `162.0.2` | x64 | ✅ | sv-SE |
+| 874 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `162.0.2` | x64 | ✅ | zh-TW |
 | 875 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Portuguese Brazilian) (x64) | `102.15.1` | x64 | ✅ | pt-BR |
 | 876 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Greek) (x64) | `102.15.1` | x64 | ✅ | el |
 | 877 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Lithuanian) (x64) | `102.15.1` | x64 | ✅ | lt |

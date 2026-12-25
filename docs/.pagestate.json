@@ -51975,7 +51975,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261224_183645_AppCatalog.json",
+ "history_through": "20261225_053336_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -51984,7 +51984,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "8318227f805ab8a486e97adf3f3ef5d09fa64a8f",
+   "exact": "f9c7bd30c8a1af22c106cacc1a6b4896c7ac6774",
    "hash": "9c54930adcf514a6e6aa1f36bffd384f54c112bb",
    "lastmod": "2026-12-24"
   },
@@ -54854,9 +54854,9 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "4cf6d4969030f50e01d288613162c278037ffc93",
-   "hash": "4cf6d4969030f50e01d288613162c278037ffc93",
-   "lastmod": "2026-12-24"
+   "exact": "3b778ca840a6008002f08527d545a06616eb9ef4",
+   "hash": "3b778ca840a6008002f08527d545a06616eb9ef4",
+   "lastmod": "2026-12-25"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
    "exact": "4012f079a1656f2d1b6a390fe3c4b39de0248bbf",
@@ -55434,7 +55434,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "03351d9b33f2835a3531e12c4754362b1261a07e",
+   "exact": "5efb66f9e54c55517a4a6ac056b49d6420168e81",
    "hash": "8fb69756ed95e7bbc13c09f4216f871d31152f36",
    "lastmod": "2026-12-24"
   },

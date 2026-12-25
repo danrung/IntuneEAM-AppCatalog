@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261224_183645_AppCatalog.json` (exported 2026-12-24 18:36:45)  
-> **vs:** `20261217_175335_AppCatalog.json` (exported 2026-12-17 17:53:35)  
+> **Comparing:** `20261225_053336_AppCatalog.json` (exported 2026-12-25 05:33:36)  
+> **vs:** `20261218_045556_AppCatalog.json` (exported 2026-12-18 04:55:56)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-24 18:37 UTC
+> **Generated:** 2026-12-25 05:34 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 4 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 159 |
+| 🔄 Updated | 150 |
 | 🧩 Repackaged | 5 |
 
-> 83 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 86 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (4 packages)
 
@@ -25,7 +25,7 @@
 | RStudio | Rstudio | RStudio 2026.12 | `2026.12.1.0` | x64 |
 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2027 | `2027.0.300` | x64 |
 
-## 🔄 Updated (159 packages)
+## 🔄 Updated (150 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -33,7 +33,6 @@
 | 3Dflow srl | 3DF Zephyr Free | 3DF Zephyr Free version | `9.505` | `9.507` | Version |
 | Akiflow | Akiflow | Akiflow | `2.86.9` | `2.88.5` | Version |
 | Amazon | AWS SAM command line interface | AWS SAM command line interface | `1.175.0` | `1.176.0` | Version |
-| Amazon Web Services Developer Relations | Amazon AWS Command Line Interface | AWS Command Line Interface (x64) | `1.46.3` | `1.46.4` | Version |
 | Amazon Web Services, Inc | Amazon Redshift ODBC driver | Amazon Redshift ODBC driver | `2.3.1.0` | `2.3.2.0` | Version |
 | AnyDesk Software GmbH | AnyDesk | AnyDesk (EXE) | `9.7.10` | `9.8.5` | Version |
 | Atlassian Inc | Atlassian Companion | Atlassian Companion | `3.4.0` | `3.4.1` | Version |
@@ -46,8 +45,7 @@
 | Cake.com Inc. | Clockify | Clockify | `2.4.5` | `2.4.6` | Version, Detection rules |
 | Caphyon | Caphyon Advanced Installer | Advanced Installer | `24.2.1` | `24.3` | Version |
 | Certum | proCertum SmartSign SimplySign Desktop | proCertum SmartSign SimplySign Desktop (x64) | `9.4.5.95` | `9.4.7.95` | Version |
-| Citrix Systems, Inc. | Citrix Workspace | Citrix Workspace (x64) (exe) | `26.3.20.31` | `27.1.0.183` | Version, App Name, Branch, Publisher, Architecture, Installer type, Install command, Uninstall command, Detection rules, Description |
-| ClockAssist | ClockAssist | ClockAssist | `1.1.9831.25089` | `1.1.9847.26297` | Version |
+| Citrix Systems, Inc. | Citrix Workspace | Citrix Workspace (x64) (exe) | `26.10.0.31` | `27.1.0.183` | Version |
 | CoolUtils | Mail Viewer | Mail Viewer | `7.1.9842.25540` | `7.1.0.2` | Version |
 | Dane Prairie Systems | Dane Prairie Systems Win2PDF | Win2PDF | `11.0.10.1` | `11.0.11.1` | Version |
 | Datadog | Datadog Agent | Datadog Agent | `7.86.2` | `7.86.3` | Version |
@@ -57,12 +55,10 @@
 | DBeaver Corp | DBeaver Lite | DBeaver Lite (x64) | `26.3.0` | `26.3.0.1` | Version |
 | DBeaver Corp | DBeaver Ultimate | DBeaver Ultimate (x64) | `26.3.0` | `26.3.0.1` | Version |
 | Dell Inc. | Dell Command | Update (Windows Universal) | Dell Command | Update (Windows Universal) (x64) (exe) | `5.5.0` | `5.7.2` | Version, App Name, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
-| Dell, Inc. | Dell Command Update | Dell Command Update (x64) | `5.5.0` | `5.7.2` | Version, Install command |
 | Devolutions inc | Devolutions Launcher | Devolutions Launcher (MSI) | `2027.1.6.0` | `2027.1.7.0` | Version |
 | Devolutions inc | Devolutions Remote Desktop Manager | Remote Desktop Manager (x64) | `2027.1.6.0` | `2027.1.7.0` | Version |
 | DigiDNA SARL | iMazing | iMazing | `3.7.1.0` | `3.7.2.0` | Version |
 | DiRoots, LDA | DiRoots ProSheets | DiRoots ProSheets | `2.6.0` | `2.6.1` | Version |
-| Draftable | Draftable Desktop | Draftable Desktop (Per Machine) | `26.12.0` | `26.12.1` | Version |
 | draw.io | draw.io Desktop | draw.io Desktop | `32.8.8` | `33.0.6` | Version |
 | Dropbox | Dropbox | Dropbox (x64) (EXE) | `283.4.6223` | `283.4.6250` | Version |
 | Dropbox | Dropbox | Dropbox (x64) (MSI) | `283.4.6223` | `283.4.6250` | Version |
@@ -70,7 +66,6 @@
 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 8 | `8.19.26` | `8.19.27` | Version |
 | Enpass Technologies Inc. | Enpass | Enpass (x64) | `6.12.8.2751` | `6.14.0.2871` | Version |
 | Google LLC | Google Chrome | Google Chrome (x64) (msi) | `158.0.8127.108` | `159.0.8154.113` | Version |
-| Google LLC | Google Drive | Google Drive (x64) (exe) | `135.0.1.0` | `135.0.1.0` | Branch, Publisher, Installer type, Uninstall command, Return codes, Description |
 | HandBrake Team | HandBrake | HandBrake (x64) | `1.11.2` | `1.12.0` | Version |
 | Inknoe | ClassPoint | ClassPoint (x64) | `2.11.33.0` | `2.12.1.0` | Version |
 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.938.0` | `5.4.940.0` | Version |
@@ -98,7 +93,6 @@
 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3290.0` | `0.103.3551.0` | Version |
 | Microsoft | Microsoft Visual Studio 2026 Professional | Microsoft Visual Studio 2026 Professional (Current) | `18.13.12511.8` | `18.13.12514.329` | Version |
 | Microsoft Corporation | Microsoft .NET SDK 8.0 | Microsoft .NET SDK 8.0 (x64) (exe) | `8.4.2826.52802` | `8.4.2826.52802` | Branch, Publisher, Installer type, Detection rules, Description |
-| Microsoft Corporation | Microsoft .NET SDK 9.0 | Microsoft .NET SDK 9.0 (x64) (exe) | `9.0.321` | `9.0.321` | Branch, Publisher, Installer type, Detection rules, Description |
 | Microsoft Corporation | Microsoft Edge WebView2 Runtime | Microsoft Edge WebView2 Runtime (x64) (exe) | `159.0.4402.55` | `159.0.4402.72` | Version |
 | Microsoft Corporation | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) (exe) | `2.161.732.0` | `2.161.851.0` | Version |
 | Microsoft Corporation | Microsoft Visual Studio Code | Microsoft Visual Studio Code (x64) (exe) | `1.151.0` | `1.151.1` | Version |
@@ -161,8 +155,6 @@
 | Obsidian | Obsidian | Obsidian (x64) (Device) | `1.15.0` | `1.16.2` | Version |
 | Obsidian | Obsidian | Obsidian (x86) (Device) | `1.15.0` | `1.16.2` | Version |
 | OpenVPN Technologies, Inc. | OpenVPN Connect | OpenVPN Connect (x64) | `3.9.0` | `3.9.1` | Version |
-| Oracle America, Inc. | Java SE Runtime Environment 8 | Java SE Runtime Environment 8 (x64) (exe) | `8.0.5130.04` | `8.0.5130.4` | Version, App Name, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
-| Oracle America, Inc. | Java SE Runtime Environment 8 | Java SE Runtime Environment 8 (x86) (exe) | `8.0.5130.04` | `8.0.5130.4` | Version, App Name, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, MSI upgrade code, Return codes, Description |
 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Simplified) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Japanese) (x64) | `7.22` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Slovak) (x64) | `7.23` | `7.30` | Version |
@@ -178,7 +170,6 @@
 | TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.84.8.0` | `15.85.3.0` | Version |
 | TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x86) (exe) | `15.84.8.0` | `15.85.3.0` | Version |
 | TextExpander, Inc. | TextExpander | TextExpander (x64) | `8.6` | `8.7` | Version |
-| The Git Development Community | Git | Git (x64) (exe) | `2.56.1.2` | `2.56.1.2` | Branch, Auto-Update, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
 | The VirtualGL Project | TurboVNC | TurboVNC (x64) | `3.3.2` | `3.3.3` | Version |
 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1536` | `9.2.1541` | Version |
 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1536` | `9.2.1571` | Version |
