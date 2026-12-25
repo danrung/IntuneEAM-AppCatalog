@@ -16681,6 +16681,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-25",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.0.512.9",
+      "8.0.514.1",
+      1
+     ]
+    ]
    }
   ],
   "eclipse-foundation-eclipse-temurin-jre-with-hotspot-11-lts": [
@@ -16905,6 +16918,19 @@
      [
       "8.0.504.1",
       "8.0.512.9",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-25",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "8.0.512.9",
+      "8.0.514.1",
       1
      ]
     ]
@@ -23003,6 +23029,19 @@
      [
       "2.12.0.0",
       "2.12.1.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-25",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.12.1.0",
+      "2.12.2.0",
       1
      ]
     ]
@@ -40104,6 +40143,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-25",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "4.1.4.0",
+      "4.2.0.0",
+      1
+     ]
+    ]
    }
   ],
   "private-internet-access-inc-private-internet-access": [
@@ -51975,7 +52027,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261225_053336_AppCatalog.json",
+ "history_through": "20261225_183807_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -51984,9 +52036,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "f9c7bd30c8a1af22c106cacc1a6b4896c7ac6774",
-   "hash": "9c54930adcf514a6e6aa1f36bffd384f54c112bb",
-   "lastmod": "2026-12-24"
+   "exact": "6842aa73d4efa54feb72009b20a7ca8c8bfa7e7d",
+   "hash": "9e8aa69226ac8ff8934c91fac84e14b43b8447ab",
+   "lastmod": "2026-12-25"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "951916d507a36d10e273824d7803a1dd0ac6713d",
@@ -53179,9 +53231,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/eclipse-foundation-eclipse-temurin-jdk-with-hotspot-8-lts.html": {
-   "exact": "4908899ba68067a194a8b40e9c3756d6597631e9",
-   "hash": "4908899ba68067a194a8b40e9c3756d6597631e9",
-   "lastmod": "2026-11-06"
+   "exact": "7c97d515214019bd05eeb15fb54453b9ae476ffd",
+   "hash": "7c97d515214019bd05eeb15fb54453b9ae476ffd",
+   "lastmod": "2026-12-25"
   },
   "https://eam.drung.dev/apps/eclipse-foundation-eclipse-temurin-jre-with-hotspot-11-lts.html": {
    "exact": "31f6873cce784034eb3facdc72cd42a897a7ee0c",
@@ -53234,9 +53286,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/eclipse-foundation-eclipse-temurin-jre-with-hotspot-8-lts.html": {
-   "exact": "692f8c5b94dede186212382c79cf8f27a6fcdcb5",
-   "hash": "692f8c5b94dede186212382c79cf8f27a6fcdcb5",
-   "lastmod": "2026-11-06"
+   "exact": "40903e12398f04774b0e2a3b1846e54c05d72587",
+   "hash": "40903e12398f04774b0e2a3b1846e54c05d72587",
+   "lastmod": "2026-12-25"
   },
   "https://eam.drung.dev/apps/egnyte-inc-egnyte-connect-desktop-app.html": {
    "exact": "85bf62b37d25d3a1bd6cd727b03393cf9e3762a6",
@@ -53764,9 +53816,9 @@
    "lastmod": "2026-11-23"
   },
   "https://eam.drung.dev/apps/inknoe-classpoint.html": {
-   "exact": "7b1773b3e783db7b37ba422d2b0c3ccaffbdb636",
-   "hash": "7b1773b3e783db7b37ba422d2b0c3ccaffbdb636",
-   "lastmod": "2026-12-24"
+   "exact": "ad0ed50010c4f759134f9986d8a2c439048f0ac4",
+   "hash": "ad0ed50010c4f759134f9986d8a2c439048f0ac4",
+   "lastmod": "2026-12-25"
   },
   "https://eam.drung.dev/apps/inkscape.html": {
    "exact": "b4352e4da9a3bd3fe0ca8e73445d1f531f6697ea",
@@ -54854,8 +54906,8 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "3b778ca840a6008002f08527d545a06616eb9ef4",
-   "hash": "3b778ca840a6008002f08527d545a06616eb9ef4",
+   "exact": "0d43261a21d86c0807236283d7537489bbe7295a",
+   "hash": "0d43261a21d86c0807236283d7537489bbe7295a",
    "lastmod": "2026-12-25"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
@@ -55354,9 +55406,9 @@
    "lastmod": "2026-12-16"
   },
   "https://eam.drung.dev/apps/privado-networks-ag-privadovpn.html": {
-   "exact": "34c3e8540f99ad10e44574ec05ccbf66b0b68324",
-   "hash": "34c3e8540f99ad10e44574ec05ccbf66b0b68324",
-   "lastmod": "2026-11-05"
+   "exact": "e571b2946de232fe4a67c033fce30a9d65673abb",
+   "hash": "e571b2946de232fe4a67c033fce30a9d65673abb",
+   "lastmod": "2026-12-25"
   },
   "https://eam.drung.dev/apps/private-internet-access-inc-private-internet-access.html": {
    "exact": "f4ae31129ab8d2b863509496380dc263896d7bad",
@@ -55434,9 +55486,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "5efb66f9e54c55517a4a6ac056b49d6420168e81",
-   "hash": "8fb69756ed95e7bbc13c09f4216f871d31152f36",
-   "lastmod": "2026-12-24"
+   "exact": "de54a0ab27388d73568a55b14fb3b6aa67882e14",
+   "hash": "89b29c6227f13fba725bb72e8d58b41f77806ae5",
+   "lastmod": "2026-12-25"
   },
   "https://eam.drung.dev/apps/qurentis-software-qurentis.html": {
    "exact": "1877f1376dcf453aeb9efb8775d4443c513b3183",
