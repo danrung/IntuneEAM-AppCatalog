@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261226_053035_AppCatalog.json` (exported 2026-12-26 05:30:35)  
-> **vs:** `20261219_044739_AppCatalog.json` (exported 2026-12-19 04:47:39)  
+> **Comparing:** `20261226_173718_AppCatalog.json` (exported 2026-12-26 17:37:18)  
+> **vs:** `20261219_165355_AppCatalog.json` (exported 2026-12-19 16:53:55)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-26 05:31 UTC
+> **Generated:** 2026-12-26 17:38 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 3 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 131 |
+| 🔄 Updated | 129 |
 | 🧩 Repackaged | 3 |
 
-> 94 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 93 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (3 packages)
 
@@ -24,7 +24,7 @@
 | RStudio | Rstudio | RStudio 2026.12 | `2026.12.1.0` | x64 |
 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2027 | `2027.0.300` | x64 |
 
-## 🔄 Updated (131 packages)
+## 🔄 Updated (129 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -51,7 +51,6 @@
 | DBeaver Corp | DBeaver Enterprise | DBeaver Enterprise (x64) | `26.3.0` | `26.3.0.1` | Version |
 | DBeaver Corp | DBeaver Lite | DBeaver Lite (x64) | `26.3.0` | `26.3.0.1` | Version |
 | DBeaver Corp | DBeaver Ultimate | DBeaver Ultimate (x64) | `26.3.0` | `26.3.0.1` | Version |
-| Devolutions inc | Devolutions Remote Desktop Manager | Remote Desktop Manager (x64) | `2027.1.6.0` | `2027.1.7.0` | Version |
 | DigiDNA SARL | iMazing | iMazing | `3.7.1.0` | `3.7.2.0` | Version |
 | DiRoots, LDA | DiRoots ProSheets | DiRoots ProSheets | `2.6.0` | `2.6.1` | Version |
 | draw.io | draw.io Desktop | draw.io Desktop | `32.8.8` | `33.0.6` | Version |
@@ -78,7 +77,6 @@
 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `160.0.4443.21` | `160.0.4443.35` | Version |
 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3290.0` | `0.103.3551.0` | Version |
 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3290.0` | `0.103.3551.0` | Version |
-| Microsoft | Microsoft Visual Studio 2026 Professional | Microsoft Visual Studio 2026 Professional (Current) | `18.13.12511.8` | `18.13.12514.329` | Version |
 | Microsoft Corporation | Microsoft Edge WebView2 Runtime | Microsoft Edge WebView2 Runtime (x64) (exe) | `159.0.4402.55` | `159.0.4402.72` | Version |
 | Microsoft Corporation | Microsoft Power BI Desktop | Microsoft Power BI Desktop (x64) (exe) | `2.161.732.0` | `2.161.851.0` | Version |
 | Microsoft Corporation | Microsoft Visual Studio Code | Microsoft Visual Studio Code (x64) (exe) | `1.151.0` | `1.151.1` | Version |
@@ -135,7 +133,7 @@
 | Mozilla Foundation | Mozilla Firefox | Firefox (en-US) (x64) (exe) | `162.0.1` | `162.0.2` | Version |
 | NETworkManager | NETworkManager | NETworkManager (x64) | `2026.11.15.0` | `2026.12.18.0` | Version |
 | Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.6.20261215` | `35.0.7.20261222` | Version |
-| NGWIN | PicPick | PicPick | `7.7.0` | `7.8.0` | Version |
+| NGWIN | PicPick | PicPick | `7.7.1` | `7.8.0` | Version |
 | Obsidian | Obsidian | Obsidian (x64) (Device) | `1.15.0` | `1.16.2` | Version |
 | Obsidian | Obsidian | Obsidian (x86) (Device) | `1.15.0` | `1.16.2` | Version |
 | ocenaudio | ocenaudio | ocenaudio | `3.22.4` | `3.22.5` | Version |

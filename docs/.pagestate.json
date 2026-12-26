@@ -50036,6 +50036,20 @@
     ],
     "repackaged": 1,
     "versions": []
+   },
+   {
+    "added": 0,
+    "date": "2026-12-26",
+    "fields": [],
+    "removed": 0,
+    "repack_fields": [
+     "Uninstall command",
+     "Detection rules",
+     "MSI product code",
+     "Installer size"
+    ],
+    "repackaged": 1,
+    "versions": []
    }
   ],
   "wireguard-llc-wireguard": [
@@ -52040,7 +52054,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261226_053035_AppCatalog.json",
+ "history_through": "20261226_173718_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -52049,7 +52063,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "db012c697a54b64292a2a5286136f073a4a368ad",
+   "exact": "7c3239407dd54c209e347331c940f4c5f0058973",
    "hash": "ca680f190bd5c446d2679779b7bfea3c9d60327b",
    "lastmod": "2026-12-26"
   },
@@ -54919,8 +54933,8 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "daf5937490094716052afc30dfef21da3949c2e9",
-   "hash": "daf5937490094716052afc30dfef21da3949c2e9",
+   "exact": "cbc392541ec77c3cec8ee1ebe54dd74c7cac14aa",
+   "hash": "cbc392541ec77c3cec8ee1ebe54dd74c7cac14aa",
    "lastmod": "2026-12-26"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
@@ -55499,7 +55513,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "32ff91f345745157577c38be8f6d21c23f05af82",
+   "exact": "b06b430fc9e42ced67aedd7ea4e8aacc9bddba10",
    "hash": "89b29c6227f13fba725bb72e8d58b41f77806ae5",
    "lastmod": "2026-12-25"
   },
@@ -56529,9 +56543,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/wind-information-co-ltd-wind-financial-terminal.html": {
-   "exact": "8128e319edd7872a35012fdec8f6f71f215969d8",
-   "hash": "8128e319edd7872a35012fdec8f6f71f215969d8",
-   "lastmod": "2026-12-23"
+   "exact": "50263dc6ef6392f1819e1eb3e0187820b23cb02f",
+   "hash": "50263dc6ef6392f1819e1eb3e0187820b23cb02f",
+   "lastmod": "2026-12-26"
   },
   "https://eam.drung.dev/apps/windirstat-team-windirstat.html": {
    "exact": "1dca1dfee01cf1f7dfca01eaf921ce6b04778bc3",
