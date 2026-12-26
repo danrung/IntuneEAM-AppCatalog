@@ -1,7 +1,7 @@
 # App Catalog — Full Package List
 
-> **Source:** `20261225_183807_AppCatalog.json` (exported 2026-12-25 18:38:07)  
-> **Generated:** 2026-12-25 18:38 UTC  
+> **Source:** `20261226_053035_AppCatalog.json` (exported 2026-12-26 05:30:35)  
+> **Generated:** 2026-12-26 05:31 UTC  
 > **Total:** 1,618 packages · 936 unique products
 
 | # | Publisher | App Name | Branch | Version | Architecture | Auto-Update | Locales |
@@ -307,8 +307,8 @@
 | 299 | Draftable | Draftable Desktop | Draftable Desktop (Per Machine) | `26.12.1` | x64 | ❌ | en-US |
 | 300 | draw.io | draw.io Desktop | draw.io Desktop | `33.0.6` | x64 | ✅ | en-US |
 | 301 | dRofus | dRofus | dRofus | `2.19.14.0` | x86,x64 | ❌ | en-US |
-| 302 | Dropbox | Dropbox | Dropbox (x64) (MSI) | `283.4.6250` | x64 | ✅ | en-US |
-| 303 | Dropbox | Dropbox | Dropbox (x64) (EXE) | `283.4.6250` | x64 | ✅ | en-US |
+| 302 | Dropbox | Dropbox | Dropbox (x64) (EXE) | `283.4.6250` | x64 | ✅ | en-US |
+| 303 | Dropbox | Dropbox | Dropbox (x64) (MSI) | `283.4.6250` | x64 | ✅ | en-US |
 | 304 | Druva Technologies Pte. Ltd | Druva inSync | Druva inSync | `8.2.1` | x64 | ❌ | en-US |
 | 305 | DucFabulous | UltraViewer | UltraViewer | `6.6.124` | x86,x64 | ✅ | en-US |
 | 306 | Dutchview | FlexWhere for Desktop | FlexWhere for Desktop | `3.5` | x64 | ❌ | en-US |
@@ -834,52 +834,52 @@
 | 826 | MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.55.0` | x64 | ❌ | en-US |
 | 827 | MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.55.0` | x64 | ❌ | en-US |
 | 828 | MOOS Project Viewer | MOOS Project Viewer | MOOS Project Viewer | `4.4.0` | x86,x64 | ❌ | en-US |
-| 829 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `162.0.2` | x64 | ✅ | af |
-| 830 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `162.0.2` | x64 | ✅ | da |
-| 831 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `162.0.2` | x64 | ✅ | sl |
-| 832 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `162.0.2` | x64 | ✅ | en-CA |
-| 833 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `162.0.2` | x64 | ✅ | uk |
-| 834 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `162.0.2` | x64 | ✅ | ja |
-| 835 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `162.0.2` | x64 | ✅ | kk |
-| 836 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `162.0.2` | x64 | ✅ | zh-CN |
-| 837 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `162.0.2` | x64 | ✅ | ms |
-| 838 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `162.0.2` | x64 | ✅ | th |
-| 839 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `162.0.2` | x64 | ✅ | eu |
-| 840 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `162.0.2` | x64 | ✅ | es-MX |
-| 841 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `162.0.2` | x64 | ✅ | en-GB |
-| 842 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `162.0.2` | x64 | ✅ | nb-NO |
-| 843 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `162.0.2` | x64 | ✅ | hr |
-| 844 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `162.0.2` | x64 | ✅ | nl |
-| 845 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `162.0.2` | x64 | ✅ | sr |
-| 846 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `162.0.2` | x64 | ✅ | lt |
-| 847 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `162.0.2` | x64 | ✅ | he |
-| 848 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `162.0.2` | x64 | ✅ | gl |
-| 849 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `162.0.2` | x64 | ✅ | pt-PT |
-| 850 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `162.0.2` | x64 | ✅ | fi |
-| 851 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `162.0.2` | x64 | ✅ | vi |
-| 852 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `162.0.2` | x64 | ✅ | bg |
-| 853 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `162.0.2` | x64 | ✅ | et |
-| 854 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `162.0.2` | x64 | ✅ | hi-IN |
-| 855 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `162.0.2` | x64 | ✅ | el |
-| 856 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `162.0.2` | x64 | ✅ | es-ES |
-| 857 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `162.0.2` | x64 | ✅ | lv |
-| 858 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `162.0.2` | x64 | ✅ | hu |
-| 859 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `162.0.2` | x64 | ✅ | id |
-| 860 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `162.0.2` | x64 | ✅ | cs |
-| 861 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `162.0.2` | x64 | ✅ | de |
-| 862 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `162.0.2` | x64 | ✅ | pl |
-| 863 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `162.0.2` | x64 | ✅ | ro |
-| 864 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `162.0.2` | x64 | ✅ | it |
-| 865 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `162.0.2` | x64 | ✅ | ru |
-| 866 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `162.0.2` | x64 | ✅ | ko |
-| 867 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `162.0.2` | x64 | ✅ | pt-BR |
-| 868 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `162.0.2` | x64 | ✅ | nn-NO |
-| 869 | Mozilla | Mozilla Firefox | Firefox (French) (x64) | `162.0.2` | x64 | ✅ | fr |
-| 870 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `162.0.2` | x64 | ✅ | sv-SE |
-| 871 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `162.0.2` | x64 | ✅ | sk |
-| 872 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `162.0.2` | x64 | ✅ | tr |
-| 873 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `162.0.2` | x64 | ✅ | ar |
-| 874 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `162.0.2` | x64 | ✅ | zh-TW |
+| 829 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `162.0.2` | x64 | ✅ | hi-IN |
+| 830 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `162.0.2` | x64 | ✅ | it |
+| 831 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `162.0.2` | x64 | ✅ | nb-NO |
+| 832 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `162.0.2` | x64 | ✅ | sl |
+| 833 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `162.0.2` | x64 | ✅ | ko |
+| 834 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `162.0.2` | x64 | ✅ | en-CA |
+| 835 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `162.0.2` | x64 | ✅ | pt-PT |
+| 836 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `162.0.2` | x64 | ✅ | ja |
+| 837 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `162.0.2` | x64 | ✅ | es-MX |
+| 838 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `162.0.2` | x64 | ✅ | sr |
+| 839 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `162.0.2` | x64 | ✅ | vi |
+| 840 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `162.0.2` | x64 | ✅ | id |
+| 841 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `162.0.2` | x64 | ✅ | ru |
+| 842 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `162.0.2` | x64 | ✅ | ms |
+| 843 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `162.0.2` | x64 | ✅ | el |
+| 844 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `162.0.2` | x64 | ✅ | th |
+| 845 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `162.0.2` | x64 | ✅ | kk |
+| 846 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `162.0.2` | x64 | ✅ | eu |
+| 847 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `162.0.2` | x64 | ✅ | en-GB |
+| 848 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `162.0.2` | x64 | ✅ | hr |
+| 849 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `162.0.2` | x64 | ✅ | lv |
+| 850 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `162.0.2` | x64 | ✅ | tr |
+| 851 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `162.0.2` | x64 | ✅ | ar |
+| 852 | Mozilla | Mozilla Firefox | Firefox (French) (x64) | `162.0.2` | x64 | ✅ | fr |
+| 853 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `162.0.2` | x64 | ✅ | ro |
+| 854 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `162.0.2` | x64 | ✅ | lt |
+| 855 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `162.0.2` | x64 | ✅ | nn-NO |
+| 856 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `162.0.2` | x64 | ✅ | da |
+| 857 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `162.0.2` | x64 | ✅ | es-ES |
+| 858 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `162.0.2` | x64 | ✅ | cs |
+| 859 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `162.0.2` | x64 | ✅ | zh-TW |
+| 860 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `162.0.2` | x64 | ✅ | de |
+| 861 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `162.0.2` | x64 | ✅ | zh-CN |
+| 862 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `162.0.2` | x64 | ✅ | hu |
+| 863 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `162.0.2` | x64 | ✅ | fi |
+| 864 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `162.0.2` | x64 | ✅ | bg |
+| 865 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `162.0.2` | x64 | ✅ | nl |
+| 866 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `162.0.2` | x64 | ✅ | pl |
+| 867 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `162.0.2` | x64 | ✅ | gl |
+| 868 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `162.0.2` | x64 | ✅ | et |
+| 869 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `162.0.2` | x64 | ✅ | pt-BR |
+| 870 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `162.0.2` | x64 | ✅ | af |
+| 871 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `162.0.2` | x64 | ✅ | sv-SE |
+| 872 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `162.0.2` | x64 | ✅ | sk |
+| 873 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `162.0.2` | x64 | ✅ | uk |
+| 874 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `162.0.2` | x64 | ✅ | he |
 | 875 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Portuguese Brazilian) (x64) | `102.15.1` | x64 | ✅ | pt-BR |
 | 876 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Greek) (x64) | `102.15.1` | x64 | ✅ | el |
 | 877 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Lithuanian) (x64) | `102.15.1` | x64 | ✅ | lt |
@@ -1132,7 +1132,7 @@
 | 1124 | NWEA | NWEA Secure Testing Browser | NWEA Secure Testing Browser | `5.4.405.0` | x86,x64 | ❌ | en-US |
 | 1125 | Obsidian | Obsidian | Obsidian (x86) (Device) | `1.16.2` | x86,x64 | ❌ | en-US |
 | 1126 | Obsidian | Obsidian | Obsidian (x64) (Device) | `1.16.2` | x64 | ❌ | en-US |
-| 1127 | ocenaudio | ocenaudio | ocenaudio | `3.22.4` | x64 | ❌ | en-US |
+| 1127 | ocenaudio | ocenaudio | ocenaudio | `3.22.5` | x64 | ❌ | en-US |
 | 1128 | Oleg Shparber | Zeal | Zeal (x64) | `0.9.2` | x64 | ❌ | en-US |
 | 1129 | Ontotext | GraphDB Desktop | GraphDB Desktop | `10.8.4` | x64 | ❌ | en-US |
 | 1130 | openaudible.org | OpenAudible | OpenAudible | `5.4` | x64 | ❌ | en-US |
@@ -1526,8 +1526,8 @@
 | 1518 | UltraVNC | UltraVNC | UltraVNC (x64 MSI) | `1.8.3.2` | x64 | ❌ | en-US |
 | 1519 | UltraVNC | UltraVNC | UltraVNC (x64) | `1.8.3.2` | x64 | ❌ | en-US |
 | 1520 | Unity Technologies ApS | Unity Hub | Unity Hub | `3.14.4.0` | x64 | ❌ | en-US |
-| 1521 | VariCAD | VariCAD | VariCAD (German) | `2027.1.04` | x64 | ❌ | de |
-| 1522 | VariCAD | VariCAD | VariCAD (English) | `2027.1.04` | x64 | ❌ | en-US |
+| 1521 | VariCAD | VariCAD | VariCAD (English) | `2027.1.04` | x64 | ❌ | en-US |
+| 1522 | VariCAD | VariCAD | VariCAD (German) | `2027.1.04` | x64 | ❌ | de |
 | 1523 | VariCAD | VariCAD Viewer | VariCAD Viewer (English) | `2027.1.04` | x64 | ❌ | en-US |
 | 1524 | VariCAD | VariCAD Viewer | VariCAD Viewer (German) | `2027.1.04` | x64 | ❌ | de |
 | 1525 | VeraCrypt | VeraCrypt | VeraCrypt (x64) | `1.26.31` | x64 | ❌ | en-US |

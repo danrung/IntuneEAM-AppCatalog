@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261225_183807_AppCatalog.json` (exported 2026-12-25 18:38:07)  
-> **vs:** `20261218_173802_AppCatalog.json` (exported 2026-12-18 17:38:02)  
+> **Comparing:** `20261226_053035_AppCatalog.json` (exported 2026-12-26 05:30:35)  
+> **vs:** `20261219_044739_AppCatalog.json` (exported 2026-12-19 04:47:39)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-25 18:38 UTC
+> **Generated:** 2026-12-26 05:31 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 3 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 144 |
-| 🧩 Repackaged | 4 |
+| 🔄 Updated | 131 |
+| 🧩 Repackaged | 3 |
 
-> 89 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 94 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (3 packages)
 
@@ -24,7 +24,7 @@
 | RStudio | Rstudio | RStudio 2026.12 | `2026.12.1.0` | x64 |
 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2027 | `2027.0.300` | x64 |
 
-## 🔄 Updated (144 packages)
+## 🔄 Updated (131 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -41,7 +41,6 @@
 | Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.101.63` | `1.101.68` | Version |
 | BrowserStack | BrowserStackLocal | BrowserStackLocal | `3.7.8` | `3.7.9` | Version |
 | Cake.com Inc. | Clockify | Clockify | `2.4.5` | `2.4.6` | Version, Detection rules |
-| Caphyon | Caphyon Advanced Installer | Advanced Installer | `24.2.1` | `24.3` | Version |
 | Certum | proCertum SmartSign SimplySign Desktop | proCertum SmartSign SimplySign Desktop (x64) | `9.4.5.95` | `9.4.7.95` | Version |
 | Citrix Systems, Inc. | Citrix Workspace | Citrix Workspace (x64) (exe) | `26.10.0.31` | `27.1.0.183` | Version |
 | CoolUtils | Mail Viewer | Mail Viewer | `7.1.9842.25540` | `7.1.0.2` | Version |
@@ -52,7 +51,6 @@
 | DBeaver Corp | DBeaver Enterprise | DBeaver Enterprise (x64) | `26.3.0` | `26.3.0.1` | Version |
 | DBeaver Corp | DBeaver Lite | DBeaver Lite (x64) | `26.3.0` | `26.3.0.1` | Version |
 | DBeaver Corp | DBeaver Ultimate | DBeaver Ultimate (x64) | `26.3.0` | `26.3.0.1` | Version |
-| Devolutions inc | Devolutions Launcher | Devolutions Launcher (MSI) | `2027.1.6.0` | `2027.1.7.0` | Version |
 | Devolutions inc | Devolutions Remote Desktop Manager | Remote Desktop Manager (x64) | `2027.1.6.0` | `2027.1.7.0` | Version |
 | DigiDNA SARL | iMazing | iMazing | `3.7.1.0` | `3.7.2.0` | Version |
 | DiRoots, LDA | DiRoots ProSheets | DiRoots ProSheets | `2.6.0` | `2.6.1` | Version |
@@ -64,19 +62,14 @@
 | Eclipse Foundation | Eclipse Temurin JRE with Hotspot 8 (LTS) | Eclipse Temurin JRE with Hotspot 8 (LTS) (x64) | `8.0.512.9` | `8.0.514.1` | Version |
 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 8 | `8.19.26` | `8.19.27` | Version |
 | Enpass Technologies Inc. | Enpass | Enpass (x64) | `6.12.8.2751` | `6.14.0.2871` | Version |
-| Google LLC | Google Chrome | Google Chrome (x64) (msi) | `158.0.8127.108` | `159.0.8154.113` | Version |
 | HandBrake Team | HandBrake | HandBrake (x64) | `1.11.2` | `1.12.0` | Version |
 | Inknoe | ClassPoint | ClassPoint (x64) | `2.11.33.0` | `2.12.2.0` | Version |
 | InterPromo GMBH | 4K Video Downloader+ | 4K Video Downloader+ (x64) | `26.4.1` | `26.4.2` | Version |
 | JetBrains | DataGrip | DataGrip 2026.1 (x64) | `2026.1.4.2` | `2026.1.4.3` | Version |
 | JetBrains | DataGrip | DataGrip 2026.2 (x64) | `2026.2.8` | `2026.2.9` | Version |
 | JetBrains | DataSpell | DataSpell 2026.1 (x64) | `2026.1.3.2` | `2026.1.3.3` | Version |
-| JetBrains | GoLand | GoLand 2026.1 (x64) | `2026.1.5.1` | `2026.1.5.3` | Version |
-| JetBrains | GoLand | GoLand 2026.2 (x64) | `2026.2.6` | `2026.2.7` | Version |
 | JetBrains | IntelliJ IDEA Community | IntelliJ IDEA Community 2025.2 (x64) | `2025.2.6.5` | `2025.2.6.6` | Version |
 | JetBrains | TeamCity | TeamCity | `2026.2.2` | `2026.3.1` | Version |
-| JetBrains | WebStorm | WebStorm 2026.1 (x64) | `2026.1.5.2` | `2026.1.5.3` | Version |
-| JetBrains | WebStorm | WebStorm 2026.2 (x64) | `2026.2.6` | `2026.2.7` | Version |
 | Keeper | Keeper | Keeper | `18.6.6.0` | `18.7.0.0` | Version |
 | Krisp | Krisp | Krisp 3.x | `3.20.9` | `3.21.4` | Version |
 | LEGO | LEGO Education SPIKE | LEGO Education SPIKE | `3.6.0` | `3.6.2` | Version |
@@ -143,10 +136,9 @@
 | NETworkManager | NETworkManager | NETworkManager (x64) | `2026.11.15.0` | `2026.12.18.0` | Version |
 | Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.6.20261215` | `35.0.7.20261222` | Version |
 | NGWIN | PicPick | PicPick | `7.7.0` | `7.8.0` | Version |
-| Node.js Foundation | Node.js | Node.js 26 LTS (x64) | `26.15.0` | `26.15.1` | Version |
 | Obsidian | Obsidian | Obsidian (x64) (Device) | `1.15.0` | `1.16.2` | Version |
 | Obsidian | Obsidian | Obsidian (x86) (Device) | `1.15.0` | `1.16.2` | Version |
-| OpenVPN Technologies, Inc. | OpenVPN Connect | OpenVPN Connect (x64) | `3.9.0` | `3.9.1` | Version |
+| ocenaudio | ocenaudio | ocenaudio | `3.22.4` | `3.22.5` | Version |
 | Privado Networks AG | PrivadoVPN | PrivadoVPN | `4.1.4.0` | `4.2.0.0` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Simplified) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Japanese) (x64) | `7.22` | `7.30` | Version |
@@ -156,31 +148,25 @@
 | Rarlab | Rarlab WinRAR | WinRAR (Ukrainian) (x64) | `7.23` | `7.30` | Version |
 | Skymatic GmbH | Cryptomator | Cryptomator | `1.19.7.6591` | `1.20.0.6755` | Version |
 | SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3340.0` | `10.0.3341.0` | Version |
-| SnelStart | SnelStart | SnelStart | `12.195.179` | `12.197.5` | Version |
 | Splashtop Inc. | Splashtop Business | Splashtop Business | `3.8.6.1` | `3.8.6.6` | Version |
 | TablePlus, Inc | TablePlus | TablePlus | `27.5.0` | `27.6.0` | Version |
-| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.84.8.0` | `15.85.3.0` | Version |
-| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.84.8.0` | `15.85.3.0` | Version |
-| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x86) (exe) | `15.84.8.0` | `15.85.3.0` | Version |
-| TextExpander, Inc. | TextExpander | TextExpander (x64) | `8.6` | `8.7` | Version |
 | The VirtualGL Project | TurboVNC | TurboVNC (x64) | `3.3.2` | `3.3.3` | Version |
 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1536` | `9.2.1541` | Version |
 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1536` | `9.2.1571` | Version |
 | Zoom Video Communications, Inc. | Zoom Plugin for Microsoft Outlook | Zoom Plugin for Microsoft Outlook | `7.2.0` | `7.3.0` | Version |
 | Zoom Video Communications, Inc. | Zoom Workplace | Zoom Workplace (x64) (msi) | `7.2.51704` | `7.3.55563` | Version |
-| Zotero | Zotero | Zotero (x64) | `10.0.10` | `11.0` | Version |
+| Zotero | Zotero | Zotero (x64) | `10.0.11` | `11.0` | Version |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.7 (x64) | `4.7.0.409` | `4.7.0.412` | Version |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | `4.8.0.367` | Version |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.540` | `4.9.0.586` | Version |
 
-## 🧩 Repackaged (4 packages)
+## 🧩 Repackaged (3 packages)
 
 Same branch and version, new package, and the deployment template Intune creates from it changed.
 
 | Publisher | App | Branch | Version | Changed |
 |-----------|-----|--------|:-------:|---------|
 | Dell, Inc. | RVTools | RVTools | `4.8.2` | Installer size |
-| SRWare | SRWare Iron | Iron (x64) | `159.0.8350.0` | Installer size |
 | Visual Paradigm International Ltd | Visual Paradigm Project Viewer | Visual Paradigm Project Viewer | `18.1.0.0` | Install command, Installer file, Installer size |
 | Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.8.0` | Uninstall command, Detection rules, MSI product code, Installer size |
 

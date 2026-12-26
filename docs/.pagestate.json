@@ -37987,6 +37987,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-26",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.22.4",
+      "3.22.5",
+      1
+     ]
+    ]
    }
   ],
   "oleg-shparber-zeal": [
@@ -52027,7 +52040,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261225_183807_AppCatalog.json",
+ "history_through": "20261226_053035_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -52036,9 +52049,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "6842aa73d4efa54feb72009b20a7ca8c8bfa7e7d",
-   "hash": "9e8aa69226ac8ff8934c91fac84e14b43b8447ab",
-   "lastmod": "2026-12-25"
+   "exact": "db012c697a54b64292a2a5286136f073a4a368ad",
+   "hash": "ca680f190bd5c446d2679779b7bfea3c9d60327b",
+   "lastmod": "2026-12-26"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "951916d507a36d10e273824d7803a1dd0ac6713d",
@@ -54906,9 +54919,9 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "0d43261a21d86c0807236283d7537489bbe7295a",
-   "hash": "0d43261a21d86c0807236283d7537489bbe7295a",
-   "lastmod": "2026-12-25"
+   "exact": "daf5937490094716052afc30dfef21da3949c2e9",
+   "hash": "daf5937490094716052afc30dfef21da3949c2e9",
+   "lastmod": "2026-12-26"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
    "exact": "4012f079a1656f2d1b6a390fe3c4b39de0248bbf",
@@ -55131,9 +55144,9 @@
    "lastmod": "2026-12-24"
   },
   "https://eam.drung.dev/apps/ocenaudio.html": {
-   "exact": "fbb825c751e4355a6bd2bf80e0d8dcb65d583399",
-   "hash": "fbb825c751e4355a6bd2bf80e0d8dcb65d583399",
-   "lastmod": "2026-12-16"
+   "exact": "764ca1232d60e0d3bb7ce863f93bb40730fdb927",
+   "hash": "764ca1232d60e0d3bb7ce863f93bb40730fdb927",
+   "lastmod": "2026-12-26"
   },
   "https://eam.drung.dev/apps/oleg-shparber-zeal.html": {
    "exact": "456e0ed0389286afa6afe29beae8f2bd274600c4",
@@ -55486,7 +55499,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "de54a0ab27388d73568a55b14fb3b6aa67882e14",
+   "exact": "32ff91f345745157577c38be8f6d21c23f05af82",
    "hash": "89b29c6227f13fba725bb72e8d58b41f77806ae5",
    "lastmod": "2026-12-25"
   },
