@@ -1,9 +1,9 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261227_051818_AppCatalog.json` (exported 2026-12-27 05:18:18)  
-> **vs:** `20261126_211949_AppCatalog.json` (exported 2026-11-26 21:19:49)  
+> **Comparing:** `20261227_175849_AppCatalog.json` (exported 2026-12-27 17:58:49)  
+> **vs:** `20261127_075459_AppCatalog.json` (exported 2026-11-27 07:54:59)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-27 05:19 UTC
+> **Generated:** 2026-12-27 17:59 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 17 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 402 |
+| 🔄 Updated | 400 |
 | 🧩 Repackaged | 6 |
 
-> 137 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 138 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (17 packages)
 
@@ -38,7 +38,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.367` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.586` | x64 |
 
-## 🔄 Updated (402 packages)
+## 🔄 Updated (400 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -182,7 +182,6 @@
 | Lansweeper | Lansweeper | Lansweeper | `13.1.0.5` | `13.1.1.3` | Version |
 | Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.7.16` | `8.11.11` | Version |
 | LEGO | LEGO Education SPIKE | LEGO Education SPIKE | `3.6.0` | `3.6.2` | Version |
-| LiquidFiles Pty Ltd | LiquidFiles Outlook Plugin | LiquidFiles Outlook Plugin (Admin) | `3.0.51` | `3.0.57` | Version |
 | Logitech | Logi Tune | Logi Tune | `3.15.80.0` | `3.16.46.0` | Version |
 | LogMeIn | LogMeIn Client | LogMeIn Client | `1.3.5714` | `1.3.5721` | Version |
 | LogMeIn | LogMeIn Hamachi | LogMeIn Hamachi | `2.4.0.79` | `2.4.0.87` | Version |
@@ -434,11 +433,10 @@
 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1409` | `9.2.1571` | Version |
 | Waterfox | Waterfox | Waterfox (x64) | `6.7.9` | `6.7.10` | Version |
 | Wazuh Inc. | Wazuh Agent | Wazuh Agent | `4.14.11` | `5.0.0` | Version, Detection rules |
-| Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.6.0` | `26.8.0` | Version |
+| Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.7.0` | `26.8.0` | Version |
 | Wireshark Foundation | Wireshark | Wireshark 4.6 (x64) | `4.6.10` | `4.6.11` | Version |
-| Wrike.com | Wrike | Wrike (x64) | `4.6.2.3052` | `4.6.3.3073` | Version |
 | XnSoft | XnSoft XnView MP | XnView MP (x64) | `1.12.3.0` | `1.12.4.0` | Version |
-| Zandar Labs SL | Aptakube | Aptakube (x64) | `1.23.0` | `1.23.2` | Version, Branch |
+| Zandar Labs SL | Aptakube | Aptakube (x64) | `1.23.1` | `1.23.2` | Version, Branch |
 | Zoom Video Communications, Inc. | Zoom Plugin for Microsoft Outlook | Zoom Plugin for Microsoft Outlook | `7.2.0` | `7.3.0` | Version |
 | Zoom Video Communications, Inc. | Zoom Rooms | Zoom Rooms (x64) | `7.2.5` | `7.2.7` | Version |
 | Zoom Video Communications, Inc. | Zoom VDI Universal Plugin | Zoom VDI Universal Plugin (x64) | `7.0.12.27080` | `7.2.10.27220` | Version |
