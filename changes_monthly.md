@@ -1,22 +1,22 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261226_173718_AppCatalog.json` (exported 2026-12-26 17:37:18)  
-> **vs:** `20261126_075427_AppCatalog.json` (exported 2026-11-26 07:54:27)  
+> **Comparing:** `20261227_051818_AppCatalog.json` (exported 2026-12-27 05:18:18)  
+> **vs:** `20261126_211949_AppCatalog.json` (exported 2026-11-26 21:19:49)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-26 17:38 UTC
+> **Generated:** 2026-12-27 05:19 UTC
 
 ## Summary
 
 | Change | Count |
 |--------|------:|
-| ✅ Added | 18 |
+| ✅ Added | 17 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 404 |
+| 🔄 Updated | 402 |
 | 🧩 Repackaged | 6 |
 
-> 136 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 137 further packages got a new package id with no change to the catalog entry or the deployment details.
 
-## ✅ Added (18 packages)
+## ✅ Added (17 packages)
 
 | Publisher | App | Branch | Version | Architecture |
 |-----------|-----|--------|---------|:------------:|
@@ -26,7 +26,6 @@
 | Creative Force | Creative Force Triad | Triad (MSI) | `4.8.0` | x64 |
 | Egnyte, Inc. | Egnyte Connect Desktop App | Egnyte Connect Desktop App (x64) | `4.10.0.217` | x64 |
 | Logitech | Logitech Logi Options+ | Logitech Logi Options+ (Offline Installer) | `3.0.1033036` | x64 |
-| Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.20 | `9.20.0.58427` | x64 |
 | QNAP | QNAP Qsync | QNAP Qsync (x64) | `6.2.01203` | x64 |
 | RStudio | Rstudio | RStudio 2026.11 | `2026.11.0.0` | x64 |
 | RStudio | Rstudio | RStudio 2026.12 | `2026.12.1.0` | x64 |
@@ -39,7 +38,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.367` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.586` | x64 |
 
-## 🔄 Updated (404 packages)
+## 🔄 Updated (402 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -52,7 +51,6 @@
 | Akiflow | Akiflow | Akiflow | `2.86.9` | `2.88.5` | Version |
 | alfaview Gmbh | alfaview | alfaview | `9.30.5` | `9.31.3` | Version |
 | ALLPLayer.org | ALLPlayer | ALLPlayer | `9.6` | `10.0` | Version |
-| Amazon | Amazon AWS VPN Client | AWS VPN Client | `6.2.2` | `6.3.1` | Version |
 | Amazon | AWS SAM command line interface | AWS SAM command line interface | `1.174.1` | `1.176.0` | Version |
 | Amazon Web Services | AWS Session Manager Plugin | AWS Session Manager Plugin | `1.2.896.0` | `1.2.936.0` | Version |
 | Amazon Web Services Developer Relations | Amazon AWS Command Line Interface | AWS Command Line Interface (x64) | `1.46.3` | `1.46.4` | Version |
@@ -83,7 +81,7 @@
 | Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.99.57` | `1.101.68` | Version |
 | Brink Software B.V. | Ibis Calculeren voor Bouw | Ibis Calculeren voor Bouw | `4.3.246.0` | `4.4.363.0` | Version |
 | BrowserStack | BrowserStackLocal | BrowserStackLocal | `3.7.8` | `3.7.9` | Version |
-| Burnaware | BurnAware Free | BurnAware Free | `19.5` | `19.7` | Version |
+| Burnaware | BurnAware Free | BurnAware Free | `19.6` | `19.7` | Version |
 | Cake.com Inc. | Clockify | Clockify | `2.4.4` | `2.4.6` | Version, Detection rules |
 | Caphyon | Caphyon Advanced Installer | Advanced Installer | `24.2.1` | `24.3` | Version |
 | Cato Networks | Cato Client | Cato Client | `6.12.6.9050` | `6.20.1.9213` | Version |
@@ -149,11 +147,10 @@
 | General Workings, Inc. | General Workings Streamlabs OBS | Streamlabs OBS | `1.22.5` | `1.22.6` | Version |
 | Genesys | Genesys Cloud | Genesys Cloud (x64) | `2.57.944` | `2.58.945` | Version |
 | GFI Software | Kerio Connect | Kerio Connect | `10.0.9.10320` | `10.1.0.11267` | Version |
-| GitHub, Inc. | GitHub CLI | GitHub CLI (x64) | `2.105.0` | `2.108.0` | Version |
+| GitHub, Inc. | GitHub CLI | GitHub CLI (x64) | `2.106.0` | `2.108.0` | Version |
 | GN Audio A/S | Jabra Direct | Jabra Direct (x64) (exe) | `8.5.32302` | `8.5.32302` | Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, Description |
 | Google | Google Chrome Remote Desktop Host | Chrome Remote Desktop Host | `157.0.8103.41` | `159.0.8154.7` | Version |
 | Google | Google Drive File Stream | Google Drive File Stream | `134.0.1.0` | `135.0.1.0` | Version |
-| Google | IAP Desktop | IAP Desktop (x64) | `2.50.1825` | `2.51.1839` | Version |
 | Google LLC | Google Chrome | Google Chrome (x64) (msi) | `158.0.8127.89` | `159.0.8154.113` | Version |
 | Google LLC | Google Drive | Google Drive (x64) (exe) | `134.0.1.0` | `135.0.1.0` | Version, Branch, Publisher, Installer type, Uninstall command, Return codes, Description |
 | HandBrake Team | HandBrake | HandBrake (x64) | `1.11.2` | `1.12.0` | Version |
@@ -436,7 +433,7 @@
 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1409` | `9.2.1541` | Version |
 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1409` | `9.2.1571` | Version |
 | Waterfox | Waterfox | Waterfox (x64) | `6.7.9` | `6.7.10` | Version |
-| Wazuh Inc. | Wazuh Agent | Wazuh Agent | `4.14.10` | `5.0.0` | Version, Detection rules |
+| Wazuh Inc. | Wazuh Agent | Wazuh Agent | `4.14.11` | `5.0.0` | Version, Detection rules |
 | Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.6.0` | `26.8.0` | Version |
 | Wireshark Foundation | Wireshark | Wireshark 4.6 (x64) | `4.6.10` | `4.6.11` | Version |
 | Wrike.com | Wrike | Wrike (x64) | `4.6.2.3052` | `4.6.3.3073` | Version |
