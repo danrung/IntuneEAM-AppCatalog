@@ -8766,6 +8766,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.4.6",
+      "2.4.7",
+      1
+     ]
+    ]
    }
   ],
   "caphyon-advanced-installer": [
@@ -11101,6 +11114,19 @@
      [
       "7.1.9842.25540",
       "7.1.0.2",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "7.1.0.2",
+      "7.1.0.4",
       1
      ]
     ]
@@ -36063,6 +36089,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "0.85.2",
+      "0.86.0",
+      1
+     ]
+    ]
    }
   ],
   "networkmanager": [
@@ -36411,6 +36450,19 @@
      [
       "2.2.2",
       "2.3.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.3.0",
+      "2.3.1",
       1
      ]
     ]
@@ -39405,6 +39457,19 @@
      [
       "3.72.2",
       "3.73.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.73.0",
+      "3.74.0",
       1
      ]
     ]
@@ -45544,6 +45609,19 @@
      [
       "27.5.0",
       "27.6.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-28",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "27.6.0",
+      "27.6.2",
       1
      ]
     ]
@@ -52054,7 +52132,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261228_054912_AppCatalog.json",
+ "history_through": "20261228_221754_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -52063,9 +52141,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "973865d426dd42b14eadf5191a5029291d0fa5c9",
-   "hash": "ca680f190bd5c446d2679779b7bfea3c9d60327b",
-   "lastmod": "2026-12-26"
+   "exact": "ab7256da467dc2d556fb05eb24746049f7b7c5c0",
+   "hash": "a9d4ed2f57bc90da6d09086a2510d72d04879399",
+   "lastmod": "2026-12-28"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "951916d507a36d10e273824d7803a1dd0ac6713d",
@@ -52723,9 +52801,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/cake-com-inc-clockify.html": {
-   "exact": "fbff0daf7beffd1b360f868febf9857554986b5f",
-   "hash": "fbff0daf7beffd1b360f868febf9857554986b5f",
-   "lastmod": "2026-12-23"
+   "exact": "33af1bdb1266cb2597918165dd97a3c95a8d47e2",
+   "hash": "33af1bdb1266cb2597918165dd97a3c95a8d47e2",
+   "lastmod": "2026-12-28"
   },
   "https://eam.drung.dev/apps/calibrite-profiler.html": {
    "exact": "c1e53eb2a41f7180328f2e63304b51b40545de5d",
@@ -52943,9 +53021,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/coolutils-mail-viewer.html": {
-   "exact": "8bbbf7e038a02d1fac308e276007e8e1cf0f3e09",
-   "hash": "8bbbf7e038a02d1fac308e276007e8e1cf0f3e09",
-   "lastmod": "2026-12-22"
+   "exact": "283825346c9fc7908a45af4306ded1093ce074cf",
+   "hash": "283825346c9fc7908a45af4306ded1093ce074cf",
+   "lastmod": "2026-12-28"
   },
   "https://eam.drung.dev/apps/counterpath-corporation-bria-enterprise.html": {
    "exact": "4c5da268658c3994ccfc9fbb03b3ea8ab6b710ee",
@@ -54933,8 +55011,8 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "3855262f4133dcfca0567041c6a07bd98072b8c2",
-   "hash": "3855262f4133dcfca0567041c6a07bd98072b8c2",
+   "exact": "d6ab09edef97b8588a516886a3d5b824799384f2",
+   "hash": "d6ab09edef97b8588a516886a3d5b824799384f2",
    "lastmod": "2026-12-28"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
@@ -55013,9 +55091,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/netbird-gmbh-netbird.html": {
-   "exact": "9d26a04b5e5c1813b00de74a5d6988234f174e9f",
-   "hash": "9d26a04b5e5c1813b00de74a5d6988234f174e9f",
-   "lastmod": "2026-12-18"
+   "exact": "bea15993281f6be6d4003f3cdae974dcebb5fc16",
+   "hash": "bea15993281f6be6d4003f3cdae974dcebb5fc16",
+   "lastmod": "2026-12-28"
   },
   "https://eam.drung.dev/apps/netsetman-gmbh-netsetman.html": {
    "exact": "538df62432c27b399b1c3f3f979b325f0d60c481",
@@ -55028,9 +55106,9 @@
    "lastmod": "2026-12-21"
   },
   "https://eam.drung.dev/apps/new-relic-inc-new-relic-infrastructure-agent.html": {
-   "exact": "271d23177ebcecb0d31ae612cfa5ac1bb9415b8b",
-   "hash": "271d23177ebcecb0d31ae612cfa5ac1bb9415b8b",
-   "lastmod": "2026-12-16"
+   "exact": "466434d1160570f69b1d0d128b940554c33330a3",
+   "hash": "466434d1160570f69b1d0d128b940554c33330a3",
+   "lastmod": "2026-12-28"
   },
   "https://eam.drung.dev/apps/nextcloud.html": {
    "exact": "f9979daaef89f5e4cc42cec646ce9484f50f884d",
@@ -55318,9 +55396,9 @@
    "lastmod": "2026-12-17"
   },
   "https://eam.drung.dev/apps/password-safe-3.html": {
-   "exact": "11e25e80bcf45f6b14b3de56ec1b5499bcccf46e",
-   "hash": "11e25e80bcf45f6b14b3de56ec1b5499bcccf46e",
-   "lastmod": "2026-11-05"
+   "exact": "fda012cde3886f94f9fa367c08ec02b05c09a663",
+   "hash": "fda012cde3886f94f9fa367c08ec02b05c09a663",
+   "lastmod": "2026-12-28"
   },
   "https://eam.drung.dev/apps/pausit-ab-pausit-launcher.html": {
    "exact": "f2d13bffa4b7010a1943afd1c5a7e1d2279771b0",
@@ -55513,7 +55591,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "86258483f0e6bded8e2f27429b8ae2cbb4cafd97",
+   "exact": "59fd401199a49d95725e19d265a0fe480d335f38",
    "hash": "89b29c6227f13fba725bb72e8d58b41f77806ae5",
    "lastmod": "2026-12-25"
   },
@@ -56033,9 +56111,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/tableplus-inc-tableplus.html": {
-   "exact": "cecd6f27a9a197dd286696fb2ab480995a15513f",
-   "hash": "cecd6f27a9a197dd286696fb2ab480995a15513f",
-   "lastmod": "2026-12-24"
+   "exact": "4e7a1f76cd2762a06ac05b813e8d2e34a01d665e",
+   "hash": "4e7a1f76cd2762a06ac05b813e8d2e34a01d665e",
+   "lastmod": "2026-12-28"
   },
   "https://eam.drung.dev/apps/tabular-editor-aps-tabular-editor-2.html": {
    "exact": "d96bd560378cec0c8dfa40e1d01e12dd2dd501ec",
