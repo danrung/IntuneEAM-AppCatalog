@@ -1,22 +1,22 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261227_175849_AppCatalog.json` (exported 2026-12-27 17:58:49)  
-> **vs:** `20261127_075459_AppCatalog.json` (exported 2026-11-27 07:54:59)  
+> **Comparing:** `20261228_054912_AppCatalog.json` (exported 2026-12-28 05:49:12)  
+> **vs:** `20261127_210124_AppCatalog.json` (exported 2026-11-27 21:01:24)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-27 17:59 UTC
+> **Generated:** 2026-12-28 05:50 UTC
 
 ## Summary
 
 | Change | Count |
 |--------|------:|
-| ✅ Added | 17 |
+| ✅ Added | 16 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 400 |
+| 🔄 Updated | 399 |
 | 🧩 Repackaged | 6 |
 
 > 138 further packages got a new package id with no change to the catalog entry or the deployment details.
 
-## ✅ Added (17 packages)
+## ✅ Added (16 packages)
 
 | Publisher | App | Branch | Version | Architecture |
 |-----------|-----|--------|---------|:------------:|
@@ -27,7 +27,6 @@
 | Egnyte, Inc. | Egnyte Connect Desktop App | Egnyte Connect Desktop App (x64) | `4.10.0.217` | x64 |
 | Logitech | Logitech Logi Options+ | Logitech Logi Options+ (Offline Installer) | `3.0.1033036` | x64 |
 | QNAP | QNAP Qsync | QNAP Qsync (x64) | `6.2.01203` | x64 |
-| RStudio | Rstudio | RStudio 2026.11 | `2026.11.0.0` | x64 |
 | RStudio | Rstudio | RStudio 2026.12 | `2026.12.1.0` | x64 |
 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2025 | `2025.0.660` | x64 |
 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2027 | `2027.0.300` | x64 |
@@ -38,7 +37,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.367` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.586` | x64 |
 
-## 🔄 Updated (400 packages)
+## 🔄 Updated (399 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -78,7 +77,7 @@
 | Box | Box CLI | Box CLI (x64) | `4.10.1` | `4.11.1` | Version |
 | Box, Inc. | Box Drive | Box Drive (x64) (msi) | `2.55.145` | `2.56.275` | Version, Branch, Publisher, Auto-Update, Install command, Uninstall command, Detection rules, Description |
 | Brady Corporation | Brady Workstation | Brady Workstation | `4.30.0.9` | `4.31.1.7` | Version |
-| Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.99.57` | `1.101.68` | Version |
+| Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.100.59` | `1.101.68` | Version |
 | Brink Software B.V. | Ibis Calculeren voor Bouw | Ibis Calculeren voor Bouw | `4.3.246.0` | `4.4.363.0` | Version |
 | BrowserStack | BrowserStackLocal | BrowserStackLocal | `3.7.8` | `3.7.9` | Version |
 | Burnaware | BurnAware Free | BurnAware Free | `19.6` | `19.7` | Version |
@@ -143,7 +142,7 @@
 | Freedom Scientific | JAWS | JAWS 2026 (x64) | `2026.2603.86.400` | `2026.2609.91.400` | Version |
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (EXE) | `3.81.2` | `3.84.1` | Version |
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (MSI) | `3.81.2` | `3.84.1` | Version |
-| geek Software GmbH | PDF24 Creator | PDF24 Creator | `11.35.0` | `11.36.1` | Version |
+| geek Software GmbH | PDF24 Creator | PDF24 Creator | `11.36.0` | `11.36.1` | Version |
 | General Workings, Inc. | General Workings Streamlabs OBS | Streamlabs OBS | `1.22.5` | `1.22.6` | Version |
 | Genesys | Genesys Cloud | Genesys Cloud (x64) | `2.57.944` | `2.58.945` | Version |
 | GFI Software | Kerio Connect | Kerio Connect | `10.0.9.10320` | `10.1.0.11267` | Version |
@@ -155,10 +154,10 @@
 | Google LLC | Google Drive | Google Drive (x64) (exe) | `134.0.1.0` | `135.0.1.0` | Version, Branch, Publisher, Installer type, Uninstall command, Return codes, Description |
 | HandBrake Team | HandBrake | HandBrake (x64) | `1.11.2` | `1.12.0` | Version |
 | HARMAN International | Adobe AIR | Adobe AIR | `51.4.1.2` | `51.5.1.3` | Version |
-| HP Development Company, L.P. | HP Client Management Script Library | HP Client Management Script Library (x86) (exe) | `1.9.0` | `1.9.1` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Description |
+| HP Development Company, L.P. | HP Client Management Script Library | HP Client Management Script Library (x86) (exe) | `1.9.1` | `1.9.1` | Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Description |
 | Ideamerit s.r.o. | Luna Modeler | Luna Modeler | `15.0.0` | `16.0.0` | Version |
 | IDM Computer Solutions | UltraFTP | UltraFTP | `25.0.14` | `25.0.18` | Version |
-| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.25.0` | `2.12.2.0` | Version |
+| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.26.0` | `2.12.2.0` | Version |
 | Intermedia.net, Inc. | Intermedia Unite | Intermedia Unite (x64) | `2.34.121.0` | `2.35.27.0` | Version |
 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.937.0` | `5.4.940.0` | Version |
 | International GeoGebra Institute | GeoGebra 6 | GeoGebra 6 | `6.0.937.0` | `6.0.940.0` | Version |
@@ -232,7 +231,7 @@
 | Microsoft Corporation | Microsoft Visual Studio Code | Microsoft Visual Studio Code (x64) (exe) | `1.148.0` | `1.151.1` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
 | Microsoft Corporation | PowerShell | PowerShell 7.6 (x64) (msi) | `7.6.10` | `7.6.11.0` | Version, App Name, Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
 | Microsoft Corporation | Remote Help | Remote Help (x64) (exe) | `5.2.1210.0` | `5.2.1284.0` | Version |
-| Mirantis, Inc | Lens Desktop | Lens Desktop | `2026.11.91422` | `2026.12.180832` | Version |
+| Mirantis, Inc | Lens Desktop | Lens Desktop | `2026.11.261430` | `2026.12.180832` | Version |
 | MongoDB Inc. | MongoDB Compass | MongoDB Compass | `1.53.3` | `1.55.0` | Version |
 | MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.53.3` | `1.55.0` | Version |
 | MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.53.3` | `1.55.0` | Version |
@@ -419,7 +418,6 @@
 | TortoiseHg | TortoiseHg | TortoiseHg (x64) | `7.0.1` | `7.2.6` | Version |
 | Trimble Solutions Corporation | Trimble Connect | Trimble Connect | `1.33.1.841` | `1.34.1.871` | Version |
 | Turbo | Turbo Studio | Turbo Studio | `26.4.4.515` | `26.12.3.1446` | Version |
-| typora.io | Typora | Typora (x64) | `1.14.17` | `1.14.18` | Version |
 | Ultimaker | Ultimaker Cura | Cura (EXE) | `5.14.0` | `5.14.1` | Version |
 | Ultimaker | Ultimaker Cura | Cura (MSI) | `5.14.0` | `5.14.1` | Version |
 | VariCAD | VariCAD | VariCAD (English) | `2026.2.05` | `2027.1.04` | Version |
