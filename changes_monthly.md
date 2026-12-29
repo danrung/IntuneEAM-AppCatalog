@@ -1,9 +1,9 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261228_221754_AppCatalog.json` (exported 2026-12-28 22:17:54)  
+> **Comparing:** `20261229_064932_AppCatalog.json` (exported 2026-12-29 06:49:32)  
 > **vs:** `20261128_195257_AppCatalog.json` (exported 2026-11-28 19:52:57)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-28 22:19 UTC
+> **Generated:** 2026-12-29 06:50 UTC
 
 ## Summary
 
@@ -113,7 +113,7 @@
 | Dell, Inc. | Dell Command Update | Dell Command Update (x64) | `5.5.0` | `5.7.2` | Version, Install command |
 | Devolutions inc | Devolutions Launcher | Devolutions Launcher (MSI) | `2026.3.19.0` | `2027.1.7.0` | Version |
 | Devolutions inc | Devolutions Remote Desktop Manager | Remote Desktop Manager (x64) | `2026.3.19.0` | `2027.1.7.0` | Version |
-| DigiDNA SARL | iMazing | iMazing | `3.6.6.1` | `3.7.2.0` | Version |
+| DigiDNA SARL | iMazing | iMazing | `3.6.6.1` | `3.7.3.0` | Version |
 | DiRoots, LDA | DiRoots ProSheets | DiRoots ProSheets | `2.5.1` | `2.6.1` | Version |
 | dnGrep | dnGrep | dnGrep (x64) | `5.0.80.0` | `5.1.15.0` | Version |
 | Draftable | Draftable Desktop | Draftable Desktop (Per Machine) | `26.11.0` | `26.12.1` | Version |

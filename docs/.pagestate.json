@@ -14258,6 +14258,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-29",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "3.7.2.0",
+      "3.7.3.0",
+      1
+     ]
+    ]
    }
   ],
   "diroots-lda-diroots-prosheets": [
@@ -52132,7 +52145,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261228_221754_AppCatalog.json",
+ "history_through": "20261229_064932_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -52141,9 +52154,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "ab7256da467dc2d556fb05eb24746049f7b7c5c0",
-   "hash": "a9d4ed2f57bc90da6d09086a2510d72d04879399",
-   "lastmod": "2026-12-28"
+   "exact": "97bed112e748369569c7d79efeb443a89a5bdec8",
+   "hash": "544ec8d91f11494e5543e4d669260814150fa024",
+   "lastmod": "2026-12-29"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "951916d507a36d10e273824d7803a1dd0ac6713d",
@@ -53196,9 +53209,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/digidna-sarl-imazing.html": {
-   "exact": "fc43e6986f995d829d443352d62ef4ea56fd17ce",
-   "hash": "fc43e6986f995d829d443352d62ef4ea56fd17ce",
-   "lastmod": "2026-12-23"
+   "exact": "026d85c9e383c17f7d56ef8697dd4877e8eb8f00",
+   "hash": "026d85c9e383c17f7d56ef8697dd4877e8eb8f00",
+   "lastmod": "2026-12-29"
   },
   "https://eam.drung.dev/apps/diroots-lda-diroots-prosheets.html": {
    "exact": "14170e0c1bb22701cf6c54ce8104d5621cf4568c",
@@ -55011,9 +55024,9 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "d6ab09edef97b8588a516886a3d5b824799384f2",
-   "hash": "d6ab09edef97b8588a516886a3d5b824799384f2",
-   "lastmod": "2026-12-28"
+   "exact": "6ecc3dbabcdc76ed82d39af79eaf5e0eb251e0f9",
+   "hash": "6ecc3dbabcdc76ed82d39af79eaf5e0eb251e0f9",
+   "lastmod": "2026-12-29"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
    "exact": "4012f079a1656f2d1b6a390fe3c4b39de0248bbf",
@@ -55591,7 +55604,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "59fd401199a49d95725e19d265a0fe480d335f38",
+   "exact": "41ffbb54a32c5a7e7f126a4c99fcb304718ecf00",
    "hash": "89b29c6227f13fba725bb72e8d58b41f77806ae5",
    "lastmod": "2026-12-25"
   },
