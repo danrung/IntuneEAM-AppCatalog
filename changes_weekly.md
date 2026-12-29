@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261229_064932_AppCatalog.json` (exported 2026-12-29 06:49:32)  
-> **vs:** `20261222_062119_AppCatalog.json` (exported 2026-12-22 06:21:19)  
+> **Comparing:** `20261229_195135_AppCatalog.json` (exported 2026-12-29 19:51:35)  
+> **vs:** `20261222_190430_AppCatalog.json` (exported 2026-12-22 19:04:30)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-29 06:50 UTC
+> **Generated:** 2026-12-29 19:52 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 1 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 97 |
+| 🔄 Updated | 104 |
 | 🧩 Repackaged | 2 |
 
-> 102 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 96 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (1 packages)
 
@@ -22,7 +22,7 @@
 |-----------|-----|--------|---------|:------------:|
 | RStudio | Rstudio | RStudio 2026.12 | `2026.12.1.0` | x64 |
 
-## 🔄 Updated (97 packages)
+## 🔄 Updated (104 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -34,19 +34,21 @@
 | Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.101.67` | `1.101.68` | Version |
 | Cake.com Inc. | Clockify | Clockify | `2.4.5` | `2.4.7` | Version, Detection rules |
 | Certum | proCertum SmartSign SimplySign Desktop | proCertum SmartSign SimplySign Desktop (x64) | `9.4.5.95` | `9.4.7.95` | Version |
-| CoolUtils | Mail Viewer | Mail Viewer | `7.1.9842.25540` | `7.1.0.4` | Version |
+| CoolUtils | Mail Viewer | Mail Viewer | `7.1.0.2` | `7.1.0.4` | Version |
 | Dane Prairie Systems | Dane Prairie Systems Win2PDF | Win2PDF | `11.0.10.1` | `11.0.11.1` | Version |
 | DBeaver Corp | DBeaver Enterprise | DBeaver Enterprise (x64) | `26.3.0` | `26.3.0.1` | Version |
 | DBeaver Corp | DBeaver Lite | DBeaver Lite (x64) | `26.3.0` | `26.3.0.1` | Version |
 | DBeaver Corp | DBeaver Ultimate | DBeaver Ultimate (x64) | `26.3.0` | `26.3.0.1` | Version |
 | DigiDNA SARL | iMazing | iMazing | `3.7.1.0` | `3.7.3.0` | Version |
 | DiRoots, LDA | DiRoots ProSheets | DiRoots ProSheets | `2.6.0` | `2.6.1` | Version |
+| draw.io | draw.io Desktop | draw.io Desktop | `33.0.6` | `33.0.9` | Version |
 | Eclipse Foundation | Eclipse Temurin JDK with Hotspot 8 (LTS) | Eclipse Temurin JDK with Hotspot 8 (LTS) (x64) | `8.0.512.9` | `8.0.514.1` | Version |
 | Eclipse Foundation | Eclipse Temurin JRE with Hotspot 8 (LTS) | Eclipse Temurin JRE with Hotspot 8 (LTS) (x64) | `8.0.512.9` | `8.0.514.1` | Version |
 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 8 | `8.19.26` | `8.19.27` | Version |
 | Enpass Technologies Inc. | Enpass | Enpass (x64) | `6.12.8.2751` | `6.14.0.2871` | Version |
+| GSL Biotech LLC | SnapGene | SnapGene | `9.0.1` | `9.0.1` | App Name, Branch |
 | HandBrake Team | HandBrake | HandBrake (x64) | `1.11.2` | `1.12.0` | Version |
-| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.34.0` | `2.12.2.0` | Version |
+| Inknoe | ClassPoint | ClassPoint (x64) | `2.12.0.0` | `2.12.2.0` | Version |
 | JetBrains | IntelliJ IDEA Community | IntelliJ IDEA Community 2025.2 (x64) | `2025.2.6.5` | `2025.2.6.6` | Version |
 | JetBrains | TeamCity | TeamCity | `2026.3` | `2026.3.1` | Version |
 | Krisp | Krisp | Krisp 3.x | `3.20.9` | `3.21.4` | Version |
@@ -55,6 +57,7 @@
 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `160.0.4443.27` | `160.0.4443.35` | Version |
 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3290.0` | `0.103.3551.0` | Version |
 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3290.0` | `0.103.3551.0` | Version |
+| Microsoft | SharePoint Online Management Shell | SharePoint Online Management Shell | `16.0.27911.12000` | `16.0.28009.12000` | Version |
 | MongoDB Inc. | MongoDB Compass | MongoDB Compass | `1.54.1` | `1.55.0` | Version |
 | MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.54.1` | `1.55.0` | Version |
 | MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.54.1` | `1.55.0` | Version |
@@ -110,15 +113,19 @@
 | Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.6.20261215` | `35.0.7.20261222` | Version |
 | Obsidian | Obsidian | Obsidian (x64) (Device) | `1.15.0` | `1.16.2` | Version |
 | Obsidian | Obsidian | Obsidian (x86) (Device) | `1.15.0` | `1.16.2` | Version |
-| ocenaudio | ocenaudio | ocenaudio | `3.22.4` | `3.22.5` | Version |
+| ocenaudio | ocenaudio | ocenaudio | `3.22.4` | `3.22.6` | Version |
 | Password Safe | Password Safe 3 | Password Safe 3 (x64) | `3.73.0` | `3.74.0` | Version |
 | Privado Networks AG | PrivadoVPN | PrivadoVPN | `4.1.4.0` | `4.2.0.0` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Simplified) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Japanese) (x64) | `7.22` | `7.30` | Version |
+| Rarlab | Rarlab WinRAR | WinRAR (Polish) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Slovak) (x64) | `7.23` | `7.30` | Version |
 | TablePlus, Inc | TablePlus | TablePlus | `27.5.0` | `27.6.2` | Version |
+| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.85.3.0` | `15.85.6.0` | Version |
+| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.85.3.0` | `15.85.6.0` | Version |
+| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x86) (exe) | `15.85.3.0` | `15.85.6.0` | Version |
 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1547` | `9.2.1571` | Version |
-| Zoom Video Communications, Inc. | Zoom Workplace | Zoom Workplace (x64) (msi) | `7.2.51704` | `7.3.55563` | Version |
+| Zoom Video Communications, Inc. | Zoom Workplace | Zoom Workplace (x64) (msi) | `7.2.51704` | `7.3.55624` | Version |
 | Zotero | Zotero | Zotero (x64) | `10.0.11` | `11.0` | Version |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.7 (x64) | `4.7.0.409` | `4.7.0.412` | Version |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | `4.8.0.367` | Version |

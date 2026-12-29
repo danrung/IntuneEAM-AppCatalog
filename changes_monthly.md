@@ -1,9 +1,9 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261229_064932_AppCatalog.json` (exported 2026-12-29 06:49:32)  
-> **vs:** `20261128_195257_AppCatalog.json` (exported 2026-11-28 19:52:57)  
+> **Comparing:** `20261229_195135_AppCatalog.json` (exported 2026-12-29 19:51:35)  
+> **vs:** `20261129_065530_AppCatalog.json` (exported 2026-11-29 06:55:30)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-29 06:50 UTC
+> **Generated:** 2026-12-29 19:52 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 16 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 396 |
+| 🔄 Updated | 398 |
 | 🧩 Repackaged | 6 |
 
-> 141 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 140 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (16 packages)
 
@@ -37,7 +37,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.367` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.586` | x64 |
 
-## 🔄 Updated (396 packages)
+## 🔄 Updated (398 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -117,7 +117,7 @@
 | DiRoots, LDA | DiRoots ProSheets | DiRoots ProSheets | `2.5.1` | `2.6.1` | Version |
 | dnGrep | dnGrep | dnGrep (x64) | `5.0.80.0` | `5.1.15.0` | Version |
 | Draftable | Draftable Desktop | Draftable Desktop (Per Machine) | `26.11.0` | `26.12.1` | Version |
-| draw.io | draw.io Desktop | draw.io Desktop | `32.7.4` | `33.0.6` | Version |
+| draw.io | draw.io Desktop | draw.io Desktop | `32.7.4` | `33.0.9` | Version |
 | Dropbox | Dropbox | Dropbox (x64) (EXE) | `280.4.5053` | `283.4.6250` | Version |
 | Dropbox | Dropbox | Dropbox (x64) (MSI) | `280.4.5053` | `283.4.6250` | Version |
 | Druva Technologies Pte. Ltd | Druva inSync | Druva inSync | `8.1.9` | `8.2.1` | Version |
@@ -149,6 +149,7 @@
 | Google | Google Drive File Stream | Google Drive File Stream | `134.0.1.0` | `135.0.1.0` | Version |
 | Google LLC | Google Chrome | Google Chrome (x64) (msi) | `158.0.8127.89` | `159.0.8154.113` | Version |
 | Google LLC | Google Drive | Google Drive (x64) (exe) | `134.0.1.0` | `135.0.1.0` | Version, Branch, Publisher, Installer type, Uninstall command, Return codes, Description |
+| GSL Biotech LLC | SnapGene | SnapGene | `9.0.1` | `9.0.1` | App Name, Branch |
 | HandBrake Team | HandBrake | HandBrake (x64) | `1.11.2` | `1.12.0` | Version |
 | HARMAN International | Adobe AIR | Adobe AIR | `51.4.1.2` | `51.5.1.3` | Version |
 | HP Development Company, L.P. | HP Client Management Script Library | HP Client Management Script Library (x86) (exe) | `1.9.1` | `1.9.1` | Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Description |
@@ -218,7 +219,7 @@
 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (Current) | `17.14.37906.3` | `17.14.38010.16` | Version |
 | Microsoft | Microsoft Visual Studio 2026 Professional | Microsoft Visual Studio 2026 Professional (Current) | `18.12.12412.261` | `18.13.12514.329` | Version |
 | Microsoft | Microsoft Visual Studio Team Explorer 2022 | Microsoft Visual Studio Team Explorer 2022 | `17.14.37906.3` | `17.14.38010.16` | Version |
-| Microsoft | SharePoint Online Management Shell | SharePoint Online Management Shell | `16.0.27814.12015` | `16.0.27911.12000` | Version |
+| Microsoft | SharePoint Online Management Shell | SharePoint Online Management Shell | `16.0.27814.12015` | `16.0.28009.12000` | Version |
 | Microsoft Corporation | Microsoft .NET SDK 8.0 | Microsoft .NET SDK 8.0 (x64) (exe) | `8.4.2826.52802` | `8.4.2826.52802` | Branch, Publisher, Installer type, Detection rules, Description |
 | Microsoft Corporation | Microsoft .NET SDK 9.0 | Microsoft .NET SDK 9.0 (x64) (exe) | `9.0.321` | `9.0.321` | Branch, Publisher, Installer type, Detection rules, Description |
 | Microsoft Corporation | Microsoft Edge WebView2 Runtime | Microsoft Edge WebView2 Runtime (x64) (exe) | `152.0.4191.66` | `159.0.4402.72` | Version, Branch, Publisher, Auto-Update, Installer type, Uninstall command, Detection rules, Return codes, Description |
@@ -337,7 +338,7 @@
 | NV Access Limited | NV Access NVDA | NVDA | `2026.3.1` | `2026.3.2` | Version |
 | Obsidian | Obsidian | Obsidian (x64) (Device) | `1.15.0` | `1.16.2` | Version |
 | Obsidian | Obsidian | Obsidian (x86) (Device) | `1.15.0` | `1.16.2` | Version |
-| ocenaudio | ocenaudio | ocenaudio | `3.22.3` | `3.22.5` | Version |
+| ocenaudio | ocenaudio | ocenaudio | `3.22.3` | `3.22.6` | Version |
 | openaudible.org | OpenAudible | OpenAudible | `5.3` | `5.4` | Version |
 | OpenJS Foundation | Node.js 22 | Node.js 22 (x64) (msi) | `22.23.5` | `22.24.0` | Version, App Name, Branch, Publisher, Uninstall command, Detection rules, Description |
 | OpenShot Studios | OpenShot Video Editor | OpenShot Video Editor (x64) | `4.1.1` | `4.3.0` | Version |
@@ -367,6 +368,7 @@
 | Rarlab | Rarlab WinRAR | WinRAR (Hungarian) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Japanese) (x64) | `7.22` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Korean) (x64) | `7.23` | `7.30` | Version |
+| Rarlab | Rarlab WinRAR | WinRAR (Polish) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Portuguese Brazilian) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Portuguese) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Russian) (x64) | `7.23` | `7.30` | Version |
@@ -399,9 +401,9 @@
 | Tailscale Inc. | Tailscale | Tailscale (x64) | `1.104.7` | `1.106.6` | Version |
 | Talkdesk, Inc. | Talkdesk | Talkdesk | `3.3.0` | `3.3.1` | Version |
 | Tarma Software Research Ltd | Publish or Perish | Publish or Perish | `8.20.5889.9811` | `8.21.5928.9841` | Version |
-| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.83.7.0` | `15.85.3.0` | Version, Branch, Publisher, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
-| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.83.7.0` | `15.85.3.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
-| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x86) (exe) | `15.69.5.0` | `15.85.3.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
+| TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.83.7.0` | `15.85.6.0` | Version, Branch, Publisher, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
+| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.83.7.0` | `15.85.6.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
+| TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x86) (exe) | `15.69.5.0` | `15.85.6.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
 | TechSmith Corporation | Snagit 2024 | Snagit 2024 | `2024.3.7` | `2024.4.0` | Version |
 | TextExpander, Inc. | TextExpander | TextExpander (x64) | `8.6.0` | `8.7` | Version |
 | The AnyLogic Company | AnyLogic Professional | AnyLogic Professional | `8.9.10` | `8.9.11` | Version |
@@ -435,7 +437,7 @@
 | Zoom Video Communications, Inc. | Zoom Plugin for Microsoft Outlook | Zoom Plugin for Microsoft Outlook | `7.2.0` | `7.3.0` | Version |
 | Zoom Video Communications, Inc. | Zoom Rooms | Zoom Rooms (x64) | `7.2.5` | `7.2.7` | Version |
 | Zoom Video Communications, Inc. | Zoom VDI Universal Plugin | Zoom VDI Universal Plugin (x64) | `7.0.12.27080` | `7.2.10.27220` | Version |
-| Zoom Video Communications, Inc. | Zoom Workplace | Zoom Workplace (x64) (msi) | `7.2.51704` | `7.3.55563` | Version |
+| Zoom Video Communications, Inc. | Zoom Workplace | Zoom Workplace (x64) (msi) | `7.2.51704` | `7.3.55624` | Version |
 | Zotero | Zotero | Zotero (x64) | `10.0.8` | `11.0` | Version |
 
 ## 🧩 Repackaged (6 packages)
