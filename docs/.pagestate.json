@@ -2583,6 +2583,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-30",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "6.3.1",
+      "6.4.1",
+      1
+     ]
+    ]
    }
   ],
   "amazon-corretto-jdk-11": [
@@ -29129,6 +29142,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-30",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "159.0.4402.72",
+      "159.0.4402.78",
+      1
+     ]
+    ]
    }
   ],
   "microsoft-corporation-microsoft-net-sdk-8-0": [
@@ -29550,6 +29576,19 @@
      [
       "159.0.4402.55",
       "159.0.4402.72",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-30",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "159.0.4402.72",
+      "159.0.4402.78",
       1
      ]
     ]
@@ -39308,6 +39347,24 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-30",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "25.0.14.77098",
+      "25.0.15.77258",
+      1
+     ],
+     [
+      "26.0.7.77046",
+      "26.0.8.77257",
+      1
+     ]
+    ]
    }
   ],
   "passmark-software-performancetest": [
@@ -44201,6 +44258,19 @@
      [
       "10.0.3340.0",
       "10.0.3341.0",
+      1
+     ]
+    ]
+   },
+   {
+    "added": 0,
+    "date": "2026-12-30",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "10.0.3341.0",
+      "10.0.3342.0",
       1
      ]
     ]
@@ -52194,7 +52264,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261229_195135_AppCatalog.json",
+ "history_through": "20261230_055250_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -52203,9 +52273,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "47ad7d34745d08e73c748c05d62e672edcc8e57d",
-   "hash": "5969e860cf686c74053a22a4bb6d77cea4f61e38",
-   "lastmod": "2026-12-29"
+   "exact": "05f5cdc24396bbb9fb72a75129c8d4d8b3ee273a",
+   "hash": "94b5fadd1a628efd09a09d1969f12049078e303b",
+   "lastmod": "2026-12-30"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "951916d507a36d10e273824d7803a1dd0ac6713d",
@@ -52323,9 +52393,9 @@
    "lastmod": "2026-12-23"
   },
   "https://eam.drung.dev/apps/amazon-aws-vpn-client.html": {
-   "exact": "b7dd1b78f13164f9035d503e4b2374b6e87535da",
-   "hash": "b7dd1b78f13164f9035d503e4b2374b6e87535da",
-   "lastmod": "2026-11-26"
+   "exact": "eaa2284ae5867cd3a4e464a4e97063741b6d3aab",
+   "hash": "eaa2284ae5867cd3a4e464a4e97063741b6d3aab",
+   "lastmod": "2026-12-30"
   },
   "https://eam.drung.dev/apps/amazon-corretto-jdk-11.html": {
    "exact": "247a2a29450083436a7ebff5d1dc2dac2d4e8fba",
@@ -54648,9 +54718,9 @@
    "lastmod": "2026-12-18"
   },
   "https://eam.drung.dev/apps/microsoft-corporation-microsoft-edge-webview2-runtime.html": {
-   "exact": "396a811a288c2ceb505e4ae3be86e6eff09edf4e",
-   "hash": "396a811a288c2ceb505e4ae3be86e6eff09edf4e",
-   "lastmod": "2026-12-21"
+   "exact": "dea22a6859c54723c7511ffc6220a0cfc10be234",
+   "hash": "dea22a6859c54723c7511ffc6220a0cfc10be234",
+   "lastmod": "2026-12-30"
   },
   "https://eam.drung.dev/apps/microsoft-corporation-microsoft-net-sdk-8-0.html": {
    "exact": "02c83c8dc97041ad7597a4ae77255c3fffba7c42",
@@ -54713,9 +54783,9 @@
    "lastmod": "2026-12-18"
   },
   "https://eam.drung.dev/apps/microsoft-edge.html": {
-   "exact": "1637bbd4034e3df21530f8e96854f31870a130ef",
-   "hash": "1637bbd4034e3df21530f8e96854f31870a130ef",
-   "lastmod": "2026-12-22"
+   "exact": "a596d4041b3bd435d92632f46823baeeff3ff4a6",
+   "hash": "a596d4041b3bd435d92632f46823baeeff3ff4a6",
+   "lastmod": "2026-12-30"
   },
   "https://eam.drung.dev/apps/microsoft-enterprise-mode-site-list-manager.html": {
    "exact": "76af52b1af52bba68703123b325f69cbaa827854",
@@ -55073,9 +55143,9 @@
    "lastmod": "2026-12-09"
   },
   "https://eam.drung.dev/apps/mozilla-firefox.html": {
-   "exact": "e4489ece3349d5b52366f8fc765726dcb308127d",
-   "hash": "e4489ece3349d5b52366f8fc765726dcb308127d",
-   "lastmod": "2026-12-29"
+   "exact": "78361af3ddcd34271d9c88b99449466ed3c5dcbf",
+   "hash": "78361af3ddcd34271d9c88b99449466ed3c5dcbf",
+   "lastmod": "2026-12-30"
   },
   "https://eam.drung.dev/apps/mozilla-frontmotion-firefox-community-edition-esr.html": {
    "exact": "4012f079a1656f2d1b6a390fe3c4b39de0248bbf",
@@ -55423,9 +55493,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/papercut-software-pty-ltd-papercut-ng.html": {
-   "exact": "677efcd879c895f802f21c70184cd5dd57592de9",
-   "hash": "677efcd879c895f802f21c70184cd5dd57592de9",
-   "lastmod": "2026-12-08"
+   "exact": "aea2699b367d85c23806298f3286ebd4d05493e1",
+   "hash": "aea2699b367d85c23806298f3286ebd4d05493e1",
+   "lastmod": "2026-12-30"
   },
   "https://eam.drung.dev/apps/paperpile-llc-paperpile.html": {
    "exact": "f3a03de82bf00d125f849662b0d37e58fa58f7a2",
@@ -55653,7 +55723,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "e717d9a6ae441cb3d091d2c90783e76815f891a4",
+   "exact": "0cfcf0a16d529e9562bb21442f7c28eeeee19b63",
    "hash": "0f5836f8c9719ea7248092a23fff3f7287bf13fc",
    "lastmod": "2026-12-29"
   },
@@ -55978,9 +56048,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/smartsoft-ltd-smartftp-client.html": {
-   "exact": "34dcf11728cc402560619f0058c09e1c548af3cb",
-   "hash": "34dcf11728cc402560619f0058c09e1c548af3cb",
-   "lastmod": "2026-12-21"
+   "exact": "5cb4192d93d73341483eb4265c63d9cce6fc97a7",
+   "hash": "5cb4192d93d73341483eb4265c63d9cce6fc97a7",
+   "lastmod": "2026-12-30"
   },
   "https://eam.drung.dev/apps/smath-llc-smath-studio.html": {
    "exact": "e5ef1a587312791d5812ba25eb63419db635139a",
