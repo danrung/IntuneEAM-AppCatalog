@@ -1,7 +1,7 @@
 # App Catalog — Full Package List
 
-> **Source:** `20261230_055250_AppCatalog.json` (exported 2026-12-30 05:52:50)  
-> **Generated:** 2026-12-30 05:53 UTC  
+> **Source:** `20261230_233030_AppCatalog.json` (exported 2026-12-30 23:30:30)  
+> **Generated:** 2026-12-30 23:31 UTC  
 > **Total:** 1,618 packages · 936 unique products
 
 | # | Publisher | App Name | Branch | Version | Architecture | Auto-Update | Locales |
@@ -12,16 +12,16 @@
 | 4 | 2BrightSparks Ptd Ltd | CMake | CMake 3.29 (x64) | `3.29.9` | x64 | ❌ | en-US |
 | 5 | 2BrightSparks Ptd Ltd | CMake | CMake 4.3 (x64) | `4.3.7` | x64 | ❌ | en-US |
 | 6 | 2BrightSparks Ptd Ltd | CMake | CMake 4.2 (x64) | `4.2.9` | x64 | ❌ | en-US |
-| 7 | 2BrightSparks Ptd Ltd | CMake | CMake 4.5 (x64) | `4.5.1` | x64 | ❌ | en-US |
-| 8 | 2BrightSparks Ptd Ltd | CMake | CMake 3.26 (x64) | `3.26.6` | x64 | ❌ | en-US |
-| 9 | 2BrightSparks Ptd Ltd | CMake | CMake 3.21 (x64) | `3.21.7` | x64 | ❌ | en-US |
-| 10 | 2BrightSparks Ptd Ltd | CMake | CMake 4.4 (x64) | `4.4.6` | x64 | ❌ | en-US |
-| 11 | 2BrightSparks Ptd Ltd | CMake | CMake 3.20 (x64) | `3.20.6` | x64 | ❌ | en-US |
-| 12 | 2BrightSparks Ptd Ltd | CMake | CMake 4.1 (x64) | `4.1.6` | x64 | ❌ | en-US |
-| 13 | 2BrightSparks Ptd Ltd | CMake | CMake 3.28 (x64) | `3.28.6` | x64 | ❌ | en-US |
-| 14 | 2BrightSparks Ptd Ltd | CMake | CMake 3.24 (x64) | `3.24.4` | x64 | ❌ | en-US |
-| 15 | 2BrightSparks Ptd Ltd | CMake | CMake 3.30 (x64) | `3.30.9` | x64 | ❌ | en-US |
-| 16 | 2BrightSparks Ptd Ltd | CMake | CMake 3.25 (x64) | `3.25.3` | x64 | ❌ | en-US |
+| 7 | 2BrightSparks Ptd Ltd | CMake | CMake 3.26 (x64) | `3.26.6` | x64 | ❌ | en-US |
+| 8 | 2BrightSparks Ptd Ltd | CMake | CMake 3.21 (x64) | `3.21.7` | x64 | ❌ | en-US |
+| 9 | 2BrightSparks Ptd Ltd | CMake | CMake 4.4 (x64) | `4.4.6` | x64 | ❌ | en-US |
+| 10 | 2BrightSparks Ptd Ltd | CMake | CMake 3.20 (x64) | `3.20.6` | x64 | ❌ | en-US |
+| 11 | 2BrightSparks Ptd Ltd | CMake | CMake 4.1 (x64) | `4.1.6` | x64 | ❌ | en-US |
+| 12 | 2BrightSparks Ptd Ltd | CMake | CMake 3.28 (x64) | `3.28.6` | x64 | ❌ | en-US |
+| 13 | 2BrightSparks Ptd Ltd | CMake | CMake 3.24 (x64) | `3.24.4` | x64 | ❌ | en-US |
+| 14 | 2BrightSparks Ptd Ltd | CMake | CMake 3.30 (x64) | `3.30.9` | x64 | ❌ | en-US |
+| 15 | 2BrightSparks Ptd Ltd | CMake | CMake 3.25 (x64) | `3.25.3` | x64 | ❌ | en-US |
+| 16 | 2BrightSparks Ptd Ltd | CMake | CMake 4.5 (x64) | `4.5.2` | x64 | ❌ | en-US |
 | 17 | 2BrightSparks Ptd Ltd | CMake | CMake 3.23 (x64) | `3.23.5` | x64 | ❌ | en-US |
 | 18 | 2BrightSparks Ptd Ltd | CMake | CMake 3.27 (x64) | `3.27.9` | x64 | ❌ | en-US |
 | 19 | 2BrightSparks Ptd Ltd | SyncBackFree | SyncBackFree | `12.1.34.0` | x86,x64 | ✅ | en-US |
@@ -81,7 +81,7 @@
 | 73 | ArcticLine Software | ArcticLine Software Jet Screenshot | Jet Screenshot | `3.1` | x86,x64 | ❌ | en-US |
 | 74 | Arduino | Arduino IDE | Arduino IDE | `2.3.11` | x64 | ✅ | en-US |
 | 75 | Artem Izmaylov | AIMP | AIMP (x64) | `5.40.2653` | x64 | ❌ | en-US |
-| 76 | Articulate | Articulate 360 | Articulate 360 (EXE) | `1.132.39598.0` | x64 | ❌ | en-US |
+| 76 | Articulate | Articulate 360 | Articulate 360 (EXE) | `1.133.39790.0` | x64 | ❌ | en-US |
 | 77 | Articulate | Articulate Replay 360 | Articulate Replay (EXE) | `2.23.24149.0` | x86,x64 | ❌ | en-US |
 | 78 | Ascensio System SIA | AVS Image Converter | AVS Image Converter | `26.0.2.17` | x86,x64 | ✅ | en-US |
 | 79 | Ascensio System SIA | AVS Media Player | AVS Media Player | `6.0.2.21` | x86,x64 | ❌ | en-US |
@@ -261,11 +261,11 @@
 | 253 | CoolUtils | Mail Viewer | Mail Viewer | `7.1.0.4` | x86,x64 | ❌ | en-US |
 | 254 | CounterPath Corporation | Bria Enterprise | Bria Enterprise | `6.5.1.108821` | x86,x64 | ❌ | en-US |
 | 255 | CPUID, Inc | CPU-Z | CPU-Z (x64) | `3.02.1` | x64 | ❌ | en-US |
-| 256 | CPUID, Inc | HWMonitor | HWMonitor | `1.68` | x64 | ❌ | en-US |
-| 257 | Creative Force | Creative Force Kelvin | Kelvin (MSI) | `6.17.0` | x64 | ❌ | en-US |
-| 258 | Creative Force | Creative Force Kelvin | Kelvin (EXE) | `6.17.0` | x64 | ❌ | en-US |
-| 259 | Creative Force | Creative Force Triad | Triad (EXE) | `4.8.0` | x64 | ❌ | en-US |
-| 260 | Creative Force | Creative Force Triad | Triad (MSI) | `4.8.0` | x64 | ❌ | en-US |
+| 256 | CPUID, Inc | HWMonitor | HWMonitor | `1.69` | x64 | ❌ | en-US |
+| 257 | Creative Force | Creative Force Kelvin | Kelvin (MSI) | `6.18.0` | x64 | ❌ | en-US |
+| 258 | Creative Force | Creative Force Kelvin | Kelvin (EXE) | `6.18.0` | x64 | ❌ | en-US |
+| 259 | Creative Force | Creative Force Triad | Triad (MSI) | `4.9.0` | x64 | ❌ | en-US |
+| 260 | Creative Force | Creative Force Triad | Triad (EXE) | `4.9.0` | x64 | ❌ | en-US |
 | 261 | Crestron Electronics, Inc. | Crestron AirMedia app | AirMedia app | `5.11.1.164` | x86,x64 | ❌ | en-US |
 | 262 | Crestron Electronics, Inc. | Crestron AirMedia Peripheral Installer | AirMedia Peripheral Installer | `1.11.1.164` | x86,x64 | ❌ | en-US |
 | 263 | CrisisGo Inc. | CrisisGo App | CrisisGo App | `6.36.4.12561` | x86,x64 | ❌ | en-US |
@@ -355,7 +355,7 @@
 | 347 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 8 | `8.19.27` | x64 | ❌ | en-US |
 | 348 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 9 | `9.6.0` | x64 | ❌ | en-US |
 | 349 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 7 | `7.17.29` | x64 | ❌ | en-US |
-| 350 | Elgato | Elgato Stream Deck | Elgato Stream Deck | `8.0.0.24582` | x64 | ❌ | en-US |
+| 350 | Elgato | Elgato Stream Deck | Elgato Stream Deck | `8.0.1.24641` | x64 | ❌ | en-US |
 | 351 | Enpass Technologies Inc. | Enpass | Enpass (x64) | `6.14.0.2871` | x64 | ❌ | en-US |
 | 352 | Enpass Technologies Inc. | Enpass | Enpass | `6.11.21.2311` | x86,x64 | ❌ | en-US |
 | 353 | EnterpriseDB Corporation | EnterpriseDB Corporation PostgreSQL 12 | PostgreSQL 12 (x64) | `12.22.1` | x64 | ❌ | en-US |
@@ -475,7 +475,7 @@
 | 467 | Igor Pavlov | 7-Zip | 7-Zip (x64) (msi) | `26.06` | x64 | ❌ | en-US |
 | 468 | Informatiepunt Leefomgeving | Geomilieu | Geomilieu | `2024.0.0` | x64 | ❌ | nl-NL |
 | 469 | Iniciativas Informáticas y de Comunicación | Air Explorer | Air Explorer | `6.0.0.0` | x64 | ❌ | en-US |
-| 470 | Inknoe | ClassPoint | ClassPoint (x64) | `2.12.2.0` | x64 | ❌ | en-US |
+| 470 | Inknoe | ClassPoint | ClassPoint (x64) | `2.12.3.0` | x64 | ❌ | en-US |
 | 471 | Inkscape | Inkscape | Inkscape (x64) | `1.4` | x64 | ❌ | en-US |
 | 472 | Inmatrix | Zoom Player | Zoom Player | `22.5` | x86,x64 | ❌ | en-US |
 | 473 | Inmatrix | Zoom Player Max | Zoom Player Max | `22.5` | x86,x64 | ❌ | en-US |
@@ -483,7 +483,7 @@
 | 475 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.940.0` | x86,x64 | ❌ | en-US |
 | 476 | International GeoGebra Institute | GeoGebra 6 | GeoGebra 6 | `6.0.940.0` | x86,x64 | ❌ | en-US |
 | 477 | InterPromo GMBH | 4K Video Downloader | 4K Video Downloader (x64) | `4.33.5` | x64 | ❌ | en-US |
-| 478 | InterPromo GMBH | 4K Video Downloader+ | 4K Video Downloader+ (x64) | `26.4.2` | x64 | ❌ | en-US |
+| 478 | InterPromo GMBH | 4K Video Downloader+ | 4K Video Downloader+ (x64) | `26.4.3` | x64 | ❌ | en-US |
 | 479 | Intevation GmbH | Gpg4win | Gpg4win | `5.1.2.29656` | x64 | ❌ | en-US |
 | 480 | Investintech.com Inc. | Able2Extract Professional | Able2Extract Professional | `20.0.3.0` | x64 | ❌ | en-US |
 | 481 | Irfan Skiljan | IrfanView | IrfanView (x64) | `4.72` | x64 | ❌ | en-US |
@@ -551,7 +551,7 @@
 | 543 | Juraj Simlovic | TED Notepad | TED Notepad (Unicode) | `6.3.1` | x86,x64 | ✅ | en-US |
 | 544 | Kai Kramer | KeyStore Explorer | KeyStore Explorer | `5.7.1` | x64 | ❌ | en-US |
 | 545 | Kandra Labs, Inc. | Zulip | Zulip (x64) | `5.14.3` | x64 | ❌ | en-US |
-| 546 | Karakun | OpenWebStart | OpenWebStart (x64) | `1.14.1` | x64 | ❌ | en-US |
+| 546 | Karakun | OpenWebStart | OpenWebStart (x64) | `1.15.0` | x64 | ❌ | en-US |
 | 547 | KeePassXC Team | KeePassXC | KeePassXC (x64) (msi) | `2.8.0` | x64 | ❌ | en-US |
 | 548 | Keeper | Keeper | Keeper | `18.7.0.0` | x86,x64 | ✅ | en-US |
 | 549 | KeeWeb | KeeWeb | KeeWeb | `1.18.7` | x64 | ❌ | en-US |
@@ -569,9 +569,9 @@
 | 561 | KUBUS BV | BCF Manager for Tekla | BCF Manager for Tekla | `6.2.16` | x64 | ❌ | en-US |
 | 562 | Lansweeper | Lansweeper | Lansweeper | `13.1.1.3` | x86,x64 | ❌ | en-US |
 | 563 | Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool | `7.48.9` | x86,x64 | ❌ | en-US |
-| 564 | Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.11.11` | x64 | ❌ | en-US |
+| 564 | Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.13.8` | x64 | ❌ | en-US |
 | 565 | LastPass | LastPass | LastPass | `5.1.0.1209` | x64 | ❌ | en-US |
-| 566 | Laurent Cozic | Joplin | Joplin | `3.7.21` | x64 | ❌ | en-US |
+| 566 | Laurent Cozic | Joplin | Joplin | `3.7.27` | x64 | ❌ | en-US |
 | 567 | LEGO | LEGO Education SPIKE | LEGO Education SPIKE | `3.6.2` | x64 | ❌ | en-US |
 | 568 | Lenovo Software | Lenovo Accessories and Display Manager | Lenovo Accessories and Display Manager | `1.0.7.8` | x64 | ❌ | en-US |
 | 569 | Lenovo Software | Lenovo Quick Clean | Lenovo Quick Clean | `1.02.0051` | x64 | ❌ | en-US |
@@ -625,11 +625,11 @@
 | 617 | Mendeley Ltd | Mendeley Reference Manager | Mendeley Reference Manager | `2.154.0` | x64 | ❌ | en-US |
 | 618 | Mendix Technology B.V. | Mendix 9 | Mendix 9.12 | `9.12.14.5695` | x64 | ❌ | en-US |
 | 619 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.3 | `9.3.0.22930` | x64 | ❌ | en-US |
-| 620 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9 (LTS) | `9.24.46.136519` | x64 | ❌ | en-US |
-| 621 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.16 | `9.16.1.50105` | x64 | ❌ | en-US |
-| 622 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.14 | `9.14.2.48548` | x64 | ❌ | en-US |
-| 623 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.13 | `9.13.1.45479` | x64 | ❌ | en-US |
-| 624 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.18 | `9.18.7.5806` | x64 | ❌ | en-US |
+| 620 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.16 | `9.16.1.50105` | x64 | ❌ | en-US |
+| 621 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.14 | `9.14.2.48548` | x64 | ❌ | en-US |
+| 622 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.13 | `9.13.1.45479` | x64 | ❌ | en-US |
+| 623 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.18 | `9.18.7.5806` | x64 | ❌ | en-US |
+| 624 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9 (LTS) | `9.24.46.136519` | x64 | ❌ | en-US |
 | 625 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.11 | `9.11.1.40456` | x64 | ❌ | en-US |
 | 626 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.7 | `9.7.0.29648` | x64 | ❌ | en-US |
 | 627 | Mendix Technology B.V. | Mendix Studio Pro 9 | Mendix Studio Pro 9.20 | `9.20.0.58427` | x64 | ❌ | en-US |
@@ -730,8 +730,8 @@
 | 722 | Microsoft | Microsoft PowerShell Core | PowerShell Core 7.1 (x64) | `7.1.7` | x64 | ❌ | en-US |
 | 723 | Microsoft | Microsoft PowerShell Core | PowerShell Core 6.2 (x64) | `6.2.4` | x64 | ❌ | en-US |
 | 724 | Microsoft | Microsoft PowerShell Core | PowerShell Core 7.5 (x64) | `7.5.12` | x64 | ❌ | en-US |
-| 725 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.103.3551.0` | x64 | ✅ | en-US |
-| 726 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.103.3551.0` | x64 | ✅ | en-US |
+| 725 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.103.3622.0` | x64 | ✅ | en-US |
+| 726 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.103.3622.0` | x64 | ✅ | en-US |
 | 727 | Microsoft | Microsoft Remote Desktop WebRTC Redirector | Remote Desktop WebRTC Redirector | `1.56.2603.20001` | x64 | ❌ | en-US |
 | 728 | Microsoft | Microsoft Skype for Desktop | Skype for Desktop | `8.126.0.208` | x86,x64 | ❌ | en-US |
 | 729 | Microsoft | Microsoft Skype TX | Skype TX | `2.25.424.1` | x86,x64 | ❌ | en-US |
@@ -775,17 +775,17 @@
 | 767 | Microsoft | Microsoft Visual Studio 2010 Tools for Office Runtime | Visual Studio 2010 Tools for Office Runtime (x64) | `10.0.60917.00` | x64 | ❌ | en-US |
 | 768 | Microsoft | Microsoft Visual Studio 2022 Community | Microsoft Visual Studio 2022 Community | `17.14.38010.16` | x64 | ❌ | en-US |
 | 769 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.2) | `17.2.34408.132` | x64 | ❌ | en-US |
-| 770 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (Current) | `17.14.38010.16` | x64 | ❌ | en-US |
-| 771 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.10) | `17.10.36631.13` | x64 | ❌ | en-US |
+| 770 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.10) | `17.10.36631.13` | x64 | ❌ | en-US |
+| 771 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (Current) | `17.14.38010.16` | x64 | ❌ | en-US |
 | 772 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.12) | `17.12.37502.7` | x64 | ❌ | en-US |
 | 773 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.8) | `17.8.36227.8` | x64 | ❌ | en-US |
 | 774 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.0) | `17.0.33829.163` | x64 | ❌ | en-US |
 | 775 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.6) | `17.6.35707.66` | x64 | ❌ | en-US |
 | 776 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (LTSC 17.4) | `17.4.35026.314` | x64 | ❌ | en-US |
 | 777 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.8) | `17.8.36227.8` | x64 | ❌ | en-US |
-| 778 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (Current) | `17.14.38010.16` | x64 | ❌ | en-US |
-| 779 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.6) | `17.6.35707.66` | x64 | ❌ | en-US |
-| 780 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.4) | `17.4.35026.314` | x64 | ❌ | en-US |
+| 778 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.6) | `17.6.35707.66` | x64 | ❌ | en-US |
+| 779 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.4) | `17.4.35026.314` | x64 | ❌ | en-US |
+| 780 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (Current) | `17.14.38010.16` | x64 | ❌ | en-US |
 | 781 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.0) | `17.0.33829.163` | x64 | ❌ | en-US |
 | 782 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.10) | `17.10.36428.16` | x64 | ❌ | en-US |
 | 783 | Microsoft | Microsoft Visual Studio 2022 Professional | Microsoft Visual Studio 2022 Professional (LTSC 17.12) | `17.12.37502.7` | x64 | ❌ | en-US |
@@ -835,51 +835,51 @@
 | 827 | MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.55.0` | x64 | ❌ | en-US |
 | 828 | MOOS Project Viewer | MOOS Project Viewer | MOOS Project Viewer | `4.4.0` | x86,x64 | ❌ | en-US |
 | 829 | Mozilla | Mozilla Firefox | Firefox (Finnish) (x64) | `162.0.2` | x64 | ✅ | fi |
-| 830 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `162.0.2` | x64 | ✅ | ar |
-| 831 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `162.0.2` | x64 | ✅ | lt |
-| 832 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `162.0.2` | x64 | ✅ | pt-PT |
-| 833 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `162.0.2` | x64 | ✅ | vi |
+| 830 | Mozilla | Mozilla Firefox | Firefox (Portuguese) (x64) | `162.0.2` | x64 | ✅ | pt-PT |
+| 831 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `162.0.2` | x64 | ✅ | tr |
+| 832 | Mozilla | Mozilla Firefox | Firefox (Arabic) (x64) | `162.0.2` | x64 | ✅ | ar |
+| 833 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `162.0.2` | x64 | ✅ | en-CA |
 | 834 | Mozilla | Mozilla Firefox | Firefox (Indonesian) (x64) | `162.0.2` | x64 | ✅ | id |
-| 835 | Mozilla | Mozilla Firefox | Firefox (English Canadian) (x64) | `162.0.2` | x64 | ✅ | en-CA |
-| 836 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `162.0.2` | x64 | ✅ | pl |
-| 837 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `162.0.2` | x64 | ✅ | ko |
-| 838 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `162.0.2` | x64 | ✅ | ja |
-| 839 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `162.0.2` | x64 | ✅ | nb-NO |
-| 840 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `162.0.2` | x64 | ✅ | zh-TW |
-| 841 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `162.0.2` | x64 | ✅ | hu |
-| 842 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `162.0.2` | x64 | ✅ | hr |
-| 843 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `162.0.2` | x64 | ✅ | th |
-| 844 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `162.0.2` | x64 | ✅ | ms |
-| 845 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `162.0.2` | x64 | ✅ | cs |
+| 835 | Mozilla | Mozilla Firefox | Firefox (Hungarian) (x64) | `162.0.2` | x64 | ✅ | hu |
+| 836 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `162.0.2` | x64 | ✅ | hi-IN |
+| 837 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `162.0.2` | x64 | ✅ | de |
+| 838 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `162.0.2` | x64 | ✅ | uk |
+| 839 | Mozilla | Mozilla Firefox | Firefox (Korean) (x64) | `162.0.2` | x64 | ✅ | ko |
+| 840 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `162.0.2` | x64 | ✅ | sk |
+| 841 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `162.0.2` | x64 | ✅ | nl |
+| 842 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `162.0.2` | x64 | ✅ | sl |
+| 843 | Mozilla | Mozilla Firefox | Firefox (Norwegian Bokmål) (x64) | `162.0.2` | x64 | ✅ | nb-NO |
+| 844 | Mozilla | Mozilla Firefox | Firefox (Thai) (x64) | `162.0.2` | x64 | ✅ | th |
+| 845 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `162.0.2` | x64 | ✅ | kk |
 | 846 | Mozilla | Mozilla Firefox | Firefox (Hebrew) (x64) | `162.0.2` | x64 | ✅ | he |
-| 847 | Mozilla | Mozilla Firefox | Firefox (German) (x64) | `162.0.2` | x64 | ✅ | de |
-| 848 | Mozilla | Mozilla Firefox | Firefox (Ukrainian) (x64) | `162.0.2` | x64 | ✅ | uk |
-| 849 | Mozilla | Mozilla Firefox | Firefox (Slovak) (x64) | `162.0.2` | x64 | ✅ | sk |
-| 850 | Mozilla | Mozilla Firefox | Firefox (Dutch) (x64) | `162.0.2` | x64 | ✅ | nl |
-| 851 | Mozilla | Mozilla Firefox | Firefox (Slovenian) (x64) | `162.0.2` | x64 | ✅ | sl |
-| 852 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `162.0.2` | x64 | ✅ | pt-BR |
-| 853 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `162.0.2` | x64 | ✅ | gl |
-| 854 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `162.0.2` | x64 | ✅ | bg |
-| 855 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `162.0.2` | x64 | ✅ | eu |
-| 856 | Mozilla | Mozilla Firefox | Firefox (French) (x64) | `162.0.2` | x64 | ✅ | fr |
-| 857 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `162.0.2` | x64 | ✅ | ru |
-| 858 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `162.0.2` | x64 | ✅ | nn-NO |
-| 859 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `162.0.2` | x64 | ✅ | es-MX |
-| 860 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `162.0.2` | x64 | ✅ | af |
-| 861 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `162.0.2` | x64 | ✅ | el |
-| 862 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `162.0.2` | x64 | ✅ | es-ES |
-| 863 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `162.0.2` | x64 | ✅ | sr |
-| 864 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `162.0.2` | x64 | ✅ | zh-CN |
+| 847 | Mozilla | Mozilla Firefox | Firefox (French) (x64) | `162.0.2` | x64 | ✅ | fr |
+| 848 | Mozilla | Mozilla Firefox | Firefox (Russian) (x64) | `162.0.2` | x64 | ✅ | ru |
+| 849 | Mozilla | Mozilla Firefox | Firefox (Portuguese Brazilian) (x64) | `162.0.2` | x64 | ✅ | pt-BR |
+| 850 | Mozilla | Mozilla Firefox | Firefox (Japanese) (x64) | `162.0.2` | x64 | ✅ | ja |
+| 851 | Mozilla | Mozilla Firefox | Firefox (Spanish) (x64) | `162.0.2` | x64 | ✅ | es-ES |
+| 852 | Mozilla | Mozilla Firefox | Firefox (Serbian) (x64) | `162.0.2` | x64 | ✅ | sr |
+| 853 | Mozilla | Mozilla Firefox | Firefox (Norwegian Nynorsk) (x64) | `162.0.2` | x64 | ✅ | nn-NO |
+| 854 | Mozilla | Mozilla Firefox | Firefox (Chinese Simplified) (x64) | `162.0.2` | x64 | ✅ | zh-CN |
+| 855 | Mozilla | Mozilla Firefox | Firefox (Czech) (x64) | `162.0.2` | x64 | ✅ | cs |
+| 856 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `162.0.2` | x64 | ✅ | lv |
+| 857 | Mozilla | Mozilla Firefox | Firefox (Croatian) (x64) | `162.0.2` | x64 | ✅ | hr |
+| 858 | Mozilla | Mozilla Firefox | Firefox (Galician) (x64) | `162.0.2` | x64 | ✅ | gl |
+| 859 | Mozilla | Mozilla Firefox | Firefox (African) (x64) | `162.0.2` | x64 | ✅ | af |
+| 860 | Mozilla | Mozilla Firefox | Firefox (Malay) (x64) | `162.0.2` | x64 | ✅ | ms |
+| 861 | Mozilla | Mozilla Firefox | Firefox (Vietnamese) (x64) | `162.0.2` | x64 | ✅ | vi |
+| 862 | Mozilla | Mozilla Firefox | Firefox (Chinese Traditional) (x64) | `162.0.2` | x64 | ✅ | zh-TW |
+| 863 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `162.0.2` | x64 | ✅ | it |
+| 864 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `162.0.2` | x64 | ✅ | en-GB |
 | 865 | Mozilla | Mozilla Firefox | Firefox (Danish) (x64) | `162.0.2` | x64 | ✅ | da |
-| 866 | Mozilla | Mozilla Firefox | Firefox (Turkish) (x64) | `162.0.2` | x64 | ✅ | tr |
-| 867 | Mozilla | Mozilla Firefox | Firefox (Latvian) (x64) | `162.0.2` | x64 | ✅ | lv |
-| 868 | Mozilla | Mozilla Firefox | Firefox (Kazakh) (x64) | `162.0.2` | x64 | ✅ | kk |
-| 869 | Mozilla | Mozilla Firefox | Firefox (Italian) (x64) | `162.0.2` | x64 | ✅ | it |
-| 870 | Mozilla | Mozilla Firefox | Firefox (Hindi) (x64) | `162.0.2` | x64 | ✅ | hi-IN |
-| 871 | Mozilla | Mozilla Firefox | Firefox (English UK) (x64) | `162.0.2` | x64 | ✅ | en-GB |
-| 872 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `162.0.2` | x64 | ✅ | et |
-| 873 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `162.0.2` | x64 | ✅ | sv-SE |
-| 874 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `162.0.2` | x64 | ✅ | ro |
+| 866 | Mozilla | Mozilla Firefox | Firefox (Polish) (x64) | `162.0.2` | x64 | ✅ | pl |
+| 867 | Mozilla | Mozilla Firefox | Firefox (Basque) (x64) | `162.0.2` | x64 | ✅ | eu |
+| 868 | Mozilla | Mozilla Firefox | Firefox (Estonian) (x64) | `162.0.2` | x64 | ✅ | et |
+| 869 | Mozilla | Mozilla Firefox | Firefox (Lithuanian) (x64) | `162.0.2` | x64 | ✅ | lt |
+| 870 | Mozilla | Mozilla Firefox | Firefox (Greek) (x64) | `162.0.2` | x64 | ✅ | el |
+| 871 | Mozilla | Mozilla Firefox | Firefox (Spanish Mexico) (x64) | `162.0.2` | x64 | ✅ | es-MX |
+| 872 | Mozilla | Mozilla Firefox | Firefox (Swedish) (x64) | `162.0.2` | x64 | ✅ | sv-SE |
+| 873 | Mozilla | Mozilla Firefox | Firefox (Romanian) (x64) | `162.0.2` | x64 | ✅ | ro |
+| 874 | Mozilla | Mozilla Firefox | Firefox (Bulgarian) (x64) | `162.0.2` | x64 | ✅ | bg |
 | 875 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Portuguese Brazilian) (x64) | `102.15.1` | x64 | ✅ | pt-BR |
 | 876 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Greek) (x64) | `102.15.1` | x64 | ✅ | el |
 | 877 | Mozilla | Mozilla Firefox ESR 102 | Firefox ESR 102 (Lithuanian) (x64) | `102.15.1` | x64 | ✅ | lt |
@@ -1101,7 +1101,7 @@
 | 1093 | Neevia Technology | docuPrinter LT | docuPrinter LT | `7.4` | x86,x64 | ❌ | en-US |
 | 1094 | Neevia Technology | docuPrinter PRO | docuPrinter PRO | `7.4` | x86,x64 | ❌ | en-US |
 | 1095 | Neevia Technology | docuPrinter TSE | docuPrinter TSE | `6.0` | x86,x64 | ❌ | en-US |
-| 1096 | NetBird GmbH | NetBird | NetBird | `0.86.0` | x64 | ✅ | en-US |
+| 1096 | NetBird GmbH | NetBird | NetBird | `0.86.1` | x64 | ✅ | en-US |
 | 1097 | NetSetMan GmbH | NetSetMan | NetSetMan | `5.4.0` | x86,x64 | ❌ | en-US |
 | 1098 | NETworkManager | NETworkManager | NETworkManager (x64) | `2026.12.18.0` | x64 | ❌ | en-US |
 | 1099 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.3.1` | x64 | ❌ | en-US |
@@ -1109,7 +1109,7 @@
 | 1101 | Nextiva | NextivaONE | NextivaONE | `1.20.1.0` | x64 | ❌ | en-US |
 | 1102 | NGWIN | PicPick | PicPick | `7.8.0` | x86,x64 | ❌ | en-US |
 | 1103 | NICE Software | Amazon DCV Client | Amazon DCV Client | `26.0.15730.0` | x86,x64 | ❌ | en-US |
-| 1104 | Nicke Manarin | ScreenToGif | ScreenToGif (x64) | `2.43.2` | x64 | ✅ | en-US |
+| 1104 | Nicke Manarin | ScreenToGif | ScreenToGif (x64) | `2.43.4` | x64 | ✅ | en-US |
 | 1105 | Nitro | Nitro Pro 11 | Nitro Pro 11 (x64) | `11.0.8.470` | x64 | ❌ | en-US |
 | 1106 | Nitro | Nitro Pro 13 (Retail) | Nitro Pro 13 (Retail) (x64) | `13.70.8.82` | x64 | ❌ | en-US |
 | 1107 | Node.js Foundation | Node.js | Node.js 25 (x64) | `25.9.0` | x64 | ❌ | en-US |
@@ -1369,7 +1369,7 @@
 | 1361 | Softerra | Softerra LDAP Administrator | LDAP Administrator - English (x64) | `4.23.28922.0` | x64 | ❌ | en-US |
 | 1362 | Softerra | Softerra LDAP Browser | LDAP Browser - English (x64) | `4.5.19808.0` | x64 | ❌ | en-US |
 | 1363 | Softerra | Softerra LDAP Browser | LDAP Browser - German (x64) | `4.5.19808.0` | x64 | ❌ | de |
-| 1364 | SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.4` | x64 | ❌ | en-US |
+| 1364 | SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.5` | x64 | ❌ | en-US |
 | 1365 | Softland | Softland doPDF | doPDF | `11.9.534` | x64 | ❌ | en-US |
 | 1366 | SolarWinds | SolarWinds Orion SDK | SolarWinds Orion SDK (x64) | `3.4.0.50128` | x64 | ❌ | en-US |
 | 1367 | SonicWall | SonicWall Connect Tunnel | SonicWall Connect Tunnel (x64) | `12.5.0.1108` | x64 | ❌ | en-US |
@@ -1386,7 +1386,7 @@
 | 1378 | Steam | Steam | Steam | `2.10.91.91` | x86,x64 | ❌ | en-US |
 | 1379 | Stefan Freischlad | Filius | Filius | `2.15.0` | x86,x64 | ❌ | de |
 | 1380 | Stefans Tools | grepWin | grepWin (x64) | `2.1.12.1434` | x64 | ❌ | en-US |
-| 1381 | Stellarium Developers | Stellarium | Stellarium (x64) | `26.3` | x64 | ❌ | en-US |
+| 1381 | Stellarium Developers | Stellarium | Stellarium (x64) | `26.4` | x64 | ❌ | en-US |
 | 1382 | Stephen J. Ressler | Bridge Designer 2016 | Bridge Designer 2016 | `2016.2` | x86,x64 | ❌ | en-US |
 | 1383 | SuperOffice AS | SuperOffice WebTools | SuperOffice WebTools for SuperOffice 10.3.1 up to 11.x | `13.1.61.0` | x86,x64 | ❌ | en-US |
 | 1384 | SuperOffice AS | SuperOffice WebTools | SuperOffice WebTools for SuperOffice 11.11.0 or newer | `13.2.3.0` | x86,x64 | ❌ | en-US |
@@ -1538,8 +1538,8 @@
 | 1530 | Viewer Central | Project Viewer 365 | Project Viewer 365 | `26.61.1299` | x86,x64 | ❌ | en-US |
 | 1531 | Vijua | Kotobee Author | Kotobee Author (x64) | `1.9.9` | x64 | ❌ | en-US |
 | 1532 | Vijua | Kotobee Reader | Kotobee Reader | `1.9.9` | x86,x64 | ❌ | en-US |
-| 1533 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1541` | x64 | ❌ | en-US |
-| 1534 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1571` | x64 | ❌ | en-US |
+| 1533 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1584` | x64 | ❌ | en-US |
+| 1534 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1600` | x64 | ❌ | en-US |
 | 1535 | Visual Paradigm International Ltd | Visual Paradigm Project Viewer | Visual Paradigm Project Viewer | `18.1.0.0` | x64 | ❌ | en-US |
 | 1536 | VMware | VMware Horizon Client 2006 | VMware Horizon Client 2006 (x64) | `8.0.0.16531419` | x64 | ❌ | en-US |
 | 1537 | VMware | VMware Horizon Client 2012 | VMware Horizon Client 2012 (x64) | `8.1.0.17349995` | x64 | ❌ | en-US |

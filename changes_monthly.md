@@ -1,9 +1,9 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261230_055250_AppCatalog.json` (exported 2026-12-30 05:52:50)  
-> **vs:** `20261129_201943_AppCatalog.json` (exported 2026-11-29 20:19:43)  
+> **Comparing:** `20261230_233030_AppCatalog.json` (exported 2026-12-30 23:30:30)  
+> **vs:** `20261130_074310_AppCatalog.json` (exported 2026-11-30 07:43:10)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-30 05:53 UTC
+> **Generated:** 2026-12-30 23:31 UTC
 
 ## Summary
 
@@ -11,7 +11,7 @@
 |--------|------:|
 | ✅ Added | 16 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 400 |
+| 🔄 Updated | 405 |
 | 🧩 Repackaged | 6 |
 
 > 140 further packages got a new package id with no change to the catalog entry or the deployment details.
@@ -20,10 +20,10 @@
 
 | Publisher | App | Branch | Version | Architecture |
 |-----------|-----|--------|---------|:------------:|
-| 2BrightSparks Ptd Ltd | CMake | CMake 4.5 (x64) | `4.5.1` | x64 |
+| 2BrightSparks Ptd Ltd | CMake | CMake 4.5 (x64) | `4.5.2` | x64 |
 | Atlassian Inc | Atlassian Confluence | Atlassian Confluence 11.1 | `11.1.0` | x64 |
-| Creative Force | Creative Force Kelvin | Kelvin (EXE) | `6.17.0` | x64 |
-| Creative Force | Creative Force Triad | Triad (MSI) | `4.8.0` | x64 |
+| Creative Force | Creative Force Kelvin | Kelvin (EXE) | `6.18.0` | x64 |
+| Creative Force | Creative Force Triad | Triad (MSI) | `4.9.0` | x64 |
 | Egnyte, Inc. | Egnyte Connect Desktop App | Egnyte Connect Desktop App (x64) | `4.10.0.217` | x64 |
 | Logitech | Logitech Logi Options+ | Logitech Logi Options+ (Offline Installer) | `3.0.1033036` | x64 |
 | QNAP | QNAP Qsync | QNAP Qsync (x64) | `6.2.01203` | x64 |
@@ -37,7 +37,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.367` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.586` | x64 |
 
-## 🔄 Updated (400 packages)
+## 🔄 Updated (405 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -57,7 +57,7 @@
 | Amazon Web Services, Inc | Amazon Redshift ODBC driver | Amazon Redshift ODBC driver | `2.3.1.0` | `2.3.2.0` | Version |
 | Ansgar Becker | HeidiSQL | HeidiSQL | `12.22.0.7382` | `12.23.0.7453` | Version |
 | AnyDesk Software GmbH | AnyDesk | AnyDesk (EXE) | `9.7.10` | `9.8.5` | Version |
-| Articulate | Articulate 360 | Articulate 360 (EXE) | `1.130.39111.0` | `1.132.39598.0` | Version |
+| Articulate | Articulate 360 | Articulate 360 (EXE) | `1.130.39111.0` | `1.133.39790.0` | Version |
 | Atlassian Inc | Atlassian Companion | Atlassian Companion | `3.4.0` | `3.4.1` | Version |
 | Atlassian Inc | Atlassian Confluence | Atlassian Confluence 10.2 | `10.2.22` | `10.2.23` | Version |
 | Atlassian Inc | Atlassian Confluence | Atlassian Confluence 9.2 (LTS) | `9.2.30` | `9.2.31` | Version |
@@ -98,8 +98,9 @@
 | code4ward.net e.U. | Royal TS | Royal TS (x64) | `7.04.51113.0` | `26.0.1000.0` | Version, App Name, Branch, Detection rules, MSI upgrade code |
 | CoolUtils | Mail Viewer | Mail Viewer | `7.1.9825.30388` | `7.1.0.4` | Version |
 | CPUID, Inc | CPU-Z | CPU-Z (x64) | `3.02` | `3.02.1` | Version |
-| Creative Force | Creative Force Kelvin | Kelvin (MSI) | `6.9.0` | `6.17.0` | Version, Branch |
-| Creative Force | Creative Force Triad | Triad (EXE) | `4.6.0` | `4.8.0` | Version, Branch, Install command, Uninstall command |
+| CPUID, Inc | HWMonitor | HWMonitor | `1.68` | `1.69` | Version |
+| Creative Force | Creative Force Kelvin | Kelvin (MSI) | `6.9.0` | `6.18.0` | Version, Branch |
+| Creative Force | Creative Force Triad | Triad (EXE) | `4.6.0` | `4.9.0` | Version, Branch, Install command, Uninstall command |
 | CrisisGo Inc. | CrisisGo App | CrisisGo App | `6.36.2.12515` | `6.36.4.12561` | Version |
 | Dane Prairie Systems | Dane Prairie Systems Win2PDF | Win2PDF | `11.0.10.1` | `11.0.11.1` | Version |
 | Daniel Girardeau-Montaut | CloudCompare | CloudCompare (x64) | `2.13.2` | `2.14.0` | Version |
@@ -127,7 +128,7 @@
 | Eclipse Foundation | Eclipse Temurin JRE with Hotspot 8 (LTS) | Eclipse Temurin JRE with Hotspot 8 (LTS) (x64) | `8.0.512.9` | `8.0.514.1` | Version |
 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 8 | `8.19.26` | `8.19.27` | Version |
 | Elasticsearch B.V. | Beats Winlogbeat | Beats Winlogbeat 9 | `9.5.7` | `9.6.0` | Version |
-| Elgato | Elgato Stream Deck | Elgato Stream Deck | `7.6.1.23033` | `8.0.0.24582` | Version |
+| Elgato | Elgato Stream Deck | Elgato Stream Deck | `7.6.1.23033` | `8.0.1.24641` | Version |
 | Enpass Technologies Inc. | Enpass | Enpass (x64) | `6.12.8.2751` | `6.14.0.2871` | Version |
 | EnterpriseDB Corporation | pgAdmin 4 | pgAdmin 4 | `9.19` | `9.20` | Version |
 | Evernote | Evernote | Evernote | `11.44.6` | `11.46.6` | Version |
@@ -156,11 +157,11 @@
 | HP Development Company, L.P. | HP Client Management Script Library | HP Client Management Script Library (x86) (exe) | `1.9.1` | `1.9.1` | Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Description |
 | Ideamerit s.r.o. | Luna Modeler | Luna Modeler | `15.0.0` | `16.0.0` | Version |
 | IDM Computer Solutions | UltraFTP | UltraFTP | `25.0.14` | `25.0.18` | Version |
-| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.26.0` | `2.12.2.0` | Version |
+| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.26.0` | `2.12.3.0` | Version |
 | Intermedia.net, Inc. | Intermedia Unite | Intermedia Unite (x64) | `2.34.121.0` | `2.35.27.0` | Version |
 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.937.0` | `5.4.940.0` | Version |
 | International GeoGebra Institute | GeoGebra 6 | GeoGebra 6 | `6.0.937.0` | `6.0.940.0` | Version |
-| InterPromo GMBH | 4K Video Downloader+ | 4K Video Downloader+ (x64) | `26.4.1` | `26.4.2` | Version |
+| InterPromo GMBH | 4K Video Downloader+ | 4K Video Downloader+ (x64) | `26.4.1` | `26.4.3` | Version |
 | JetBrains | DataGrip | DataGrip 2026.1 (x64) | `2026.1.4.2` | `2026.1.4.3` | Version |
 | JetBrains | DataGrip | DataGrip 2026.2 (x64) | `2026.2.7.1` | `2026.2.9` | Version |
 | JetBrains | DataSpell | DataSpell 2026.1 (x64) | `2026.1.3.2` | `2026.1.3.3` | Version |
@@ -173,12 +174,14 @@
 | JetBrains | WebStorm | WebStorm 2026.1 (x64) | `2026.1.5.2` | `2026.1.5.3` | Version |
 | JetBrains | WebStorm | WebStorm 2026.2 (x64) | `2026.2.5.1` | `2026.2.7` | Version |
 | John MacFarlane | Pandoc | Pandoc | `3.14` | `3.15` | Version |
+| Karakun | OpenWebStart | OpenWebStart (x64) | `1.14.1` | `1.15.0` | Version |
 | KeePassXC Team | KeePassXC | KeePassXC (x64) (msi) | `2.8.0` | `2.8.0` | Branch, Publisher, Auto-Update, Uninstall command, Detection rules, Description |
 | Keeper | Keeper | Keeper | `18.6.6.0` | `18.7.0.0` | Version |
 | Kovid Goyal | Calibre | Calibre (x64) | `9.19.0` | `9.21.0` | Version |
 | Krisp | Krisp | Krisp 3.x | `3.20.5` | `3.21.4` | Version |
 | Lansweeper | Lansweeper | Lansweeper | `13.1.0.5` | `13.1.1.3` | Version |
-| Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.7.16` | `8.11.11` | Version |
+| Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.7.16` | `8.13.8` | Version |
+| Laurent Cozic | Joplin | Joplin | `3.7.21` | `3.7.27` | Version |
 | LEGO | LEGO Education SPIKE | LEGO Education SPIKE | `3.6.0` | `3.6.2` | Version |
 | Logitech | Logi Tune | Logi Tune | `3.15.80.0` | `3.16.46.0` | Version |
 | LogMeIn | LogMeIn Client | LogMeIn Client | `1.3.5714` | `1.3.5721` | Version |
@@ -212,8 +215,8 @@
 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Spanish) (x64) | `18.7.6` | `18.7.7` | Version |
 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Turkish) (x64) | `18.7.6` | `18.7.7` | Version |
 | Microsoft | Microsoft On-premises data gateway | On-premises data gateway | `3000.342.5` | `3000.346.5` | Version |
-| Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3101.0` | `0.103.3551.0` | Version |
-| Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3101.0` | `0.103.3551.0` | Version |
+| Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.102.3101.0` | `0.103.3622.0` | Version |
+| Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.102.3101.0` | `0.103.3622.0` | Version |
 | Microsoft | Microsoft SQL Server Management Studio 22 | SQL Server Management Studio 22 | `22.12.1` | `22.13.2` | Version |
 | Microsoft | Microsoft Visual Studio 2022 Community | Microsoft Visual Studio 2022 Community | `17.14.37906.3` | `17.14.38010.16` | Version |
 | Microsoft | Microsoft Visual Studio 2022 Enterprise | Microsoft Visual Studio 2022 Enterprise (Current) | `17.14.37906.3` | `17.14.38010.16` | Version |
@@ -327,12 +330,13 @@
 | Mozilla Foundation | Mozilla Firefox | Firefox (en-US) (x64) (exe) | `161.0` | `162.0.2` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
 | MuseScore | MuseScore Studio 4 | MuseScore Studio 4 | `4.7.7.261109195` | `4.7.8.261202124` | Version |
 | NEC Platforms, Ltd. | UNIVERGE BLUE CONNECT | UNIVERGE BLUE CONNECT | `2.32.143` | `2.34.121` | Version |
-| NetBird GmbH | NetBird | NetBird | `0.84.0` | `0.86.0` | Version |
+| NetBird GmbH | NetBird | NetBird | `0.84.0` | `0.86.1` | Version |
 | NETworkManager | NETworkManager | NETworkManager (x64) | `2026.11.15.0` | `2026.12.18.0` | Version, Branch |
 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.1.3` | `2.3.1` | Version |
 | Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.3.20261104` | `35.0.7.20261222` | Version |
 | NGWIN | PicPick | PicPick | `7.7.0` | `7.8.0` | Version |
 | NICE Software | Amazon DCV Client | Amazon DCV Client | `26.0.14158.0` | `26.0.15730.0` | Version |
+| Nicke Manarin | ScreenToGif | ScreenToGif (x64) | `2.43.2` | `2.43.4` | Version |
 | Node.js Foundation | Node.js | Node.js 26 LTS (x64) | `26.13.1` | `26.15.1` | Version |
 | NoMachine | NoMachine Enterprise Desktop | NoMachine Enterprise Desktop (x64) | `10.2.3` | `10.3.10` | Version |
 | NordVPN | NordLayer | NordLayer | `4.1.0.0` | `4.2.0.0` | Version |
@@ -395,10 +399,11 @@
 | Smart Projects | IsoBuster | IsoBuster (x64) | `5.8` | `5.9.1` | Version |
 | SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3336.0` | `10.0.3342.0` | Version |
 | SnelStart | SnelStart | SnelStart | `12.195.179` | `12.197.5` | Version |
-| SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.2` | `2.5.4` | Version |
+| SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.2` | `2.5.5` | Version |
 | Splashtop Inc. | Splashtop Business | Splashtop Business | `3.8.6.1` | `3.8.6.6` | Version |
 | SRWare | SRWare Iron | Iron (x64) | `154.0.8100.0` | `159.0.8350.0` | Version |
 | Stefan Freischlad | Filius | Filius | `2.14.0` | `2.15.0` | Version |
+| Stellarium Developers | Stellarium | Stellarium (x64) | `26.3` | `26.4` | Version |
 | TablePlus, Inc | TablePlus | TablePlus | `26.10.2` | `27.6.2` | Version |
 | Tailscale Inc. | Tailscale | Tailscale (x64) | `1.104.7` | `1.106.6` | Version |
 | Talkdesk, Inc. | Talkdesk | Talkdesk | `3.3.0` | `3.3.1` | Version |
@@ -428,8 +433,8 @@
 | VideoLAN | VLC media player | VLC media player (x64) (exe) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
 | VideoLAN | VLC media player | VLC media player (x64) (msi) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Uninstall command, Detection rules, Description |
 | Viewer Central | Project Viewer 365 | Project Viewer 365 | `26.12.1292` | `26.61.1299` | Version |
-| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1409` | `9.2.1541` | Version |
-| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1409` | `9.2.1571` | Version |
+| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1409` | `9.2.1584` | Version |
+| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1409` | `9.2.1600` | Version |
 | Waterfox | Waterfox | Waterfox (x64) | `6.7.9` | `6.7.10` | Version |
 | Wazuh Inc. | Wazuh Agent | Wazuh Agent | `4.14.11` | `5.0.0` | Version, Detection rules |
 | Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.7.0` | `26.8.0` | Version |
