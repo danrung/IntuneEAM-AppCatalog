@@ -1,7 +1,7 @@
 # App Catalog — Full Package List
 
-> **Source:** `20261231_055432_AppCatalog.json` (exported 2026-12-31 05:54:32)  
-> **Generated:** 2026-12-31 05:55 UTC  
+> **Source:** `20261231_194502_AppCatalog.json` (exported 2026-12-31 19:45:02)  
+> **Generated:** 2026-12-31 19:45 UTC  
 > **Total:** 1,618 packages · 936 unique products
 
 | # | Publisher | App Name | Branch | Version | Architecture | Auto-Update | Locales |
@@ -226,8 +226,8 @@
 | 218 | Cisco Systems, Inc. | Cisco JVDI Agent 12 | Cisco JVDI Agent 12 | `12.9.3.55062` | x86,x64 | ❌ | en-US |
 | 219 | Cisco Systems, Inc. | Cisco JVDI Agent 14 | Cisco JVDI Agent 14 | `14.3.1.58744` | x86,x64 | ❌ | en-US |
 | 220 | Cisco Systems, Inc. | Cisco JVDI Agent 15 | Cisco JVDI Agent 15 | `15.2.1.60904` | x86,x64 | ❌ | en-US |
-| 221 | Cisco Systems, Inc. | Cisco Webex Teams | Webex Teams (Non Localized) (x64) | `46.12.0.36362` | x64 | ✅ | en-US |
-| 222 | Cisco Systems, Inc. | Cisco Webex Teams | Webex Teams (Localized) (x64) | `46.12.0.36362` | x64 | ✅ | en-US |
+| 221 | Cisco Systems, Inc. | Cisco Webex Teams | Webex Teams (Localized) (x64) | `46.12.0.36362` | x64 | ✅ | en-US |
+| 222 | Cisco Systems, Inc. | Cisco Webex Teams | Webex Teams (Non Localized) (x64) | `46.12.0.36362` | x64 | ✅ | en-US |
 | 223 | Cisco Systems, Inc. | Duo Desktop | Duo Desktop | `7.24.0.0` | x86,x64 | ✅ | en-US |
 | 224 | Cisco Webex LLC | Cisco Webex Meetings | Webex Meetings (Localized) (x64) | `46.12.0.36362` | x64 | ✅ | en-US |
 | 225 | Cisco Webex LLC | Cisco Webex Meetings | Webex Meetings (Non Localized) (x64) | `46.12.0.36362` | x64 | ✅ | en-US |
@@ -679,7 +679,7 @@
 | 671 | Microsoft | Microsoft Deployment Toolkit (8456) | Deployment Toolkit (MDT) (8456) (x64) | `6.3.8456.1000` | x64 | ❌ | en-US |
 | 672 | Microsoft | Microsoft Edge | Microsoft Edge (x64) (msi) | `159.0.4402.78` | x64 | ✅ | en-US |
 | 673 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `160.0.4443.35` | x64 | ✅ | en-US |
-| 674 | Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `161.0.4465.0` | x64 | ✅ | en-US |
+| 674 | Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `161.0.4469.28` | x64 | ✅ | en-US |
 | 675 | Microsoft | Microsoft Enterprise Mode Site List Manager | Enterprise Mode Site List Manager | `12.0.0.0` | x86,x64 | ❌ | en-US |
 | 676 | Microsoft | Microsoft ODBC Driver 13 for SQL Server | Microsoft ODBC Driver 13 for SQL Server (x64) | `13.1.4414.46` | x64 | ❌ | en-US |
 | 677 | Microsoft | Microsoft ODBC Driver 17 for SQL Server | Microsoft ODBC Driver 17 for SQL Server (Portuguese Brazil) (x64) | `17.12.1.1` | x64 | ❌ | pt-BR |
@@ -1254,28 +1254,28 @@
 | 1246 | Rarlab | Rarlab WinRAR | WinRAR (Swedish) (x64) | `7.23` | x64 | ❌ | sv |
 | 1247 | Rarlab | Rarlab WinRAR | WinRAR (French) (x64) | `7.23` | x64 | ❌ | fr |
 | 1248 | Rarlab | Rarlab WinRAR | WinRAR (Bulgarian) (x64) | `7.23` | x64 | ❌ | bg |
-| 1249 | Rarlab | Rarlab WinRAR | WinRAR (Serbian Cyrillic) (x64) | `7.23` | x64 | ❌ | sr |
-| 1250 | Rarlab | Rarlab WinRAR | WinRAR (Hungarian) (x64) | `7.30` | x64 | ❌ | hu |
+| 1249 | Rarlab | Rarlab WinRAR | WinRAR (Slovak) (x64) | `7.30` | x64 | ❌ | sk |
+| 1250 | Rarlab | Rarlab WinRAR | WinRAR (Serbian Cyrillic) (x64) | `7.23` | x64 | ❌ | sr |
 | 1251 | Rarlab | Rarlab WinRAR | WinRAR (Vietnamese) (x64) | `7.30` | x64 | ❌ | vi |
 | 1252 | Rarlab | Rarlab WinRAR | WinRAR (Portuguese Brazilian) (x64) | `7.30` | x64 | ❌ | pt-BR |
 | 1253 | Rarlab | Rarlab WinRAR | WinRAR (Finnish) (x64) | `7.23` | x64 | ❌ | fi |
 | 1254 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Traditional) (x64) | `7.30` | x64 | ❌ | zh-TW |
 | 1255 | Rarlab | Rarlab WinRAR | WinRAR (Dutch) (x64) | `7.23` | x64 | ❌ | nl |
-| 1256 | Rarlab | Rarlab WinRAR | WinRAR (Slovenian) (x64) | `7.30` | x64 | ❌ | sl |
-| 1257 | Rarlab | Rarlab WinRAR | WinRAR (Japanese) (x64) | `7.30` | x64 | ❌ | ja |
-| 1258 | Rarlab | Rarlab WinRAR | WinRAR (Romanian) (x64) | `7.22` | x64 | ❌ | ro |
-| 1259 | Rarlab | Rarlab WinRAR | WinRAR (Hebrew) (x64) | `6.24` | x64 | ❌ | he |
-| 1260 | Rarlab | Rarlab WinRAR | WinRAR (Ukrainian) (x64) | `7.30` | x64 | ❌ | uk |
-| 1261 | Rarlab | Rarlab WinRAR | WinRAR (Arabic) (x64) | `7.23` | x64 | ❌ | ar |
-| 1262 | Rarlab | Rarlab WinRAR | WinRAR (Slovak) (x64) | `7.30` | x64 | ❌ | sk |
+| 1256 | Rarlab | Rarlab WinRAR | WinRAR (Polish) (x64) | `7.30` | x64 | ❌ | pl |
+| 1257 | Rarlab | Rarlab WinRAR | WinRAR (Slovenian) (x64) | `7.30` | x64 | ❌ | sl |
+| 1258 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Simplified) (x64) | `7.30` | x64 | ❌ | zh-CN |
+| 1259 | Rarlab | Rarlab WinRAR | WinRAR (Romanian) (x64) | `7.22` | x64 | ❌ | ro |
+| 1260 | Rarlab | Rarlab WinRAR | WinRAR (Hebrew) (x64) | `6.24` | x64 | ❌ | he |
+| 1261 | Rarlab | Rarlab WinRAR | WinRAR (Ukrainian) (x64) | `7.30` | x64 | ❌ | uk |
+| 1262 | Rarlab | Rarlab WinRAR | WinRAR (Arabic) (x64) | `7.23` | x64 | ❌ | ar |
 | 1263 | Rarlab | Rarlab WinRAR | WinRAR (Portuguese) (x64) | `7.30` | x64 | ❌ | pt |
-| 1264 | Rarlab | Rarlab WinRAR | WinRAR (Polish) (x64) | `7.30` | x64 | ❌ | pl |
-| 1265 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Simplified) (x64) | `7.30` | x64 | ❌ | zh-CN |
-| 1266 | Rarlab | Rarlab WinRAR | WinRAR (Norwegian) (x64) | `7.01` | x64 | ❌ | nb |
-| 1267 | Rarlab | Rarlab WinRAR | WinRAR (Spanish) (x64) | `7.30` | x64 | ❌ | es |
-| 1268 | Rarlab | Rarlab WinRAR | WinRAR (German) (x64) | `7.30` | x64 | ❌ | de |
-| 1269 | Rarlab | Rarlab WinRAR | WinRAR (Danish) (x64) | `7.30` | x64 | ❌ | da |
-| 1270 | Rarlab | Rarlab WinRAR | WinRAR (Thai) (x64) | `7.30` | x64 | ❌ | th |
+| 1264 | Rarlab | Rarlab WinRAR | WinRAR (Norwegian) (x64) | `7.01` | x64 | ❌ | nb |
+| 1265 | Rarlab | Rarlab WinRAR | WinRAR (German) (x64) | `7.30` | x64 | ❌ | de |
+| 1266 | Rarlab | Rarlab WinRAR | WinRAR (Hungarian) (x64) | `7.30` | x64 | ❌ | hu |
+| 1267 | Rarlab | Rarlab WinRAR | WinRAR (Japanese) (x64) | `7.30` | x64 | ❌ | ja |
+| 1268 | Rarlab | Rarlab WinRAR | WinRAR (Danish) (x64) | `7.30` | x64 | ❌ | da |
+| 1269 | Rarlab | Rarlab WinRAR | WinRAR (Thai) (x64) | `7.30` | x64 | ❌ | th |
+| 1270 | Rarlab | Rarlab WinRAR | WinRAR (Spanish) (x64) | `7.30` | x64 | ❌ | es |
 | 1271 | Rarlab | Rarlab WinRAR | WinRAR (Russian) (x64) | `7.30` | x64 | ❌ | ru |
 | 1272 | Rarlab | Rarlab WinRAR | WinRAR (Korean) (x64) | `7.30` | x64 | ❌ | ko |
 | 1273 | Raspberry Pi Ltd | Raspberry Pi Imager | Raspberry Pi Imager | `2.1` | x64 | ❌ | en-US |
@@ -1398,7 +1398,7 @@
 | 1390 | Synology | Synology Cloud Station Backup | Synology Cloud Station Backup | `4.3.3.4469` | x86,x64 | ❌ | en-US |
 | 1391 | Synology | Synology Cloud Station Drive | Synology Cloud Station Drive | `4.3.3.4469` | x86,x64 | ❌ | en-US |
 | 1392 | Synology | Synology Drive Client | Synology Drive Client | `3.5.0.16084` | x86,x64 | ❌ | en-US |
-| 1393 | Synology | Synology Drive Client | Synology Drive Client (x64) | `4.0.4.17894` | x64 | ❌ | en-US |
+| 1393 | Synology | Synology Drive Client | Synology Drive Client (x64) | `4.1.0.18350` | x64 | ❌ | en-US |
 | 1394 | Synology | Synology Evidence Integrity Authenticator | Synology Evidence Integrity Authenticator | `1.2.3.025` | x86,x64 | ❌ | en-US |
 | 1395 | Sysprogs | Sysprogs SmarTTY | SmarTTY | `3.0` | x86,x64 | ❌ | en-US |
 | 1396 | Tableau Software Inc | Tableau Desktop 2022 | Tableau Desktop 2022.3 | `2022.3.22` | x64 | ❌ | en-US |
@@ -1608,8 +1608,8 @@
 | 1600 | Zoom Video Communications, Inc. | Zoom VDI Universal Plugin | Zoom VDI Universal Plugin (x64) | `7.2.10.27220` | x64 | ❌ | en-US |
 | 1601 | Zoom Video Communications, Inc. | Zoom Workplace | Zoom Workplace (x64) (msi) | `7.3.55624` | x64 | ❌ | en-US |
 | 1602 | Zorus Inc. | Zorus Archon Agent | Zorus Archon Agent | `4.6.0.0` | x64 | ❌ | en-US |
-| 1603 | Zotero | Zotero | Zotero | `7.0.2` | x86,x64 | ❌ | en-US |
-| 1604 | Zotero | Zotero | Zotero (x64) | `11.0` | x64 | ❌ | en-US |
+| 1603 | Zotero | Zotero | Zotero (x64) | `11.0.1` | x64 | ❌ | en-US |
+| 1604 | Zotero | Zotero | Zotero | `7.0.2` | x86,x64 | ❌ | en-US |
 | 1605 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.5 (x64) | `4.5.0.508` | x64 | ❌ | en-US |
 | 1606 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.7 (x64) | `4.7.0.412` | x64 | ❌ | en-US |
 | 1607 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.6 (x64) | `4.6.0.486` | x64 | ❌ | en-US |

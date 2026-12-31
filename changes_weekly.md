@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261231_055432_AppCatalog.json` (exported 2026-12-31 05:54:32)  
-> **vs:** `20261224_054434_AppCatalog.json` (exported 2026-12-24 05:44:34)  
+> **Comparing:** `20261231_194502_AppCatalog.json` (exported 2026-12-31 19:45:02)  
+> **vs:** `20261224_183645_AppCatalog.json` (exported 2026-12-24 18:36:45)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-31 05:55 UTC
+> **Generated:** 2026-12-31 19:45 UTC
 
 ## Summary
 
@@ -11,19 +11,18 @@
 |--------|------:|
 | ✅ Added | 0 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 52 |
-| 🧩 Repackaged | 2 |
+| 🔄 Updated | 48 |
+| 🧩 Repackaged | 1 |
 
-> 162 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 172 further packages got a new package id with no change to the catalog entry or the deployment details.
 
-## 🔄 Updated (52 packages)
+## 🔄 Updated (48 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
 | 2BrightSparks Ptd Ltd | CMake | CMake 4.5 (x64) | `4.5.1` | `4.5.2` | Version |
 | Amazon | Amazon AWS VPN Client | AWS VPN Client | `6.3.1` | `6.4.1` | Version |
 | Articulate | Articulate 360 | Articulate 360 (EXE) | `1.132.39598.0` | `1.133.39790.0` | Version |
-| Brave Software Inc. | Brave Browser | Brave Browser (Device) (x64) | `1.101.67` | `1.101.68` | Version |
 | Cake.com Inc. | Clockify | Clockify | `2.4.6` | `2.4.7` | Version |
 | CoolUtils | Mail Viewer | Mail Viewer | `7.1.0.2` | `7.1.0.4` | Version |
 | CPUID, Inc | HWMonitor | HWMonitor | `1.68` | `1.69` | Version |
@@ -43,13 +42,11 @@
 | Lark Technologies Pte. Ltd. | Lark Deployment Tool | Lark Deployment Tool (x64) | `8.11.11` | `8.13.8` | Version |
 | Laurent Cozic | Joplin | Joplin | `3.7.21` | `3.7.27` | Version |
 | Microsoft | Microsoft Edge | Microsoft Edge (x64) (msi) | `159.0.4402.72` | `159.0.4402.78` | Version |
+| Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `161.0.4465.0` | `161.0.4469.28` | Version |
 | Microsoft | Microsoft PowerToys | PowerToys (User) (x64) | `0.103.3551.0` | `0.103.3622.0` | Version |
 | Microsoft | Microsoft PowerToys | PowerToys (x64) | `0.103.3551.0` | `0.103.3622.0` | Version |
 | Microsoft | SharePoint Online Management Shell | SharePoint Online Management Shell | `16.0.27911.12000` | `16.0.28009.12000` | Version |
 | Microsoft Corporation | Microsoft Edge WebView2 Runtime | Microsoft Edge WebView2 Runtime (x64) (exe) | `159.0.4402.72` | `159.0.4402.78` | Version |
-| MongoDB Inc. | MongoDB Compass | MongoDB Compass | `1.54.1` | `1.55.0` | Version |
-| MongoDB Inc. | MongoDB Compass Isolated Edition | MongoDB Compass Isolated Edition | `1.54.1` | `1.55.0` | Version |
-| MongoDB Inc. | MongoDB Compass Readonly Edition | MongoDB Compass Readonly Edition (x64) | `1.54.1` | `1.55.0` | Version |
 | NetBird GmbH | NetBird | NetBird | `0.85.2` | `0.86.1` | Version |
 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.3.0` | `2.3.1` | Version |
 | Nicke Manarin | ScreenToGif | ScreenToGif (x64) | `2.43.2` | `2.43.4` | Version |
@@ -62,6 +59,7 @@
 | SmartSoft Ltd | SmartFTP Client | SmartFTP Client (x64) | `10.0.3341.0` | `10.0.3342.0` | Version |
 | SoftFever | OrcaSlicer | OrcaSlicer (x64) | `2.5.4` | `2.5.5` | Version |
 | Stellarium Developers | Stellarium | Stellarium (x64) | `26.3` | `26.4` | Version |
+| Synology | Synology Drive Client | Synology Drive Client (x64) | `4.0.4.17894` | `4.1.0.18350` | Version |
 | TablePlus, Inc | TablePlus | TablePlus | `27.6.0` | `27.6.2` | Version |
 | TeamViewer Germany GmbH | TeamViewer | TeamViewer (x64) (exe) | `15.85.3.0` | `15.85.6.0` | Version |
 | TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.85.3.0` | `15.85.6.0` | Version |
@@ -69,16 +67,13 @@
 | Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1541` | `9.2.1584` | Version |
 | Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1571` | `9.2.1600` | Version |
 | Zoom Video Communications, Inc. | Zoom Workplace | Zoom Workplace (x64) (msi) | `7.3.55563` | `7.3.55624` | Version |
-| Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.7 (x64) | `4.7.0.409` | `4.7.0.412` | Version |
-| Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.353` | `4.8.0.367` | Version |
-| Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.540` | `4.9.0.586` | Version |
+| Zotero | Zotero | Zotero (x64) | `11.0` | `11.0.1` | Version |
 
-## 🧩 Repackaged (2 packages)
+## 🧩 Repackaged (1 package)
 
 Same branch and version, new package, and the deployment template Intune creates from it changed.
 
 | Publisher | App | Branch | Version | Changed |
 |-----------|-----|--------|:-------:|---------|
-| Visual Paradigm International Ltd | Visual Paradigm Project Viewer | Visual Paradigm Project Viewer | `18.1.0.0` | Install command, Installer file, Installer size |
 | Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.8.0` | Uninstall command, Detection rules, MSI product code, Installer size |
 

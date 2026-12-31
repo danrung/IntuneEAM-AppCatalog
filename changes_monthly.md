@@ -1,9 +1,9 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261231_055432_AppCatalog.json` (exported 2026-12-31 05:54:32)  
+> **Comparing:** `20261231_194502_AppCatalog.json` (exported 2026-12-31 19:45:02)  
 > **vs:** `20261201_014055_AppCatalog.json` (exported 2026-12-01 01:40:55)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-31 05:55 UTC
+> **Generated:** 2026-12-31 19:45 UTC
 
 ## Summary
 
@@ -11,10 +11,10 @@
 |--------|------:|
 | ✅ Added | 15 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 400 |
+| 🔄 Updated | 401 |
 | 🧩 Repackaged | 5 |
 
-> 133 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 134 further packages got a new package id with no change to the catalog entry or the deployment details.
 
 ## ✅ Added (15 packages)
 
@@ -36,7 +36,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.367` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.586` | x64 |
 
-## 🔄 Updated (400 packages)
+## 🔄 Updated (401 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -198,7 +198,7 @@
 | Microsoft | Microsoft Azure Storage Explorer | Azure Storage Explorer (x64) | `1.47.1` | `1.48.0` | Version |
 | Microsoft | Microsoft Edge | Microsoft Edge (x64) (msi) | `149.0.4022.96` | `159.0.4402.78` | Version, App Name, Branch, Uninstall command, Description |
 | Microsoft | Microsoft Edge Beta | Microsoft Edge Beta (x64) | `159.0.4402.13` | `160.0.4443.35` | Version |
-| Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `160.0.4416.0` | `161.0.4465.0` | Version |
+| Microsoft | Microsoft Edge Dev | Microsoft Edge Dev (x64) | `160.0.4416.0` | `161.0.4469.28` | Version |
 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Chinese Simplified) (x64) | `18.7.6` | `18.7.7` | Version |
 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Chinese Traditional) (x64) | `18.7.6` | `18.7.7` | Version |
 | Microsoft | Microsoft OLE DB Driver 18 for SQL Server | Microsoft OLE DB Driver 18 for SQL Server (Czech) (x64) | `18.7.6` | `18.7.7` | Version |
@@ -400,6 +400,7 @@
 | SRWare | SRWare Iron | Iron (x64) | `154.0.8100.0` | `159.0.8350.0` | Version |
 | Stefan Freischlad | Filius | Filius | `2.14.0` | `2.15.0` | Version |
 | Stellarium Developers | Stellarium | Stellarium (x64) | `26.3` | `26.4` | Version |
+| Synology | Synology Drive Client | Synology Drive Client (x64) | `4.0.4.17894` | `4.1.0.18350` | Version |
 | TablePlus, Inc | TablePlus | TablePlus | `26.10.2` | `27.6.2` | Version |
 | Tailscale Inc. | Tailscale | Tailscale (x64) | `1.104.7` | `1.106.6` | Version |
 | Talkdesk, Inc. | Talkdesk | Talkdesk | `3.3.0` | `3.3.1` | Version |
@@ -439,7 +440,7 @@
 | Zoom Video Communications, Inc. | Zoom Rooms | Zoom Rooms (x64) | `7.2.5` | `7.2.7` | Version |
 | Zoom Video Communications, Inc. | Zoom VDI Universal Plugin | Zoom VDI Universal Plugin (x64) | `7.0.12.27080` | `7.2.10.27220` | Version |
 | Zoom Video Communications, Inc. | Zoom Workplace | Zoom Workplace (x64) (msi) | `7.2.51704` | `7.3.55624` | Version |
-| Zotero | Zotero | Zotero (x64) | `10.0.8` | `11.0` | Version |
+| Zotero | Zotero | Zotero (x64) | `10.0.8` | `11.0.1` | Version |
 
 ## 🧩 Repackaged (5 packages)
 
