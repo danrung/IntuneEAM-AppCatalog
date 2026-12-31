@@ -1,22 +1,22 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261230_233030_AppCatalog.json` (exported 2026-12-30 23:30:30)  
-> **vs:** `20261130_074310_AppCatalog.json` (exported 2026-11-30 07:43:10)  
+> **Comparing:** `20261231_055432_AppCatalog.json` (exported 2026-12-31 05:54:32)  
+> **vs:** `20261201_014055_AppCatalog.json` (exported 2026-12-01 01:40:55)  
 > **Span:** 30 days between exports  
-> **Generated:** 2026-12-30 23:31 UTC
+> **Generated:** 2026-12-31 05:55 UTC
 
 ## Summary
 
 | Change | Count |
 |--------|------:|
-| ✅ Added | 16 |
+| ✅ Added | 15 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 405 |
-| 🧩 Repackaged | 6 |
+| 🔄 Updated | 400 |
+| 🧩 Repackaged | 5 |
 
-> 140 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 133 further packages got a new package id with no change to the catalog entry or the deployment details.
 
-## ✅ Added (16 packages)
+## ✅ Added (15 packages)
 
 | Publisher | App | Branch | Version | Architecture |
 |-----------|-----|--------|---------|:------------:|
@@ -28,7 +28,6 @@
 | Logitech | Logitech Logi Options+ | Logitech Logi Options+ (Offline Installer) | `3.0.1033036` | x64 |
 | QNAP | QNAP Qsync | QNAP Qsync (x64) | `6.2.01203` | x64 |
 | RStudio | Rstudio | RStudio 2026.12 | `2026.12.1.0` | x64 |
-| Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2025 | `2025.0.660` | x64 |
 | Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2027 | `2027.0.300` | x64 |
 | Wireshark Foundation | Wireshark | Wireshark 5.0 (x64) (EXE) | `5.0.1` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.5 (x64) | `4.5.0.508` | x64 |
@@ -37,7 +36,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.367` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.586` | x64 |
 
-## 🔄 Updated (405 packages)
+## 🔄 Updated (400 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -157,7 +156,7 @@
 | HP Development Company, L.P. | HP Client Management Script Library | HP Client Management Script Library (x86) (exe) | `1.9.1` | `1.9.1` | Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Description |
 | Ideamerit s.r.o. | Luna Modeler | Luna Modeler | `15.0.0` | `16.0.0` | Version |
 | IDM Computer Solutions | UltraFTP | UltraFTP | `25.0.14` | `25.0.18` | Version |
-| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.26.0` | `2.12.3.0` | Version |
+| Inknoe | ClassPoint | ClassPoint (x64) | `2.11.28.0` | `2.12.3.0` | Version |
 | Intermedia.net, Inc. | Intermedia Unite | Intermedia Unite (x64) | `2.34.121.0` | `2.35.27.0` | Version |
 | International GeoGebra Institute | GeoGebra 5 | GeoGebra 5 | `5.4.937.0` | `5.4.940.0` | Version |
 | International GeoGebra Institute | GeoGebra 6 | GeoGebra 6 | `6.0.937.0` | `6.0.940.0` | Version |
@@ -329,9 +328,8 @@
 | Mozilla | Mozilla Firefox ESR 115 | Firefox ESR 115 (Vietnamese) (x64) | `115.46.0` | `115.47.0` | Version |
 | Mozilla Foundation | Mozilla Firefox | Firefox (en-US) (x64) (exe) | `161.0` | `162.0.2` | Version, Branch, Publisher, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
 | MuseScore | MuseScore Studio 4 | MuseScore Studio 4 | `4.7.7.261109195` | `4.7.8.261202124` | Version |
-| NEC Platforms, Ltd. | UNIVERGE BLUE CONNECT | UNIVERGE BLUE CONNECT | `2.32.143` | `2.34.121` | Version |
 | NetBird GmbH | NetBird | NetBird | `0.84.0` | `0.86.1` | Version |
-| NETworkManager | NETworkManager | NETworkManager (x64) | `2026.11.15.0` | `2026.12.18.0` | Version, Branch |
+| NETworkManager | NETworkManager | NETworkManager (x64) | `2026.11.15.0` | `2026.12.18.0` | Version |
 | New Relic, Inc. | New Relic Infrastructure Agent | New Relic Infrastructure Agent (x64) | `2.1.3` | `2.3.1` | Version |
 | Nextcloud | Nextcloud | Nextcloud (x64) | `35.0.3.20261104` | `35.0.7.20261222` | Version |
 | NGWIN | PicPick | PicPick | `7.7.0` | `7.8.0` | Version |
@@ -363,9 +361,7 @@
 | Poll Everywhere | Poll Everywhere | Poll Everywhere | `4.3.2` | `4.3.3` | Version |
 | PrinterLogic | PrinterLogic Printer Installer Client | Printer Installer Client | `25.1.0.1612` | `25.1.0.1778` | Version |
 | Privado Networks AG | PrivadoVPN | PrivadoVPN | `4.1.4.0` | `4.2.0.0` | Version |
-| Proton AG | Proton VPN | Proton VPN (x64) | `5.1.9` | `5.1.10` | Version |
 | PURSLANE | RustDesk | RustDesk | `1.5.3` | `1.5.5` | Version |
-| QGIS | QGIS LTR | QGIS LTR (x64) | `3.44.15` | `3.44.16` | Version, MSI upgrade code |
 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Simplified) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Chinese Traditional) (x64) | `7.23` | `7.30` | Version |
 | Rarlab | Rarlab WinRAR | WinRAR (Danish) (x64) | `7.23` | `7.30` | Version |
@@ -412,15 +408,13 @@
 | TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x64) (exe) | `15.83.7.0` | `15.85.6.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
 | TeamViewer Germany GmbH | TeamViewer Host | TeamViewer Host (x86) (exe) | `15.69.5.0` | `15.85.6.0` | Version, Branch, Publisher, Installer type, Install command, Detection rules, Return codes, Description |
 | TechSmith Corporation | Snagit 2024 | Snagit 2024 | `2024.3.7` | `2024.4.0` | Version |
-| TextExpander, Inc. | TextExpander | TextExpander (x64) | `8.6.0` | `8.7` | Version |
+| TextExpander, Inc. | TextExpander | TextExpander (x64) | `8.6` | `8.7` | Version |
 | The AnyLogic Company | AnyLogic Professional | AnyLogic Professional | `8.9.10` | `8.9.11` | Version |
 | The AnyLogic Company | AnyLogic University | AnyLogic University | `8.9.10` | `8.9.11` | Version |
 | The Git Development Community | Git | Git (x64) (exe) | `2.56.1.1` | `2.56.1.2` | Version, Branch, Auto-Update, Installer type, Install command, Uninstall command, Detection rules, Return codes, Description |
 | The VirtualGL Project | TurboVNC | TurboVNC (x64) | `3.3.2` | `3.3.3` | Version |
 | Thycotic Software, LLC | Thycotic Directory Services Agent | Thycotic Directory Services Agent (x64) (MSI) | `12.0.5041` | `12.0.5041` | Branch |
 | Tidio | Tidio | Tidio | `5.11.0` | `5.13.0` | Version |
-| TightVNC | TightVNC | TightVNC 2 (x64) | `2.8.91.0` | `2.8.91` | Version |
-| TortoiseGit | TortoiseGit | TortoiseGit (x64) | `2.19.2.0` | `2.19.3.0` | Version |
 | TortoiseHg | TortoiseHg | TortoiseHg (x64) | `7.0.1` | `7.2.6` | Version |
 | Trimble Solutions Corporation | Trimble Connect | Trimble Connect | `1.33.1.841` | `1.34.1.871` | Version |
 | Turbo | Turbo Studio | Turbo Studio | `26.4.4.515` | `26.12.3.1446` | Version |
@@ -433,8 +427,8 @@
 | VideoLAN | VLC media player | VLC media player (x64) (exe) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Installer type, Install command, Detection rules, Return codes, Description |
 | VideoLAN | VLC media player | VLC media player (x64) (msi) | `3.0.24` | `3.0.24` | App Name, Branch, Auto-Update, Uninstall command, Detection rules, Description |
 | Viewer Central | Project Viewer 365 | Project Viewer 365 | `26.12.1292` | `26.61.1299` | Version |
-| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1409` | `9.2.1584` | Version |
-| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1409` | `9.2.1600` | Version |
+| Vim Developers | Vim | Vim (Signed) (x64) | `9.2.1434` | `9.2.1584` | Version |
+| Vim Developers | Vim | Vim (Unsigned) (x64) | `9.2.1434` | `9.2.1600` | Version |
 | Waterfox | Waterfox | Waterfox (x64) | `6.7.9` | `6.7.10` | Version |
 | Wazuh Inc. | Wazuh Agent | Wazuh Agent | `4.14.11` | `5.0.0` | Version, Detection rules |
 | Wind Information Co., Ltd | Wind Financial Terminal | Wind Financial Terminal | `26.7.0` | `26.8.0` | Version |
@@ -447,7 +441,7 @@
 | Zoom Video Communications, Inc. | Zoom Workplace | Zoom Workplace (x64) (msi) | `7.2.51704` | `7.3.55624` | Version |
 | Zotero | Zotero | Zotero (x64) | `10.0.8` | `11.0` | Version |
 
-## 🧩 Repackaged (6 packages)
+## 🧩 Repackaged (5 packages)
 
 Same branch and version, new package, and the deployment template Intune creates from it changed.
 
@@ -457,6 +451,5 @@ Same branch and version, new package, and the deployment template Intune creates
 | Dell, Inc. | RVTools | RVTools | `4.8.2` | Installer size |
 | Oracle | Oracle Java SE Development Kit 17 | Oracle Java SE Development Kit 17 (x64) | `17.0.21.1` | Detection rules |
 | Simon Tatham | PuTTY CAC | PuTTY CAC (x64) | `0.85` | Install command, Uninstall command, Detection rules, MSI product code, Installer file, Installer size |
-| Trimble Navigation Limited | Sketchup Pro | Sketchup Pro 2026 | `2026.2.243` | Detection rules |
 | Visual Paradigm International Ltd | Visual Paradigm Project Viewer | Visual Paradigm Project Viewer | `18.1.0.0` | Install command, Installer file, Installer size |
 
