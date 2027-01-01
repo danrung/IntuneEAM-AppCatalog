@@ -19633,6 +19633,19 @@
       1
      ]
     ]
+   },
+   {
+    "added": 0,
+    "date": "2027-01-01",
+    "fields": [],
+    "removed": 0,
+    "versions": [
+     [
+      "2.0.0",
+      "2.0.1",
+      1
+     ]
+    ]
    }
   ],
   "garmin-express": [
@@ -50499,6 +50512,20 @@
     ],
     "repackaged": 1,
     "versions": []
+   },
+   {
+    "added": 0,
+    "date": "2027-01-01",
+    "fields": [],
+    "removed": 0,
+    "repack_fields": [
+     "Uninstall command",
+     "Detection rules",
+     "MSI product code",
+     "Installer size"
+    ],
+    "repackaged": 1,
+    "versions": []
    }
   ],
   "wireguard-llc-wireguard": [
@@ -52529,7 +52556,7 @@
   ]
  },
  "history_from": "2025-12-07",
- "history_through": "20261231_194502_AppCatalog.json",
+ "history_through": "20270101_061820_AppCatalog.json",
  "indexnow_key": "2927e83b4e9f48779d2f209e5f512dd7",
  "pages": {
   "https://eam.drung.dev/": {
@@ -52538,9 +52565,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/": {
-   "exact": "be735da44399bfecd975410f72594a02250696d3",
-   "hash": "5a676f93b78ea53cd060f753eba7bd443f130dec",
-   "lastmod": "2026-12-31"
+   "exact": "08f008c577536da75097e9a35dd1722c6620a91d",
+   "hash": "23f1fd26fbf98df2560416d45737e4f7a7518bc4",
+   "lastmod": "2027-01-01"
   },
   "https://eam.drung.dev/apps/2brightsparks-ptd-ltd-cmake.html": {
    "exact": "32ff430df5403591eed314343989f686cac7a384",
@@ -54043,9 +54070,9 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/garden-gnome-gmbh-garden-gnome-package-viewer.html": {
-   "exact": "ecf9ac93ae28947cf9a3f74754e2c109b71a5cb0",
-   "hash": "ecf9ac93ae28947cf9a3f74754e2c109b71a5cb0",
-   "lastmod": "2026-11-05"
+   "exact": "ae46e63eb586d13ed9b3f1a5257914634936121a",
+   "hash": "ae46e63eb586d13ed9b3f1a5257914634936121a",
+   "lastmod": "2027-01-01"
   },
   "https://eam.drung.dev/apps/garmin-basecamp.html": {
    "exact": "4d6e8e94dee9004e6602c9c9411026b6059289ae",
@@ -55988,7 +56015,7 @@
    "lastmod": "2026-11-05"
   },
   "https://eam.drung.dev/apps/quirks.html": {
-   "exact": "624e04924ca1aebe276b9afbb785dcd97e70a83b",
+   "exact": "707abc41fb5bd08a253e746a265c7ce95f57fded",
    "hash": "a575ab6c4366288bbed641adb8c43aa1dbe6cb62",
    "lastmod": "2026-12-31"
   },
@@ -57018,9 +57045,9 @@
    "lastmod": "2026-11-20"
   },
   "https://eam.drung.dev/apps/wind-information-co-ltd-wind-financial-terminal.html": {
-   "exact": "50263dc6ef6392f1819e1eb3e0187820b23cb02f",
-   "hash": "50263dc6ef6392f1819e1eb3e0187820b23cb02f",
-   "lastmod": "2026-12-26"
+   "exact": "8a1e4a2c90bedd2264b10ece68f29f738179a717",
+   "hash": "8a1e4a2c90bedd2264b10ece68f29f738179a717",
+   "lastmod": "2027-01-01"
   },
   "https://eam.drung.dev/apps/windirstat-team-windirstat.html": {
    "exact": "1dca1dfee01cf1f7dfca01eaf921ce6b04778bc3",

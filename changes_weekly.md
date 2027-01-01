@@ -1,9 +1,9 @@
 # Catalog Changes — Weekly (≥7 days apart)
 
-> **Comparing:** `20261231_194502_AppCatalog.json` (exported 2026-12-31 19:45:02)  
-> **vs:** `20261224_183645_AppCatalog.json` (exported 2026-12-24 18:36:45)  
+> **Comparing:** `20270101_061820_AppCatalog.json` (exported 2027-01-01 06:18:20)  
+> **vs:** `20261225_053336_AppCatalog.json` (exported 2026-12-25 05:33:36)  
 > **Span:** 7 days between exports  
-> **Generated:** 2026-12-31 19:45 UTC
+> **Generated:** 2027-01-01 06:19 UTC
 
 ## Summary
 
@@ -11,12 +11,12 @@
 |--------|------:|
 | ✅ Added | 0 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 48 |
+| 🔄 Updated | 49 |
 | 🧩 Repackaged | 1 |
 
-> 172 further packages got a new package id with no change to the catalog entry or the deployment details.
+> 170 further packages got a new package id with no change to the catalog entry or the deployment details.
 
-## 🔄 Updated (48 packages)
+## 🔄 Updated (49 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -35,6 +35,7 @@
 | Eclipse Foundation | Eclipse Temurin JDK with Hotspot 8 (LTS) | Eclipse Temurin JDK with Hotspot 8 (LTS) (x64) | `8.0.512.9` | `8.0.514.1` | Version |
 | Eclipse Foundation | Eclipse Temurin JRE with Hotspot 8 (LTS) | Eclipse Temurin JRE with Hotspot 8 (LTS) (x64) | `8.0.512.9` | `8.0.514.1` | Version |
 | Elgato | Elgato Stream Deck | Elgato Stream Deck | `8.0.0.24582` | `8.0.1.24641` | Version |
+| Garden Gnome GmbH | Garden Gnome Package Viewer | Garden Gnome Package Viewer | `2.0.0` | `2.0.1` | Version |
 | GSL Biotech LLC | SnapGene | SnapGene | `9.0.1` | `9.0.1` | App Name, Branch |
 | Inknoe | ClassPoint | ClassPoint (x64) | `2.12.1.0` | `2.12.3.0` | Version |
 | InterPromo GMBH | 4K Video Downloader+ | 4K Video Downloader+ (x64) | `26.4.2` | `26.4.3` | Version |

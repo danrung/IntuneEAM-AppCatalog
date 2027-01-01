@@ -1,7 +1,7 @@
 # App Catalog — Full Package List
 
-> **Source:** `20261231_194502_AppCatalog.json` (exported 2026-12-31 19:45:02)  
-> **Generated:** 2026-12-31 19:45 UTC  
+> **Source:** `20270101_061820_AppCatalog.json` (exported 2027-01-01 06:18:20)  
+> **Generated:** 2027-01-01 06:19 UTC  
 > **Total:** 1,618 packages · 936 unique products
 
 | # | Publisher | App Name | Branch | Version | Architecture | Auto-Update | Locales |
@@ -415,7 +415,7 @@
 | 407 | Gadwin Systems | Gadwin PrintScreenPro | Gadwin PrintScreenPro (64-Bit) | `6.5.0.0` | x64 | ❌ | en-US |
 | 408 | Gadwin Systems | Gadwin ScreenRecorder | Gadwin ScreenRecorder (x64) | `4.5.0.0` | x64 | ❌ | en-US |
 | 409 | Gamma Telecom Ltd | Horizon Collaborate | Horizon Collaborate | `1.41.0` | x64 | ❌ | en-US |
-| 410 | Garden Gnome GmbH | Garden Gnome Package Viewer | Garden Gnome Package Viewer | `2.0.0` | x64 | ❌ | en-US |
+| 410 | Garden Gnome GmbH | Garden Gnome Package Viewer | Garden Gnome Package Viewer | `2.0.1` | x64 | ❌ | en-US |
 | 411 | Garmin | Garmin BaseCamp | Garmin BaseCamp | `4.7.5` | x86,x64 | ❌ | en-US |
 | 412 | Garmin | Garmin Express | Garmin Express | `7.29.1.0` | x64 | ❌ | en-US |
 | 413 | geek Software GmbH | PDF24 Creator | PDF24 Creator | `11.36.1` | x64 | ❌ | en-US |

@@ -1,9 +1,9 @@
 # Catalog Changes — Monthly (≥30 days apart)
 
-> **Comparing:** `20261231_194502_AppCatalog.json` (exported 2026-12-31 19:45:02)  
+> **Comparing:** `20270101_061820_AppCatalog.json` (exported 2027-01-01 06:18:20)  
 > **vs:** `20261201_014055_AppCatalog.json` (exported 2026-12-01 01:40:55)  
-> **Span:** 30 days between exports  
-> **Generated:** 2026-12-31 19:45 UTC
+> **Span:** 31 days between exports  
+> **Generated:** 2027-01-01 06:19 UTC
 
 ## Summary
 
@@ -11,7 +11,7 @@
 |--------|------:|
 | ✅ Added | 15 |
 | ❌ Removed | 0 |
-| 🔄 Updated | 401 |
+| 🔄 Updated | 402 |
 | 🧩 Repackaged | 5 |
 
 > 134 further packages got a new package id with no change to the catalog entry or the deployment details.
@@ -36,7 +36,7 @@
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.8 (x64) | `4.8.0.367` | x64 |
 | Zscaler | Zscaler Client Connector | Zscaler Client Connector 4.9 (x64) | `4.9.0.586` | x64 |
 
-## 🔄 Updated (401 packages)
+## 🔄 Updated (402 packages)
 
 | Publisher | App | Branch | Previous Version | New Version | Changed |
 |-----------|-----|--------|:---------------:|:-----------:|---------|
@@ -141,6 +141,7 @@
 | Freedom Scientific | JAWS | JAWS 2026 (x64) | `2026.2603.86.400` | `2026.2609.91.400` | Version |
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (EXE) | `3.81.2` | `3.84.1` | Version |
 | FrontApp, Inc. | Front Desktop | Front Desktop (Machine) (MSI) | `3.81.2` | `3.84.1` | Version |
+| Garden Gnome GmbH | Garden Gnome Package Viewer | Garden Gnome Package Viewer | `2.0.0` | `2.0.1` | Version |
 | General Workings, Inc. | General Workings Streamlabs OBS | Streamlabs OBS | `1.22.5` | `1.22.6` | Version |
 | Genesys | Genesys Cloud | Genesys Cloud (x64) | `2.57.944` | `2.58.945` | Version |
 | GFI Software | Kerio Connect | Kerio Connect | `10.0.9.10320` | `10.1.0.11267` | Version |
